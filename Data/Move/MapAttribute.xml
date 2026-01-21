@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    =     MUDevs Emulator Season 20.2-3 FREE                       =
+    =     www.mudevs.com                                           =
+    =                                                              =
+    =     Released: January 1, 2026                                =
+    =     Free for the MU Online community                         =
+    ================================================================
+-->
+<!-- 
+//===============================================================================================================================================================//
+//	MuDevs.com
+//	Version: S20.2-2
+//	Update: May/13/2025
+//	Editor: OMEGA
+//===============================================================================================================================================================//
+-->
+<MapAttribute>	
+	<Map MapNumber="0" FileName="Terrain1.att" Name="Lorencia" />
+	<Map MapNumber="1" FileName="Terrain2.att" Name="Dungeon" />
+	<Map MapNumber="2" FileName="Terrain3.att" Name="Devias" />
+	<Map MapNumber="3" FileName="Terrain4.att" Name="Noria" />
+	<Map MapNumber="4" FileName="Terrain5.att" Name="Losttower" />
+	<Map MapNumber="5" FileName="TerrainNull.att" Name="Place of Exile" />
+	<Map MapNumber="6" FileName="Terrain7.att" Name="Arena" />
+	<Map MapNumber="7" FileName="Terrain8.att" Name="Atlans 1~3" />
+	<Map MapNumber="8" FileName="Terrain9.att" Name="Tarkan 1~2" />
+	<Map MapNumber="9" FileName="Terrain10.att" Name="DevilSquare 1~4" />
+	<Map MapNumber="10" FileName="Terrain11.att" Name="Icarus" />
+	<Map MapNumber="11" FileName="Terrain12.att" Name="BloodCastle 1" />
+	<Map MapNumber="12" FileName="Terrain12.att" Name="BloodCastle 2" />
+	<Map MapNumber="13" FileName="Terrain12.att" Name="BloodCastle 3" />
+	<Map MapNumber="14" FileName="Terrain12.att" Name="BloodCastle 4" />
+	<Map MapNumber="15" FileName="Terrain12.att" Name="BloodCastle 5" />
+	<Map MapNumber="16" FileName="Terrain12.att" Name="BloodCastle 6" />
+	<Map MapNumber="17" FileName="Terrain12.att" Name="BloodCastle 7" />
+	<Map MapNumber="18" FileName="Terrain19.att" Name="ChaosCastle 1" />
+	<Map MapNumber="19" FileName="Terrain19.att" Name="ChaosCastle 2" />
+	<Map MapNumber="20" FileName="Terrain19.att" Name="ChaosCastle 3" />
+	<Map MapNumber="21" FileName="Terrain19.att" Name="ChaosCastle 4" />
+	<Map MapNumber="22" FileName="Terrain19.att" Name="ChaosCastle 5" />
+	<Map MapNumber="23" FileName="Terrain19.att" Name="ChaosCastle 6" />
+	<Map MapNumber="24" FileName="Terrain25.att" Name="Kalima 1" />
+	<Map MapNumber="25" FileName="Terrain25.att" Name="Kalima 2" />
+	<Map MapNumber="26" FileName="Terrain25.att" Name="Kalima 3" />
+	<Map MapNumber="27" FileName="Terrain25.att" Name="Kalima 4" />
+	<Map MapNumber="28" FileName="Terrain25.att" Name="Kalima 5" />
+	<Map MapNumber="29" FileName="Terrain25.att" Name="Kalima 6" />
+	<Map MapNumber="30" FileName="Terrain31.att" Name="Valley of Loren" />
+	<Map MapNumber="31" FileName="Terrain32.att" Name="Land of Trial" />
+	<Map MapNumber="32" FileName="Terrain10.att" Name="Devil Square 5~7" />
+	<Map MapNumber="33" FileName="Terrain34.att" Name="Aida 1~2" />
+	<Map MapNumber="34" FileName="Terrain35.att" Name="Crywolf (First Zone)" />
+	<Map MapNumber="35" FileName="Terrain36.att" Name="Crywolf (Second Zone)" />
+	<Map MapNumber="36" FileName="Terrain25.att" Name="Kalima 7" />
+	<Map MapNumber="37" FileName="Terrain38.att" Name="Kanturu 1 2 3" />
+	<Map MapNumber="38" FileName="Terrain39.att" Name="Kanturu Relics" />
+	<Map MapNumber="39" FileName="Terrain40.att" Name="Kanturu (Refinery Tower)" />
+	<Map MapNumber="40" FileName="Terrain41.att" Name="Silent Map" />
+	<Map MapNumber="41" FileName="Terrain42.att" Name="BalgassBarracks" />
+	<Map MapNumber="42" FileName="Terrain43.att" Name="BalgassRefuge" />
+	<Map MapNumber="43" FileName="TerrainNull.att" Name="none" />
+	<Map MapNumber="44" FileName="TerrainNull.att" Name="none" />
+	<Map MapNumber="45" FileName="Terrain46.att" Name="IllusionTemple 1" />
+	<Map MapNumber="46" FileName="Terrain46.att" Name="IllusionTemple 2" />
+	<Map MapNumber="47" FileName="Terrain46.att" Name="IllusionTemple 3" />
+	<Map MapNumber="48" FileName="Terrain46.att" Name="IllusionTemple 4" />
+	<Map MapNumber="49" FileName="Terrain46.att" Name="IllusionTemple 5" />
+	<Map MapNumber="50" FileName="Terrain46.att" Name="IllusionTemple 6" />
+	<Map MapNumber="51" FileName="Terrain52.att" Name="Elbeland 1~3" />
+	<Map MapNumber="52" FileName="Terrain12.att" Name="BloodCastle 8" />
+	<Map MapNumber="53" FileName="Terrain19.att" Name="ChaosCastle 7" />
+	<Map MapNumber="54" FileName="TerrainNull.att" Name="none" />
+	<Map MapNumber="55" FileName="TerrainNull.att" Name="none" />
+	<Map MapNumber="56" FileName="Terrain57.att" Name="SwampOfCalmness" />
+	<Map MapNumber="57" FileName="Terrain58.att" Name="Raklion" />
+	<Map MapNumber="58" FileName="Terrain59.att" Name="RaklionBoss" />
+	<Map MapNumber="59" FileName="TerrainNull.att" Name="none" />
+	<Map MapNumber="60" FileName="TerrainNull.att" Name="none" />
+	<Map MapNumber="61" FileName="TerrainNull.att" Name="none" />
+	<Map MapNumber="62" FileName="Terrain63.att" Name="Santa Village" />
+	<Map MapNumber="63" FileName="Terrain64.att" Name="Vulcanus" />
+	<Map MapNumber="64" FileName="Terrain65.att" Name="Duel Arena" />
+	<Map MapNumber="65" FileName="Terrain66.att" Name="Doppelganger 1" />
+	<Map MapNumber="66" FileName="Terrain67.att" Name="Doppelganger 2" />
+	<Map MapNumber="67" FileName="Terrain68.att" Name="Doppelganger 3" />
+	<Map MapNumber="68" FileName="Terrain69.att" Name="Doppelganger 4" />
+	<Map MapNumber="69" FileName="Terrain70.att" Name="ImperialGuardian 1" />
+	<Map MapNumber="70" FileName="Terrain71.att" Name="ImperialGuardian 2" />
+	<Map MapNumber="71" FileName="Terrain72.att" Name="ImperialGuardian 3" />
+	<Map MapNumber="72" FileName="Terrain73.att" Name="ImperialGuardian 4" />
+	<Map MapNumber="73" FileName="TerrainNull.att" Name="none" />
+	<Map MapNumber="74" FileName="TerrainNull.att" Name="none" />
+	<Map MapNumber="76" FileName="TerrainNull.att" Name="none" />
+	<Map MapNumber="77" FileName="TerrainNull.att" Name="none" />
+	<Map MapNumber="78" FileName="TerrainNull.att" Name="none" />
+	<Map MapNumber="79" FileName="Terrain80.att" Name="Loren Market" />
+	<Map MapNumber="80" FileName="Terrain81.att" Name="Karutan 1" />
+	<Map MapNumber="81" FileName="Terrain82.att" Name="Karutan 2" />
+	<Map MapNumber="82" FileName="Terrain83.att" Name="Doppelganger_Renewal" />
+	<Map MapNumber="83" FileName="Terrain83.att" Name="Doppelganger_Renewal" />
+	<Map MapNumber="84" FileName="Terrain83.att" Name="Doppelganger_Renewal" />
+	<Map MapNumber="85" FileName="Terrain83.att" Name="Doppelganger_Renewal" />
+	<Map MapNumber="86" FileName="Terrain83.att" Name="Doppelganger_Renewal" />
+	<Map MapNumber="87" FileName="Terrain83.att" Name="Doppelganger_Renewal" />
+	<Map MapNumber="88" FileName="Terrain83.att" Name="Doppelganger_Renewal" />
+	<Map MapNumber="89" FileName="Terrain83.att" Name="Doppelganger_Renewal" />
+	<Map MapNumber="90" FileName="Terrain83.att" Name="Doppelganger_Renewal" />
+	<Map MapNumber="91" FileName="Terrain92.att" Name="Acheron1" />
+	<Map MapNumber="92" FileName="Terrain92.att" Name="Acheron2" />
+	<Map MapNumber="93" FileName="TerrainNull.att" Name="none" />
+	<Map MapNumber="94" FileName="TerrainNull.att" Name="none" />
+	<Map MapNumber="95" FileName="Terrain96.att" Name="Debenter 1" />
+	<Map MapNumber="96" FileName="Terrain96.att" Name="Debenter 2" />
+	<Map MapNumber="97" FileName="Terrain19.att" Name="ChaosCastleFinal" />
+	<Map MapNumber="98" FileName="Terrain99.att" Name="IllussionTempleLeague 1" />
+	<Map MapNumber="99" FileName="Terrain99.att" Name="IllussionTempleLeague 2" />
+	<Map MapNumber="100" FileName="Terrain101.att" Name="UrkMontain1" />
+	<Map MapNumber="101" FileName="Terrain101.att" Name="UrkMontain2" />
+	<Map MapNumber="102" FileName="Terrain103.att" Name="TormentedSquare Final" />
+	<Map MapNumber="103" FileName="Terrain103.att" Name="TormentedSquare 1" />
+	<Map MapNumber="104" FileName="Terrain103.att" Name="TormentedSquare 2" />
+	<Map MapNumber="105" FileName="Terrain103.att" Name="TormentedSquare 3" />
+	<Map MapNumber="106" FileName="Terrain103.att" Name="TormentedSquare 4" />
+	<Map MapNumber="107" FileName="TerrainNull.att" Name="none" />
+	<Map MapNumber="108" FileName="TerrainNull.att" Name="none" />
+	<Map MapNumber="109" FileName="TerrainNull.att" Name="none" />
+	<Map MapNumber="110" FileName="Terrain111.att" Name="Nars" />
+	<Map MapNumber="111" FileName="TerrainNull.att" Name="none" />
+	<Map MapNumber="112" FileName="Terrain113.att" Name="Ferea" />
+	<Map MapNumber="113" FileName="Terrain114.att" Name="NixieLake" />
+	<Map MapNumber="114" FileName="Terrain115.att" Name="QuestZoneEntrance" />
+	<Map MapNumber="115" FileName="Terrain116.att" Name="Labyrinth" />
+	<Map MapNumber="116" FileName="Terrain117.att" Name="DeepDungeon 1" />
+	<Map MapNumber="117" FileName="Terrain118.att" Name="DeepDungeon 2" />
+	<Map MapNumber="118" FileName="Terrain119.att" Name="DeepDungeon 3" />
+	<Map MapNumber="119" FileName="Terrain120.att" Name="DeepDungeon 4" />
+	<Map MapNumber="120" FileName="Terrain121.att" Name="DeepDungeon 5" />
+	<Map MapNumber="121" FileName="Terrain122.att" Name="4thQuest" />
+	<Map MapNumber="122" FileName="Terrain123.att" Name="SwampOfDarkness" />
+	<Map MapNumber="123" FileName="Terrain124.att" Name="KuberaMine 1" />
+	<Map MapNumber="124" FileName="Terrain124.att" Name="KuberaMine 2" />
+	<Map MapNumber="125" FileName="Terrain124.att" Name="KuberaMine 3" />
+	<Map MapNumber="126" FileName="Terrain124.att" Name="KuberaMine 4" />
+	<Map MapNumber="127" FileName="Terrain124.att" Name="KuberaMine 5" />
+	<Map MapNumber="128" FileName="Terrain129.att" Name="AbyssOfAtlas 1" />
+	<Map MapNumber="129" FileName="Terrain130.att" Name="AbyssOfAtlas 2" />
+	<Map MapNumber="130" FileName="Terrain131.att" Name="AbyssOfAtlas 3" />
+	<Map MapNumber="131" FileName="Terrain132.att" Name="ScorchedCanyon" />
+	<Map MapNumber="132" FileName="Terrain133.att" Name="Crimson Icarus" />
+	<Map MapNumber="133" FileName="Terrain134.att" Name="Arenil Temple" />
+	<Map MapNumber="134" FileName="Terrain135.att" Name="Gray Aida" />
+	<Map MapNumber="135" FileName="Terrain136.att" Name="Old Kethotun" />
+	<Map MapNumber="136" FileName="Terrain137.att" Name="Burning Kethotun" />
+	<Map MapNumber="137" FileName="Terrain138.att" Name="Kanturu Undergrounds" />
+	<Map MapNumber="138" FileName="Terrain139.att" Name="Ignis Volcano" />
+	<Map MapNumber="139" FileName="Terrain140.att" Name="Boss Battle" />
+	<Map MapNumber="140" FileName="Terrain141.att" Name="Bloody Tarkan" />
+	<Map MapNumber="141" FileName="Terrain142.att" Name="Tormenta Island" />
+	<Map MapNumber="142" FileName="Terrain143.att" Name="Twister Karutan" />
+	<Map MapNumber="143" FileName="Terrain144.att" Name="Kardamahal Underground Temple" />
+	<Map MapNumber="144" FileName="Terrain145.att" Name="Swamp of Doom" />
+</MapAttribute>

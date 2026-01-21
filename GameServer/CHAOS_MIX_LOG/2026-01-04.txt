@@ -1,0 +1,5 @@
+14:55:58 [LuckyItemCreateMix][Success][teste1][BMTeste] - (ChaosSuccessRate: 0, ChaosMoney: 0)
+14:55:58 [LuckyItemCreateMix][Success][teste1][BMTeste] - (ChaosSuccessRate: 0, ChaosMoney: 0)
+14:55:59 [LuckyItemCreateMix][Success][teste1][BMTeste] - (ChaosSuccessRate: 0, ChaosMoney: 0)
+14:56:00 [LuckyItemCreateMix][Success][teste1][BMTeste] - (ChaosSuccessRate: 0, ChaosMoney: 0)
+14:56:00 [LuckyItemCreateMix][Success][teste1][BMTeste] - (ChaosSuccessRate: 0, ChaosMoney: 0)

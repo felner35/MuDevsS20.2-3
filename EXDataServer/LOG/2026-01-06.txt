@@ -1,0 +1,65 @@
+08:35:33 [SocketManager] Server started at port [55981]
+08:35:34 [PMATCHING][CreatePartyDirectly]Leader:FelnerDL TotalPartyCnt:1 - Success
+08:35:34 [PMATCHING][CreatePartyDirectly]Leader:DDLLTeste TotalPartyCnt:2 - Success
+08:35:34 [PMATCHING][CreatePartyDirectly]Leader:ADMIN TotalPartyCnt:3 - Success
+08:35:34 [PMATCHING][CreatePartyDirectly]Leader:BMTeste TotalPartyCnt:4 - Success
+08:35:34 [PMATCHING][AddPartyMemberDirectly]Leader:FelnerDL, Member:ASMTeste, MemberCnt:2
+08:35:34 [PMATCHING][AddPartyMemberDirectly]Leader:FelnerDL, Member:EETeste, MemberCnt:3
+08:35:41 [ServerManager][0] AddServer (127.0.0.1)
+08:35:41 [ServerManager][0] ServerInfo (ChatServer) (55906) (65533)(0)
+08:36:13 [ServerManager][1] AddServer (127.0.0.1)
+08:36:13 [ServerManager][1] ServerInfo (GameServerCS) (55919) (19)(0)
+08:36:14 [ServerManager][2] AddServer (127.0.0.1)
+08:36:14 [ServerManager][2] ServerInfo (MuDevs) (55901) (20)(0)
+08:40:31 [PMATCHING][ConnectMember] LeaderName:BMTeste, ConnectMemberName:BMTeste
+09:51:27 [PMATCHING][DisConnectMember]LeaderName:BMTeste, ConnectMemberName:BMTeste
+09:51:36 [PMATCHING][ConnectMember] LeaderName:BMTeste, ConnectMemberName:BMTeste
+09:57:25 [PMATCHING][DisConnectMember]LeaderName:BMTeste, ConnectMemberName:BMTeste
+09:58:22 [PMATCHING][ConnectMember] LeaderName:BMTeste, ConnectMemberName:BMTeste
+10:16:14 [PMATCHING][DisConnectMember]LeaderName:BMTeste, ConnectMemberName:BMTeste
+10:16:26 [PMATCHING][ConnectMember] LeaderName:ADMIN, ConnectMemberName:ADMIN
+11:11:39 [PMATCHING][DisConnectMember]LeaderName:ADMIN, ConnectMemberName:ADMIN
+13:17:14 [PMATCHING][ConnectMember] LeaderName:ADMIN, ConnectMemberName:ADMIN
+13:19:17 [PMATCHING][DisConnectMember]LeaderName:ADMIN, ConnectMemberName:ADMIN
+13:20:17 [PMATCHING][ConnectMember] LeaderName:ADMIN, ConnectMemberName:ADMIN
+13:22:54 [PMATCHING][DisConnectMember]LeaderName:ADMIN, ConnectMemberName:ADMIN
+13:23:07 [PMATCHING][ConnectMember] LeaderName:ADMIN, ConnectMemberName:ADMIN
+13:23:14 [PMATCHING][DisConnectMember]LeaderName:ADMIN, ConnectMemberName:ADMIN
+13:24:42 [PMATCHING][ConnectMember] LeaderName:ADMIN, ConnectMemberName:ADMIN
+13:24:57 [PMATCHING][DisConnectMember]LeaderName:ADMIN, ConnectMemberName:ADMIN
+13:25:05 [ServerManager][0] DelServer (127.0.0.1)
+14:20:59 [SocketManager] Server started at port [55981]
+14:21:00 [PMATCHING][CreatePartyDirectly]Leader:FelnerDL TotalPartyCnt:1 - Success
+14:21:00 [PMATCHING][CreatePartyDirectly]Leader:DDLLTeste TotalPartyCnt:2 - Success
+14:21:00 [PMATCHING][CreatePartyDirectly]Leader:ADMIN TotalPartyCnt:3 - Success
+14:21:00 [PMATCHING][CreatePartyDirectly]Leader:BMTeste TotalPartyCnt:4 - Success
+14:21:00 [PMATCHING][AddPartyMemberDirectly]Leader:FelnerDL, Member:ASMTeste, MemberCnt:2
+14:21:00 [PMATCHING][AddPartyMemberDirectly]Leader:FelnerDL, Member:EETeste, MemberCnt:3
+14:21:00 [ServerManager][0] AddServer (127.0.0.1)
+14:21:00 [ServerManager][0] ServerInfo (ChatServer) (55906) (65533)(0)
+14:21:22 [ServerManager][1] AddServer (127.0.0.1)
+14:21:22 [ServerManager][1] ServerInfo (GameServerCS) (55919) (19)(0)
+14:21:25 [ServerManager][2] AddServer (127.0.0.1)
+14:21:25 [ServerManager][2] ServerInfo (MuDevs) (55901) (20)(0)
+14:24:25 [PMATCHING][ConnectMember] LeaderName:ADMIN, ConnectMemberName:ADMIN
+14:26:55 [PMATCHING][DisConnectMember]LeaderName:ADMIN, ConnectMemberName:ADMIN
+14:44:19 [ServerManager][0] DelServer (127.0.0.1)
+15:46:21 [SocketManager] Server started at port [55981]
+15:46:21 [PMATCHING][CreatePartyDirectly]Leader:FelnerDL TotalPartyCnt:1 - Success
+15:46:21 [PMATCHING][CreatePartyDirectly]Leader:DDLLTeste TotalPartyCnt:2 - Success
+15:46:21 [PMATCHING][CreatePartyDirectly]Leader:ADMIN TotalPartyCnt:3 - Success
+15:46:21 [PMATCHING][CreatePartyDirectly]Leader:BMTeste TotalPartyCnt:4 - Success
+15:46:21 [PMATCHING][AddPartyMemberDirectly]Leader:FelnerDL, Member:ASMTeste, MemberCnt:2
+15:46:21 [PMATCHING][AddPartyMemberDirectly]Leader:FelnerDL, Member:EETeste, MemberCnt:3
+15:46:21 [ServerManager][0] AddServer (127.0.0.1)
+15:46:21 [ServerManager][0] ServerInfo (ChatServer) (55906) (65533)(0)
+15:46:35 [ServerManager][1] AddServer (127.0.0.1)
+15:46:35 [ServerManager][1] ServerInfo (MuDevs) (55901) (20)(0)
+15:46:49 [ServerManager][2] AddServer (127.0.0.1)
+15:46:49 [ServerManager][2] ServerInfo (GameServerCS) (55919) (19)(0)
+15:48:08 [PMATCHING][ConnectMember] LeaderName:ADMIN, ConnectMemberName:ADMIN
+17:00:53 [PMATCHING][DisConnectMember]LeaderName:ADMIN, ConnectMemberName:ADMIN
+17:01:05 [PMATCHING][ConnectMember] LeaderName:BMTeste, ConnectMemberName:BMTeste
+17:03:59 [ServerManager][2] DelServer (127.0.0.1)
+18:46:33 [PMATCHING][DisConnectMember]LeaderName:BMTeste, ConnectMemberName:BMTeste
+18:46:40 [ServerManager][0] DelServer (127.0.0.1)

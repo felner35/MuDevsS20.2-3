@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC/>
+	<SPOT>
+		<Config Class="351" Range="5" Element="0" Direction="0" BeginPosX="37" BeginPosY="236" EndPosX="47" EndPosY="229" Quantity="5" PositionX="37" PositionY="236"/> <!-- "Splinter Wolf" -->
+		<Config Class="351" Range="5" Element="0" Direction="0" BeginPosX="151" BeginPosY="201" EndPosX="161" EndPosY="194" Quantity="5" PositionX="151" PositionY="201"/> <!-- "Splinter Wolf" -->
+		<Config Class="351" Range="5" Element="0" Direction="0" BeginPosX="182" BeginPosY="213" EndPosX="192" EndPosY="206" Quantity="5" PositionX="182" PositionY="213"/> <!-- "Splinter Wolf" -->
+		<Config Class="352" Range="5" Element="0" Direction="0" BeginPosX="171" BeginPosY="174" EndPosX="182" EndPosY="157" Quantity="5" PositionX="171" PositionY="174"/> <!-- "Iron Rider" -->
+		<Config Class="352" Range="5" Element="0" Direction="0" BeginPosX="218" BeginPosY="143" EndPosX="228" EndPosY="133" Quantity="5" PositionX="218" PositionY="143"/> <!-- "Iron Rider" -->
+		<Config Class="352" Range="5" Element="0" Direction="0" BeginPosX="226" BeginPosY="123" EndPosX="232" EndPosY="118" Quantity="4" PositionX="226" PositionY="123"/> <!-- "Iron Rider" -->
+		<Config Class="353" Range="5" Element="0" Direction="0" BeginPosX="204" BeginPosY="41" EndPosX="214" EndPosY="36" Quantity="4" PositionX="204" PositionY="41"/> <!-- "Satyros" -->
+		<Config Class="355" Range="5" Element="0" Direction="0" BeginPosX="178" BeginPosY="25" EndPosX="187" EndPosY="14" Quantity="4" PositionX="178" PositionY="25"/> <!-- "Kentauros" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" BeginPosX="136" BeginPosY="47" EndPosX="145" EndPosY="41" Quantity="5" PositionX="136" PositionY="47"/> <!-- "Blade Hunter" -->
+		<Config Class="357" Range="5" Element="0" Direction="0" BeginPosX="38" BeginPosY="54" EndPosX="48" EndPosY="46" Quantity="5" PositionX="38" PositionY="54"/> <!-- "Genocider" -->
+		<Config Class="357" Range="5" Element="0" Direction="0" BeginPosX="34" BeginPosY="76" EndPosX="44" EndPosY="68" Quantity="4" PositionX="34" PositionY="76"/> <!-- "Genocider" -->
+		<Config Class="357" Range="5" Element="0" Direction="0" BeginPosX="47" BeginPosY="100" EndPosX="60" EndPosY="93" Quantity="6" PositionX="47" PositionY="100"/> <!-- "Genocider" -->
+		<Config Class="553" Range="5" Element="0" Direction="0" BeginPosX="96" BeginPosY="160" EndPosX="108" EndPosY="152" Quantity="4" PositionX="96" PositionY="160"/> <!-- "Berserker Warrior" -->
+		<Config Class="553" Range="5" Element="0" Direction="0" BeginPosX="84" BeginPosY="130" EndPosX="96" EndPosY="122" Quantity="4" PositionX="84" PositionY="130"/> <!-- "Berserker Warrior" -->
+		<Config Class="554" Range="5" Element="0" Direction="0" BeginPosX="135" BeginPosY="156" EndPosX="148" EndPosY="147" Quantity="4" PositionX="135" PositionY="156"/> <!-- "Kentauros Warrior" -->
+		<Config Class="555" Range="5" Element="0" Direction="0" BeginPosX="108" BeginPosY="107" EndPosX="121" EndPosY="100" Quantity="4" PositionX="108" PositionY="107"/> <!-- "Gigantis Warrior" -->
+		<Config Class="554" Range="5" Element="0" Direction="0" BeginPosX="129" BeginPosY="129" EndPosX="140" EndPosY="121" Quantity="5" PositionX="129" PositionY="129"/> <!-- "Kentauros Warrior" -->
+	</SPOT>
+	<MONSTER>
+		<Config Class="352" Range="5" Element="0" Direction="0" Quantity="1" PositionX="187" PositionY="211"/> <!-- "Iron Rider" -->
+		<Config Class="352" Range="5" Element="0" Direction="0" Quantity="1" PositionX="181" PositionY="225"/> <!-- "Iron Rider" -->
+		<Config Class="352" Range="5" Element="0" Direction="0" Quantity="1" PositionX="178" PositionY="192"/> <!-- "Iron Rider" -->
+		<Config Class="352" Range="5" Element="0" Direction="0" Quantity="1" PositionX="164" PositionY="228"/> <!-- "Iron Rider" -->
+		<Config Class="352" Range="5" Element="0" Direction="0" Quantity="1" PositionX="147" PositionY="240"/> <!-- "Iron Rider" -->
+		<Config Class="351" Range="5" Element="0" Direction="0" Quantity="1" PositionX="61" PositionY="230"/> <!-- "Splinter Wolf" -->
+		<Config Class="351" Range="5" Element="0" Direction="0" Quantity="1" PositionX="77" PositionY="236"/> <!-- "Splinter Wolf" -->
+		<Config Class="351" Range="5" Element="0" Direction="0" Quantity="1" PositionX="103" PositionY="238"/> <!-- "Splinter Wolf" -->
+		<Config Class="351" Range="5" Element="0" Direction="0" Quantity="1" PositionX="122" PositionY="229"/> <!-- "Splinter Wolf" -->
+		<Config Class="351" Range="5" Element="0" Direction="0" Quantity="1" PositionX="142" PositionY="221"/> <!-- "Splinter Wolf" -->
+		<Config Class="351" Range="5" Element="0" Direction="0" Quantity="1" PositionX="173" PositionY="212"/> <!-- "Splinter Wolf" -->
+		<Config Class="353" Range="5" Element="0" Direction="0" Quantity="1" PositionX="175" PositionY="165"/> <!-- "Satyros" -->
+		<Config Class="352" Range="5" Element="0" Direction="0" Quantity="1" PositionX="184" PositionY="147"/> <!-- "Iron Rider" -->
+		<Config Class="352" Range="5" Element="0" Direction="0" Quantity="1" PositionX="186" PositionY="144"/> <!-- "Iron Rider" -->
+		<Config Class="352" Range="5" Element="0" Direction="0" Quantity="1" PositionX="188" PositionY="148"/> <!-- "Iron Rider" -->
+		<Config Class="352" Range="5" Element="0" Direction="0" Quantity="1" PositionX="198" PositionY="162"/> <!-- "Iron Rider" -->
+		<Config Class="352" Range="5" Element="0" Direction="0" Quantity="1" PositionX="196" PositionY="162"/> <!-- "Iron Rider" -->
+		<Config Class="352" Range="5" Element="0" Direction="0" Quantity="1" PositionX="197" PositionY="161"/> <!-- "Iron Rider" -->
+		<Config Class="353" Range="5" Element="0" Direction="0" Quantity="1" PositionX="217" PositionY="160"/> <!-- "Satyros" -->
+		<Config Class="353" Range="5" Element="0" Direction="0" Quantity="1" PositionX="219" PositionY="160"/> <!-- "Satyros" -->
+		<Config Class="353" Range="5" Element="0" Direction="0" Quantity="1" PositionX="217" PositionY="157"/> <!-- "Satyros" -->
+		<Config Class="353" Range="5" Element="0" Direction="0" Quantity="1" PositionX="216" PositionY="141"/> <!-- "Satyros" -->
+		<Config Class="353" Range="5" Element="0" Direction="0" Quantity="1" PositionX="232" PositionY="121"/> <!-- "Satyros" -->
+		<Config Class="353" Range="5" Element="0" Direction="0" Quantity="1" PositionX="225" PositionY="82"/> <!-- "Satyros" -->
+		<Config Class="353" Range="5" Element="0" Direction="0" Quantity="1" PositionX="227" PositionY="80"/> <!-- "Satyros" -->
+		<Config Class="353" Range="5" Element="0" Direction="0" Quantity="1" PositionX="228" PositionY="83"/> <!-- "Satyros" -->
+		<Config Class="353" Range="5" Element="0" Direction="0" Quantity="1" PositionX="225" PositionY="64"/> <!-- "Satyros" -->
+		<Config Class="353" Range="5" Element="0" Direction="0" Quantity="1" PositionX="227" PositionY="66"/> <!-- "Satyros" -->
+		<Config Class="353" Range="5" Element="0" Direction="0" Quantity="1" PositionX="228" PositionY="64"/> <!-- "Satyros" -->
+		<Config Class="353" Range="5" Element="0" Direction="0" Quantity="1" PositionX="226" PositionY="51"/> <!-- "Satyros" -->
+		<Config Class="353" Range="5" Element="0" Direction="0" Quantity="1" PositionX="222" PositionY="47"/> <!-- "Satyros" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="210" PositionY="39"/> <!-- "Blade Hunter" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="207" PositionY="36"/> <!-- "Blade Hunter" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="221" PositionY="44"/> <!-- "Blade Hunter" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="223" PositionY="41"/> <!-- "Blade Hunter" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="192" PositionY="38"/> <!-- "Blade Hunter" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="177" PositionY="23"/> <!-- "Blade Hunter" -->
+		<Config Class="350" Range="5" Element="0" Direction="0" Quantity="1" PositionX="182" PositionY="20"/> <!-- "Berserker" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="164" PositionY="37"/> <!-- "Blade Hunter" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="166" PositionY="38"/> <!-- "Blade Hunter" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="167" PositionY="36"/> <!-- "Blade Hunter" -->
+		<Config Class="355" Range="5" Element="0" Direction="0" Quantity="1" PositionX="164" PositionY="36"/> <!-- "Kentauros" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="152" PositionY="58"/> <!-- "Blade Hunter" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="154" PositionY="58"/> <!-- "Blade Hunter" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="154" PositionY="56"/> <!-- "Blade Hunter" -->
+		<Config Class="350" Range="5" Element="0" Direction="0" Quantity="1" PositionX="155" PositionY="58"/> <!-- "Berserker" -->
+		<Config Class="350" Range="5" Element="0" Direction="0" Quantity="1" PositionX="151" PositionY="10"/> <!-- "Berserker" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="149" PositionY="13"/> <!-- "Blade Hunter" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="151" PositionY="13"/> <!-- "Blade Hunter" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="152" PositionY="12"/> <!-- "Blade Hunter" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="150" PositionY="12"/> <!-- "Blade Hunter" -->
+		<Config Class="350" Range="5" Element="0" Direction="0" Quantity="1" PositionX="145" PositionY="46"/> <!-- "Berserker" -->
+		<Config Class="355" Range="5" Element="0" Direction="0" Quantity="1" PositionX="137" PositionY="49"/> <!-- "Kentauros" -->
+		<Config Class="355" Range="5" Element="0" Direction="0" Quantity="1" PositionX="142" PositionY="41"/> <!-- "Kentauros" -->
+		<Config Class="355" Range="5" Element="0" Direction="0" Quantity="1" PositionX="118" PositionY="25"/> <!-- "Kentauros" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="120" PositionY="23"/> <!-- "Blade Hunter" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="121" PositionY="26"/> <!-- "Blade Hunter" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="124" PositionY="24"/> <!-- "Blade Hunter" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="122" PositionY="23"/> <!-- "Blade Hunter" -->
+		<Config Class="350" Range="5" Element="0" Direction="0" Quantity="1" PositionX="119" PositionY="25"/> <!-- "Berserker" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="118" PositionY="37"/> <!-- "Blade Hunter" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="122" PositionY="48"/> <!-- "Blade Hunter" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="117" PositionY="62"/> <!-- "Blade Hunter" -->
+		<Config Class="354" Range="5" Element="0" Direction="0" Quantity="1" PositionX="111" PositionY="65"/> <!-- "Blade Hunter" -->
+		<Config Class="356" Range="5" Element="0" Direction="0" Quantity="1" PositionX="88" PositionY="33"/> <!-- "Gigantis" -->
+		<Config Class="356" Range="5" Element="0" Direction="0" Quantity="1" PositionX="89" PositionY="30"/> <!-- "Gigantis" -->
+		<Config Class="356" Range="5" Element="0" Direction="0" Quantity="1" PositionX="86" PositionY="32"/> <!-- "Gigantis" -->
+		<Config Class="350" Range="5" Element="0" Direction="0" Quantity="1" PositionX="89" PositionY="33"/> <!-- "Berserker" -->
+		<Config Class="350" Range="5" Element="0" Direction="0" Quantity="1" PositionX="66" PositionY="22"/> <!-- "Berserker" -->
+		<Config Class="356" Range="5" Element="0" Direction="0" Quantity="1" PositionX="68" PositionY="22"/> <!-- "Gigantis" -->
+		<Config Class="356" Range="5" Element="0" Direction="0" Quantity="1" PositionX="67" PositionY="21"/> <!-- "Gigantis" -->
+		<Config Class="356" Range="5" Element="0" Direction="0" Quantity="1" PositionX="67" PositionY="24"/> <!-- "Gigantis" -->
+		<Config Class="356" Range="5" Element="0" Direction="0" Quantity="1" PositionX="68" PositionY="23"/> <!-- "Gigantis" -->
+		<Config Class="356" Range="5" Element="0" Direction="0" Quantity="1" PositionX="58" PositionY="43"/> <!-- "Gigantis" -->
+		<Config Class="356" Range="5" Element="0" Direction="0" Quantity="1" PositionX="60" PositionY="40"/> <!-- "Gigantis" -->
+		<Config Class="356" Range="5" Element="0" Direction="0" Quantity="1" PositionX="57" PositionY="41"/> <!-- "Gigantis" -->
+		<Config Class="350" Range="5" Element="0" Direction="0" Quantity="1" PositionX="59" PositionY="43"/> <!-- "Berserker" -->
+		<Config Class="350" Range="5" Element="0" Direction="0" Quantity="1" PositionX="49" PositionY="51"/> <!-- "Berserker" -->
+		<Config Class="350" Range="5" Element="0" Direction="0" Quantity="1" PositionX="32" PositionY="73"/> <!-- "Berserker" -->
+		<Config Class="350" Range="5" Element="0" Direction="0" Quantity="1" PositionX="52" PositionY="103"/> <!-- "Berserker" -->
+		<Config Class="554" Range="5" Element="0" Direction="0" Quantity="1" PositionX="101" PositionY="157"/> <!-- "Kentauros Warrior" -->
+		<Config Class="554" Range="5" Element="0" Direction="0" Quantity="1" PositionX="91" PositionY="132"/> <!-- "Kentauros Warrior" -->
+		<Config Class="555" Range="5" Element="0" Direction="0" Quantity="1" PositionX="88" PositionY="124"/> <!-- "Gigantis Warrior" -->
+		<Config Class="555" Range="5" Element="0" Direction="0" Quantity="1" PositionX="141" PositionY="158"/> <!-- "Gigantis Warrior" -->
+		<Config Class="553" Range="5" Element="0" Direction="0" Quantity="1" PositionX="114" PositionY="104"/> <!-- "Berserker Warrior" -->
+		<Config Class="553" Range="5" Element="0" Direction="0" Quantity="1" PositionX="172" PositionY="110"/> <!-- "Berserker Warrior" -->
+		<Config Class="553" Range="5" Element="0" Direction="0" Quantity="1" PositionX="155" PositionY="90"/> <!-- "Berserker Warrior" -->
+		<Config Class="553" Range="5" Element="0" Direction="0" Quantity="1" PositionX="186" PositionY="89"/> <!-- "Berserker Warrior" -->
+		<Config Class="555" Range="5" Element="0" Direction="0" Quantity="1" PositionX="149" PositionY="91"/> <!-- "Gigantis Warrior" -->
+		<Config Class="555" Range="5" Element="0" Direction="0" Quantity="1" PositionX="166" PositionY="111"/> <!-- "Gigantis Warrior" -->
+		<Config Class="555" Range="5" Element="0" Direction="0" Quantity="1" PositionX="180" PositionY="88"/> <!-- "Gigantis Warrior" -->
+		<Config Class="554" Range="5" Element="0" Direction="0" Quantity="1" PositionX="60" PositionY="155"/> <!-- "Kentauros Warrior" -->
+		<Config Class="554" Range="5" Element="0" Direction="0" Quantity="1" PositionX="53" PositionY="138"/> <!-- "Kentauros Warrior" -->
+		<Config Class="554" Range="5" Element="0" Direction="0" Quantity="1" PositionX="78" PositionY="159"/> <!-- "Kentauros Warrior" -->
+		<Config Class="352" Range="5" Element="0" Direction="0" Quantity="1" PositionX="196" PositionY="193"/> <!-- "Iron Rider" -->
+		<Config Class="352" Range="5" Element="0" Direction="0" Quantity="1" PositionX="200" PositionY="191"/> <!-- "Iron Rider" -->
+		<Config Class="352" Range="5" Element="0" Direction="0" Quantity="1" PositionX="195" PositionY="190"/> <!-- "Iron Rider" -->
+		<Config Class="352" Range="5" Element="0" Direction="0" Quantity="1" PositionX="197" PositionY="196"/> <!-- "Iron Rider" -->
+		<Config Class="352" Range="5" Element="0" Direction="0" Quantity="1" PositionX="200" PositionY="180"/> <!-- "Iron Rider" -->
+		<Config Class="352" Range="5" Element="0" Direction="0" Quantity="1" PositionX="185" PositionY="177"/> <!-- "Iron Rider" -->
+		<Config Class="350" Range="5" Element="0" Direction="0" Quantity="1" PositionX="165" PositionY="36"/> <!-- "Berserker" -->
+	</MONSTER>
+	<EVENT/>
+</MonsterSetBase>

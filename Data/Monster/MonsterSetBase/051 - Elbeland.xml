@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC>
+		<Config Class="256" Range="0" Element="0" Direction="1" PositionX="37" PositionY="241"/> <!-- "Lahap" -->
+		<Config Class="415" Range="0" Element="0" Direction="1" PositionX="44" PositionY="229"/> <!-- "Silvia" -->
+		<Config Class="416" Range="0" Element="0" Direction="2" PositionX="29" PositionY="236"/> <!-- "Rhea" -->
+		<Config Class="417" Range="0" Element="0" Direction="2" PositionX="36" PositionY="219"/> <!-- "Marce" -->
+		<Config Class="257" Range="0" Element="0" Direction="3" PositionX="43" PositionY="191"/> <!-- "Shadow Phantom Soldier" -->
+		<Config Class="257" Range="0" Element="0" Direction="3" PositionX="57" PositionY="232"/> <!-- "Shadow Phantom Soldier" -->
+		<Config Class="257" Range="0" Element="0" Direction="1" PositionX="73" PositionY="220"/> <!-- "Shadow Phantom Soldier" -->
+		<Config Class="240" Range="0" Element="0" Direction="1" PositionX="50" PositionY="229"/> <!-- "Safety Guardian" -->
+		<Config Class="385" Range="0" Element="0" Direction="1" PositionX="55" PositionY="243"/> <!-- "Mirage" -->
+		<Config Class="568" Range="0" Element="0" Direction="1" PositionX="55" PositionY="199"/> <!-- "Wandering Merchant Zyro" -->
+		<Config Class="452" Range="0" Element="0" Direction="1" PositionX="46" PositionY="243"/> <!-- "Seed Master" -->
+		<Config Class="540" Range="0" Element="0" Direction="2" PositionX="49" PositionY="216"/> <!-- "Lugard" -->
+		<Config Class="579" Range="0" Element="0" Direction="3" PositionX="20" PositionY="214"/> <!-- "David" -->
+		<Config Class="682" Range="0" Element="0" Direction="2" PositionX="24" PositionY="229"/> <!-- "Monica" -->
+		<Config Class="725" Range="0" Element="0" Direction="1" PositionX="32" PositionY="239"/> <!-- "Priest James" -->
+	</NPC>
+	<SPOT>
+		<Config Class="3" Range="5" Element="0" Direction="0" BeginPosX="113" BeginPosY="218" EndPosX="119" EndPosY="215" Quantity="3" PositionX="113" PositionY="218"/> <!-- "Spider" -->
+		<Config Class="418" Range="5" Element="0" Direction="0" BeginPosX="130" BeginPosY="206" EndPosX="136" EndPosY="203" Quantity="2" PositionX="130" PositionY="206"/> <!-- "Strange Rabbit" -->
+		<Config Class="418" Range="5" Element="0" Direction="0" BeginPosX="122" BeginPosY="194" EndPosX="128" EndPosY="191" Quantity="2" PositionX="122" PositionY="194"/> <!-- "Strange Rabbit" -->
+	</SPOT>
+	<MONSTER>
+		<Config Class="418" Range="3" Element="0" Direction="0" Quantity="1" PositionX="116" PositionY="217"/> <!-- "Strange Rabbit" -->
+		<Config Class="418" Range="5" Element="0" Direction="0" Quantity="1" PositionX="116" PositionY="216"/> <!-- "Strange Rabbit" -->
+		<Config Class="3" Range="3" Element="0" Direction="0" Quantity="1" PositionX="133" PositionY="205"/> <!-- "Spider" -->
+		<Config Class="3" Range="3" Element="0" Direction="0" Quantity="1" PositionX="133" PositionY="204"/> <!-- "Spider" -->
+		<Config Class="421" Range="5" Element="0" Direction="0" Quantity="1" PositionX="134" PositionY="205"/> <!-- "Polluted Butterfly" -->
+		<Config Class="3" Range="5" Element="0" Direction="0" Quantity="1" PositionX="125" PositionY="193"/> <!-- "Spider" -->
+		<Config Class="3" Range="5" Element="0" Direction="0" Quantity="1" PositionX="125" PositionY="192"/> <!-- "Spider" -->
+		<Config Class="421" Range="5" Element="0" Direction="0" Quantity="1" PositionX="126" PositionY="193"/> <!-- "Polluted Butterfly" -->
+		<Config Class="3" Range="5" Element="0" Direction="0" Quantity="1" PositionX="126" PositionY="231"/> <!-- "Spider" -->
+		<Config Class="3" Range="5" Element="0" Direction="0" Quantity="1" PositionX="101" PositionY="206"/> <!-- "Spider" -->
+		<Config Class="418" Range="5" Element="0" Direction="0" Quantity="1" PositionX="137" PositionY="190"/> <!-- "Strange Rabbit" -->
+		<Config Class="418" Range="5" Element="0" Direction="0" Quantity="1" PositionX="109" PositionY="197"/> <!-- "Strange Rabbit" -->
+		<Config Class="418" Range="5" Element="0" Direction="0" Quantity="1" PositionX="97" PositionY="191"/> <!-- "Strange Rabbit" -->
+		<Config Class="418" Range="5" Element="0" Direction="0" Quantity="1" PositionX="123" PositionY="180"/> <!-- "Strange Rabbit" -->
+		<Config Class="418" Range="5" Element="0" Direction="0" Quantity="1" PositionX="38" PositionY="159"/> <!-- "Strange Rabbit" -->
+		<Config Class="418" Range="5" Element="0" Direction="0" Quantity="1" PositionX="36" PositionY="158"/> <!-- "Strange Rabbit" -->
+		<Config Class="418" Range="5" Element="0" Direction="0" Quantity="1" PositionX="64" PositionY="169"/> <!-- "Strange Rabbit" -->
+		<Config Class="418" Range="5" Element="0" Direction="0" Quantity="1" PositionX="79" PositionY="174"/> <!-- "Strange Rabbit" -->
+		<Config Class="418" Range="5" Element="0" Direction="0" Quantity="1" PositionX="24" PositionY="147"/> <!-- "Strange Rabbit" -->
+		<Config Class="418" Range="5" Element="0" Direction="0" Quantity="1" PositionX="32" PositionY="133"/> <!-- "Strange Rabbit" -->
+		<Config Class="421" Range="5" Element="0" Direction="0" Quantity="1" PositionX="49" PositionY="151"/> <!-- "Polluted Butterfly" -->
+		<Config Class="421" Range="5" Element="0" Direction="0" Quantity="1" PositionX="73" PositionY="149"/> <!-- "Polluted Butterfly" -->
+		<Config Class="421" Range="5" Element="0" Direction="0" Quantity="1" PositionX="67" PositionY="136"/> <!-- "Polluted Butterfly" -->
+		<Config Class="421" Range="5" Element="0" Direction="0" Quantity="1" PositionX="81" PositionY="170"/> <!-- "Polluted Butterfly" -->
+		<Config Class="421" Range="5" Element="0" Direction="0" Quantity="1" PositionX="35" PositionY="132"/> <!-- "Polluted Butterfly" -->
+		<Config Class="419" Range="5" Element="0" Direction="0" Quantity="1" PositionX="115" PositionY="108"/> <!-- "Hideous Rabbit" -->
+		<Config Class="419" Range="5" Element="0" Direction="0" Quantity="1" PositionX="135" PositionY="145"/> <!-- "Hideous Rabbit" -->
+		<Config Class="419" Range="5" Element="0" Direction="0" Quantity="1" PositionX="111" PositionY="135"/> <!-- "Hideous Rabbit" -->
+		<Config Class="419" Range="5" Element="0" Direction="0" Quantity="1" PositionX="112" PositionY="157"/> <!-- "Hideous Rabbit" -->
+		<Config Class="419" Range="5" Element="0" Direction="0" Quantity="1" PositionX="136" PositionY="96"/> <!-- "Hideous Rabbit" -->
+		<Config Class="419" Range="5" Element="0" Direction="0" Quantity="1" PositionX="148" PositionY="113"/> <!-- "Hideous Rabbit" -->
+		<Config Class="419" Range="5" Element="0" Direction="0" Quantity="1" PositionX="150" PositionY="134"/> <!-- "Hideous Rabbit" -->
+		<Config Class="421" Range="5" Element="0" Direction="0" Quantity="1" PositionX="96" PositionY="134"/> <!-- "Polluted Butterfly" -->
+		<Config Class="421" Range="5" Element="0" Direction="0" Quantity="1" PositionX="114" PositionY="162"/> <!-- "Polluted Butterfly" -->
+		<Config Class="421" Range="5" Element="0" Direction="0" Quantity="1" PositionX="109" PositionY="108"/> <!-- "Polluted Butterfly" -->
+		<Config Class="421" Range="5" Element="0" Direction="0" Quantity="1" PositionX="95" PositionY="107"/> <!-- "Polluted Butterfly" -->
+		<Config Class="421" Range="5" Element="0" Direction="0" Quantity="1" PositionX="130" PositionY="122"/> <!-- "Polluted Butterfly" -->
+		<Config Class="423" Range="5" Element="0" Direction="0" Quantity="1" PositionX="202" PositionY="186"/> <!-- "Totem Golem" -->
+		<Config Class="423" Range="5" Element="0" Direction="0" Quantity="1" PositionX="185" PositionY="195"/> <!-- "Totem Golem" -->
+		<Config Class="423" Range="5" Element="0" Direction="0" Quantity="1" PositionX="197" PositionY="170"/> <!-- "Totem Golem" -->
+		<Config Class="423" Range="5" Element="0" Direction="0" Quantity="1" PositionX="218" PositionY="144"/> <!-- "Totem Golem" -->
+		<Config Class="423" Range="5" Element="0" Direction="0" Quantity="1" PositionX="228" PositionY="131"/> <!-- "Totem Golem" -->
+		<Config Class="423" Range="5" Element="0" Direction="0" Quantity="1" PositionX="211" PositionY="124"/> <!-- "Totem Golem" -->
+		<Config Class="423" Range="5" Element="0" Direction="0" Quantity="1" PositionX="224" PositionY="115"/> <!-- "Totem Golem" -->
+		<Config Class="423" Range="5" Element="0" Direction="0" Quantity="1" PositionX="223" PositionY="78"/> <!-- "Totem Golem" -->
+		<Config Class="423" Range="5" Element="0" Direction="0" Quantity="1" PositionX="112" PositionY="0"/> <!-- "Totem Golem" -->
+		<Config Class="422" Range="5" Element="0" Direction="0" Quantity="1" PositionX="104" PositionY="46"/> <!-- "Cursed Lich" -->
+		<Config Class="422" Range="5" Element="0" Direction="0" Quantity="1" PositionX="118" PositionY="50"/> <!-- "Cursed Lich" -->
+		<Config Class="422" Range="5" Element="0" Direction="0" Quantity="1" PositionX="103" PositionY="68"/> <!-- "Cursed Lich" -->
+		<Config Class="422" Range="5" Element="0" Direction="0" Quantity="1" PositionX="103" PositionY="28"/> <!-- "Cursed Lich" -->
+		<Config Class="422" Range="5" Element="0" Direction="0" Quantity="1" PositionX="79" PositionY="18"/> <!-- "Cursed Lich" -->
+		<Config Class="422" Range="5" Element="0" Direction="0" Quantity="1" PositionX="82" PositionY="15"/> <!-- "Cursed Lich" -->
+		<Config Class="422" Range="5" Element="0" Direction="0" Quantity="1" PositionX="83" PositionY="19"/> <!-- "Cursed Lich" -->
+		<Config Class="422" Range="5" Element="0" Direction="0" Quantity="1" PositionX="88" PositionY="37"/> <!-- "Cursed Lich" -->
+		<Config Class="422" Range="5" Element="0" Direction="0" Quantity="1" PositionX="92" PositionY="51"/> <!-- "Cursed Lich" -->
+		<Config Class="420" Range="5" Element="0" Direction="0" Quantity="1" PositionX="46" PositionY="76"/> <!-- "Werewolf" -->
+		<Config Class="420" Range="5" Element="0" Direction="0" Quantity="1" PositionX="55" PositionY="65"/> <!-- "Werewolf" -->
+		<Config Class="420" Range="5" Element="0" Direction="0" Quantity="1" PositionX="79" PositionY="48"/> <!-- "Werewolf" -->
+		<Config Class="420" Range="5" Element="0" Direction="0" Quantity="1" PositionX="85" PositionY="57"/> <!-- "Werewolf" -->
+		<Config Class="420" Range="5" Element="0" Direction="0" Quantity="1" PositionX="70" PositionY="59"/> <!-- "Werewolf" -->
+		<Config Class="420" Range="5" Element="0" Direction="0" Quantity="1" PositionX="57" PositionY="88"/> <!-- "Werewolf" -->
+		<Config Class="420" Range="5" Element="0" Direction="0" Quantity="1" PositionX="83" PositionY="92"/> <!-- "Werewolf" -->
+		<Config Class="422" Range="5" Element="0" Direction="0" Quantity="1" PositionX="120" PositionY="47"/> <!-- "Cursed Lich" -->
+		<Config Class="422" Range="5" Element="0" Direction="0" Quantity="1" PositionX="122" PositionY="50"/> <!-- "Cursed Lich" -->
+		<Config Class="422" Range="5" Element="0" Direction="0" Quantity="1" PositionX="17" PositionY="176"/> <!-- "Cursed Lich" -->
+		<Config Class="422" Range="5" Element="0" Direction="0" Quantity="1" PositionX="47" PositionY="89"/> <!-- "Cursed Lich" -->
+		<Config Class="422" Range="5" Element="0" Direction="0" Quantity="1" PositionX="128" PositionY="29"/> <!-- "Cursed Lich" -->
+		<Config Class="422" Range="5" Element="0" Direction="0" Quantity="1" PositionX="132" PositionY="29"/> <!-- "Cursed Lich" -->
+		<Config Class="422" Range="5" Element="0" Direction="0" Quantity="1" PositionX="130" PositionY="28"/> <!-- "Cursed Lich" -->
+		<Config Class="422" Range="5" Element="0" Direction="0" Quantity="1" PositionX="132" PositionY="28"/> <!-- "Cursed Lich" -->
+		<Config Class="422" Range="5" Element="0" Direction="0" Quantity="1" PositionX="130" PositionY="30"/> <!-- "Cursed Lich" -->
+		<Config Class="422" Range="5" Element="0" Direction="0" Quantity="1" PositionX="130" PositionY="31"/> <!-- "Cursed Lich" -->
+		<Config Class="420" Range="5" Element="0" Direction="0" Quantity="1" PositionX="71" PositionY="74"/> <!-- "Werewolf" -->
+		<Config Class="420" Range="5" Element="0" Direction="0" Quantity="1" PositionX="72" PositionY="77"/> <!-- "Werewolf" -->
+		<Config Class="420" Range="5" Element="0" Direction="0" Quantity="1" PositionX="69" PositionY="76"/> <!-- "Werewolf" -->
+		<Config Class="420" Range="5" Element="0" Direction="0" Quantity="1" PositionX="73" PositionY="74"/> <!-- "Werewolf" -->
+		<Config Class="420" Range="5" Element="0" Direction="0" Quantity="1" PositionX="70" PositionY="77"/> <!-- "Werewolf" -->
+		<Config Class="421" Range="5" Element="0" Direction="0" Quantity="1" PositionX="114" PositionY="105"/> <!-- "Polluted Butterfly" -->
+		<Config Class="421" Range="5" Element="0" Direction="0" Quantity="1" PositionX="112" PositionY="108"/> <!-- "Polluted Butterfly" -->
+		<Config Class="421" Range="5" Element="0" Direction="0" Quantity="1" PositionX="114" PositionY="107"/> <!-- "Polluted Butterfly" -->
+		<Config Class="419" Range="5" Element="0" Direction="0" Quantity="1" PositionX="144" PositionY="136"/> <!-- "Hideous Rabbit" -->
+		<Config Class="419" Range="5" Element="0" Direction="0" Quantity="1" PositionX="146" PositionY="139"/> <!-- "Hideous Rabbit" -->
+		<Config Class="419" Range="5" Element="0" Direction="0" Quantity="1" PositionX="143" PositionY="139"/> <!-- "Hideous Rabbit" -->
+		<Config Class="420" Range="5" Element="0" Direction="0" Quantity="1" PositionX="73" PositionY="68"/> <!-- "Werewolf" -->
+		<Config Class="420" Range="5" Element="0" Direction="0" Quantity="1" PositionX="73" PositionY="67"/> <!-- "Werewolf" -->
+		<Config Class="420" Range="5" Element="0" Direction="0" Quantity="1" PositionX="72" PositionY="67"/> <!-- "Werewolf" -->
+		<Config Class="423" Range="5" Element="0" Direction="0" Quantity="1" PositionX="193" PositionY="141"/> <!-- "Totem Golem" -->
+		<Config Class="423" Range="5" Element="0" Direction="0" Quantity="1" PositionX="194" PositionY="139"/> <!-- "Totem Golem" -->
+		<Config Class="423" Range="5" Element="0" Direction="0" Quantity="1" PositionX="196" PositionY="141"/> <!-- "Totem Golem" -->
+		<Config Class="423" Range="5" Element="0" Direction="0" Quantity="1" PositionX="191" PositionY="140"/> <!-- "Totem Golem" -->
+		<Config Class="421" Range="5" Element="0" Direction="0" Quantity="1" PositionX="136" PositionY="144"/> <!-- "Polluted Butterfly" -->
+		<Config Class="421" Range="5" Element="0" Direction="0" Quantity="1" PositionX="134" PositionY="144"/> <!-- "Polluted Butterfly" -->
+		<Config Class="421" Range="5" Element="0" Direction="0" Quantity="1" PositionX="136" PositionY="146"/> <!-- "Polluted Butterfly" -->
+		<Config Class="423" Range="5" Element="0" Direction="0" Quantity="1" PositionX="176" PositionY="175"/> <!-- "Totem Golem" -->
+		<Config Class="423" Range="5" Element="0" Direction="0" Quantity="1" PositionX="179" PositionY="172"/> <!-- "Totem Golem" -->
+		<Config Class="423" Range="5" Element="0" Direction="0" Quantity="1" PositionX="180" PositionY="176"/> <!-- "Totem Golem" -->
+		<Config Class="423" Range="5" Element="0" Direction="0" Quantity="1" PositionX="176" PositionY="179"/> <!-- "Totem Golem" -->
+		<Config Class="3" Range="5" Element="0" Direction="0" Quantity="1" PositionX="38" PositionY="158"/> <!-- "Spider" -->
+		<Config Class="3" Range="5" Element="0" Direction="0" Quantity="1" PositionX="36" PositionY="160"/> <!-- "Spider" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="189" PositionY="92"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="191" PositionY="92"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="189" PositionY="90"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="186" PositionY="92"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="188" PositionY="94"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="167" PositionY="90"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="169" PositionY="91"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="168" PositionY="89"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="170" PositionY="90"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="171" PositionY="91"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="170" PositionY="89"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="157" PositionY="63"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="157" PositionY="66"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="160" PositionY="66"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="159" PositionY="63"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="155" PositionY="61"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="172" PositionY="70"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="183" PositionY="75"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="153" PositionY="79"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="172" PositionY="58"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="152" PositionY="50"/> <!-- "Grizzly" -->
+		<Config Class="424" Range="5" Element="0" Direction="0" Quantity="1" PositionX="145" PositionY="65"/> <!-- "Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="170" PositionY="26"/> <!-- "Captain Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="169" PositionY="23"/> <!-- "Captain Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="172" PositionY="24"/> <!-- "Captain Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="173" PositionY="29"/> <!-- "Captain Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="168" PositionY="29"/> <!-- "Captain Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="204" PositionY="21"/> <!-- "Captain Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="208" PositionY="24"/> <!-- "Captain Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="208" PositionY="20"/> <!-- "Captain Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="211" PositionY="23"/> <!-- "Captain Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="207" PositionY="16"/> <!-- "Captain Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="211" PositionY="20"/> <!-- "Captain Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="197" PositionY="50"/> <!-- "Captain Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="199" PositionY="48"/> <!-- "Captain Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="202" PositionY="53"/> <!-- "Captain Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="203" PositionY="48"/> <!-- "Captain Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="206" PositionY="51"/> <!-- "Captain Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="207" PositionY="47"/> <!-- "Captain Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="226" PositionY="51"/> <!-- "Captain Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="224" PositionY="48"/> <!-- "Captain Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="228" PositionY="48"/> <!-- "Captain Grizzly" -->
+		<Config Class="425" Range="5" Element="0" Direction="0" Quantity="1" PositionX="228" PositionY="51"/> <!-- "Captain Grizzly" -->
+	</MONSTER>
+	<EVENT/>
+</MonsterSetBase>

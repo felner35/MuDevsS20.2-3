@@ -1,0 +1,1671 @@
+08:10:46 [OK] Connected to DataServer successfully
+08:10:47 [ServerInfo] CashShop loaded successfully
+08:10:47 [ServerInfo] ChaosMix loaded successfully
+08:10:48 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:0][MissionInx0:2]
+08:10:48 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:1][MissionInx0:0]
+08:10:48 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:1][MissionInx1:4]
+08:10:48 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:2][MissionInx0:3]
+08:10:48 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:3][MissionInx0:2]
+08:10:48 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:3][MissionInx1:4]
+08:10:48 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:4][MissionInx0:0]
+08:10:48 [DGMonsterSoulConverterWeeklyMissionInfoRecv][Expire Mission Info] 2026-01-22 AM09:30
+08:10:48 [DGImperialGuardianRenewalWeeklyInfoRecv][UpdateType:3] MainAttribute:2
+08:10:48 [BattlePass][BattlePassCurrectID][uType:0] [BattlePassID:1][StartDate:2026-01-01 AM12:00][EndDate:2026-01-30 PM11:59]
+08:10:49 [ExpPenalty] ExperiencieModule loaded
+08:10:49 [ServerInfo] Character loaded successfully
+08:10:50 [ServerInfo] Command loaded successfully
+08:10:50 [AntiDDoS] Status: 1
+08:10:52 [Language] Load English.xml language definition
+08:10:52 SYSTEM SCRIPTS WELCOME - OK - By RafaelxD
+08:10:52 [WerewolfWarp] Loaded successfully.
+08:10:52 [ServerInfo] Common loaded successfully
+08:10:55 [ServerInfo] Event loaded successfully
+08:11:20 [ServerInfo] EventItemBag loaded successfully
+08:11:20 [ServerInfo] Hack loaded successfully
+08:11:59 [ServerInfo] Item loaded successfully
+08:12:09 [OK] Disconnected from DataServer
+08:14:36 [OK] Connected to DataServer successfully
+08:14:36 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:0][MissionInx0:2]
+08:14:36 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:1][MissionInx0:0]
+08:14:36 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:1][MissionInx1:4]
+08:14:36 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:2][MissionInx0:3]
+08:14:36 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:3][MissionInx0:2]
+08:14:36 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:3][MissionInx1:4]
+08:14:36 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:4][MissionInx0:0]
+08:14:36 [DGMonsterSoulConverterWeeklyMissionInfoRecv][Expire Mission Info] 2026-01-22 AM09:30
+08:14:36 [DGImperialGuardianRenewalWeeklyInfoRecv][UpdateType:3] MainAttribute:2
+08:14:36 [BattlePass][BattlePassCurrectID][uType:0] [BattlePassID:1][StartDate:2026-01-01 AM12:00][EndDate:2026-01-30 PM11:59]
+08:14:36 [ServerInfo] CashShop loaded successfully
+08:14:36 [ServerInfo] ChaosMix loaded successfully
+08:14:36 [ExpPenalty] ExperiencieModule loaded
+08:14:36 [ServerInfo] Character loaded successfully
+08:14:36 [ServerInfo] Command loaded successfully
+08:14:36 [AntiDDoS] Status: 1
+08:14:36 [Language] Load English.xml language definition
+08:14:36 SYSTEM SCRIPTS WELCOME - OK - By RafaelxD
+08:14:36 [WerewolfWarp] Loaded successfully.
+08:14:36 [ServerInfo] Common loaded successfully
+08:14:37 [ServerInfo] Event loaded successfully
+08:14:38 [ServerInfo] EventItemBag loaded successfully
+08:14:38 [ServerInfo] Hack loaded successfully
+08:14:38 [ServerInfo] Item loaded successfully
+08:14:39 [ServerInfo] Monster loaded successfully
+08:14:39 [ServerInfo] Custom loaded successfully
+08:14:39 [ServerInfo] Move loaded successfully
+08:14:39 [ServerInfo] Quest loaded successfully
+08:14:39 [ServerInfo] Shop loaded successfully
+08:14:40 [ServerInfo] Skill loaded successfully
+08:14:40 [ServerInfo] Util loaded successfully
+08:14:40 [Blood Castle] (1) SetState BLANK
+08:14:40 [Blood Castle] (2) SetState BLANK
+08:14:40 [Blood Castle] (3) SetState BLANK
+08:14:40 [Blood Castle] (4) SetState BLANK
+08:14:40 [Blood Castle] (5) SetState BLANK
+08:14:40 [Blood Castle] (6) SetState BLANK
+08:14:40 [Blood Castle] (7) SetState BLANK
+08:14:40 [Blood Castle] (8) SetState BLANK
+08:14:40 [Castle Deep] SetState BLANK
+08:14:40 [Chaos Castle] (1) SetState BLANK
+08:14:40 [Chaos Castle] (2) SetState BLANK
+08:14:40 [Chaos Castle] (3) SetState BLANK
+08:14:40 [Chaos Castle] (4) SetState BLANK
+08:14:40 [Chaos Castle] (5) SetState BLANK
+08:14:40 [Chaos Castle] (6) SetState BLANK
+08:14:40 [Chaos Castle] (7) SetState BLANK
+08:14:40 [Chaos Castle Survival] SetState BLANK
+08:14:40 [Devil Square] (1) SetState BLANK
+08:14:40 [Devil Square] (2) SetState BLANK
+08:14:40 [Devil Square] (3) SetState BLANK
+08:14:40 [Devil Square] (4) SetState BLANK
+08:14:40 [Devil Square] (5) SetState BLANK
+08:14:40 [Devil Square] (6) SetState BLANK
+08:14:40 [Devil Square] (7) SetState BLANK
+08:14:40 [ ITR ] [IllusionTemple_EventInit] Illusion Temple Renewal match event initialization
+08:14:40 [ITR] TempleNumber Reset :[0]
+08:14:40 [ ITR ] (0) Sync Open Time. [946]min remain
+08:14:40 [ITR] TempleNumber Reset :[1]
+08:14:40 [ ITR ] (1) Sync Open Time. [946]min remain
+08:14:40 [ITR] TempleNumber Reset :[2]
+08:14:40 [ ITR ] (2) Sync Open Time. [946]min remain
+08:14:40 [ITR] TempleNumber Reset :[3]
+08:14:40 [ ITR ] (3) Sync Open Time. [946]min remain
+08:14:40 [ITR] TempleNumber Reset :[4]
+08:14:40 [ ITR ] (4) Sync Open Time. [946]min remain
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:658, Map:45, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:659, Map:45, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:660, Map:45, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:661, Map:45, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:662, Map:45, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:663, Map:45, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:664, Map:45, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:665, Map:45, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:666, Map:45, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:667, Map:45, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:668, Map:45, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:658, Map:46, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:659, Map:46, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:660, Map:46, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:661, Map:46, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:662, Map:46, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:663, Map:46, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:664, Map:46, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:665, Map:46, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:666, Map:46, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:667, Map:46, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:668, Map:46, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:658, Map:47, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:659, Map:47, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:660, Map:47, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:661, Map:47, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:662, Map:47, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:663, Map:47, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:664, Map:47, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:665, Map:47, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:666, Map:47, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:667, Map:47, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:668, Map:47, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:658, Map:48, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:659, Map:48, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:660, Map:48, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:661, Map:48, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:662, Map:48, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:663, Map:48, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:664, Map:48, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:665, Map:48, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:666, Map:48, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:667, Map:48, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:668, Map:48, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:658, Map:49, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:659, Map:49, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:660, Map:49, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:661, Map:49, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:662, Map:49, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:663, Map:49, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:664, Map:49, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:665, Map:49, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:666, Map:49, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:667, Map:49, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+08:14:40 [ ITR ][AddITRNpcInfo] NpcID:668, Map:49, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+08:14:40 [ ITL ] [IllusionTempleLeague_EventInit] event reset
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:658, Map:98, Dis:0, X:169, Y:84, Dir:2 ,byMapTagNpcIdentNo:0
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:659, Map:98, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:660, Map:98, Dis:0, X:151, Y:118, Dir:0 ,byMapTagNpcIdentNo:2
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:661, Map:98, Dis:0, X:151, Y:87, Dir:0 ,byMapTagNpcIdentNo:3
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:662, Map:98, Dis:0, X:166, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:663, Map:98, Dis:0, X:173, Y:66, Dir:0 ,byMapTagNpcIdentNo:5
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:664, Map:98, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:665, Map:98, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:666, Map:98, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:667, Map:98, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:668, Map:98, Dis:0, X:207, Y:47, Dir:0 ,byMapTagNpcIdentNo:10
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:658, Map:99, Dis:0, X:169, Y:84, Dir:2 ,byMapTagNpcIdentNo:0
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:659, Map:99, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:660, Map:99, Dis:0, X:151, Y:118, Dir:0 ,byMapTagNpcIdentNo:2
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:661, Map:99, Dis:0, X:151, Y:87, Dir:0 ,byMapTagNpcIdentNo:3
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:662, Map:99, Dis:0, X:166, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:663, Map:99, Dis:0, X:173, Y:66, Dir:0 ,byMapTagNpcIdentNo:5
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:664, Map:99, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:665, Map:99, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:666, Map:99, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:667, Map:99, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+08:14:40 [ ITL ][AddITLNpcInfo] NpcID:668, Map:99, Dis:0, X:207, Y:47, Dir:0 ,byMapTagNpcIdentNo:10
+08:14:40 [AcheronGuardian] Sync Start Time. [225] min remain
+08:14:40 [BossFightSystem][SetMonster][Group:0][Class:275][Map:36][X:26][Y:76]
+08:14:40 [BossFightSystem][SetMonster][Group:1][Class:561][Map:56][X:127][Y:162]
+08:14:40 [BossFightSystem][SetMonster][Group:1][Class:560][Map:56][X:127][Y:162]
+08:14:40 [BossFightSystem][SetMonster][Group:1][Class:560][Map:56][X:127][Y:162]
+08:14:40 [BossFightSystem][SetMonster][Group:1][Class:560][Map:56][X:127][Y:162]
+08:14:40 [BossFightSystem][SetMonster][Group:1][Class:560][Map:56][X:127][Y:162]
+08:14:40 [BossFightSystem][SetMonster][Group:1][Class:560][Map:56][X:127][Y:162]
+08:14:40 [BossFightSystem][SetMonster][Group:1][Class:560][Map:56][X:127][Y:162]
+08:14:40 [BossFightSystem][SetMonster][Group:1][Class:560][Map:56][X:127][Y:162]
+08:14:40 [BossFightSystem][SetMonster][Group:0][Class:673][Map:100][X:126][Y:108]
+08:14:40 [BossFightSystem][SetMonster][Group:0][Class:716][Map:110][X:147][Y:141]
+08:14:40 [BossFightSystem][SetMonster][Group:0][Class:735][Map:112][X:24][Y:123]
+08:14:40 [BossFightSystem][SetMonster][Group:0][Class:746][Map:113][X:30][Y:218]
+08:14:40 [BossFightSystem][SetMonster][Group:0][Class:790][Map:122][X:184][Y:18]
+08:14:40 [ RAKLION ] State(0) -> END
+08:14:40 [ RAKLION ] [ BossEggDelete ] : BossEgg(0 ea)
+08:14:40 [ RAKLION ] [ DeleteSummonMonster ] Delete All SummonMonster
+08:14:40 [ RAKLION ] [ BossEggRegen ] : BossEgg(15 ea)
+08:14:40 [Bot Hide][0] (BotHideDW) Sync Start Time. [225] min remain
+08:14:40 [Bot Hide][0] (BotHideDW) SetState EMPTY
+08:14:40 [Bot Hide][1] (BotHideBK) Sync Start Time. [285] min remain
+08:14:40 [Bot Hide][1] (BotHideBK) SetState EMPTY
+08:14:40 [Bot Hide][2] (BotHideFE) Sync Start Time. [345] min remain
+08:14:40 [Bot Hide][2] (BotHideFE) SetState EMPTY
+08:14:40 [Bot Hide][3] (BotHideMG) Sync Start Time. [405] min remain
+08:14:40 [Bot Hide][3] (BotHideMG) SetState EMPTY
+08:14:40 [Bot Hide][4] (BotHideDL) Sync Start Time. [465] min remain
+08:14:40 [Bot Hide][4] (BotHideDL) SetState EMPTY
+08:14:40 [Bot Hide][5] (BotHideSU) Sync Start Time. [525] min remain
+08:14:40 [Bot Hide][5] (BotHideSU) SetState EMPTY
+08:14:40 [Bot Hide][6] (BotHideRF) Sync Start Time. [585] min remain
+08:14:40 [Bot Hide][6] (BotHideRF) SetState EMPTY
+08:14:40 [ArcaBattle] ArcaBattle Proc State [0]
+08:14:40 [Bot Hide][7] (BotHideGL) Sync Start Time. [645] min remain
+08:14:40 [Bot Hide][7] (BotHideGL) SetState EMPTY
+08:14:40 [Bot Hide][8] (BotHideRW) Sync Start Time. [705] min remain
+08:14:40 [Bot Hide][8] (BotHideRW) SetState EMPTY
+08:14:40 [AcheronGuardian] Acheron Event Play [1]
+08:14:40 [Bot Hide][9] (BotHideSL) Sync Start Time. [765] min remain
+08:14:40 [Bot Hide][9] (BotHideSL) SetState EMPTY
+08:14:40 [Bot Hide][10] (BotHideGC) Sync Start Time. [825] min remain
+08:14:40 [Bot Hide][10] (BotHideGC) SetState EMPTY
+08:14:40 [Bot Hide][11] (BotHideKM) Sync Start Time. [885] min remain
+08:14:40 [Bot Hide][11] (BotHideKM) SetState EMPTY
+08:14:40 [Bot Hide][12] (BotHideLM) Sync Start Time. [945] min remain
+08:14:40 [Bot Hide][12] (BotHideLM) SetState EMPTY
+08:14:40 [Bot Hide][13] (BotHideIK) Sync Start Time. [1005] min remain
+08:14:40 [Bot Hide][13] (BotHideIK) SetState EMPTY
+08:14:40 [Boss Battle Event] Sync Start Time. [950] min remain
+08:14:40 [Boss Battle Event] SetState EMPTY
+08:14:40 [gObjSetPosMonster][GetPosition] Location Error number:159 - Type:2 - MonsterClass:12 - Map:1 - Dis:5 - X:186 - Y:197 - Dir :0 - TX:0 - TY:0 - Element:0
+08:14:40 [gObjSetPosMonster][GetPosition] Location Error number:172 - Type:2 - MonsterClass:15 - Map:1 - Dis:5 - X:205 - Y:-1 - Dir :0 - TX:0 - TY:0 - Element:0
+08:14:40 [gObjSetPosMonster][GetPosition] Location Error number:190 - Type:2 - MonsterClass:15 - Map:1 - Dis:5 - X:152 - Y:2 - Dir :0 - TX:0 - TY:0 - Element:0
+08:14:40 [gObjSetPosMonster][GetPosition] Location Error number:214 - Type:2 - MonsterClass:9 - Map:1 - Dis:5 - X:140 - Y:13 - Dir :0 - TX:0 - TY:0 - Element:0
+08:14:40 [gObjSetPosMonster][GetPosition] Location Error number:228 - Type:2 - MonsterClass:8 - Map:1 - Dis:5 - X:57 - Y:22 - Dir :0 - TX:0 - TY:0 - Element:0
+08:14:40 [gObjSetPosMonster][GetPosition] Location Error number:217 - Type:2 - MonsterClass:52 - Map:7 - Dis:5 - X:78 - Y:2 - Dir :0 - TX:0 - TY:0 - Element:0
+08:14:40 [gObjSetPosMonster][GetPosition] Location Error number:10 - Type:2 - MonsterClass:177 - Map:25 - Dis:30 - X:59 - Y:6 - Dir :4 - TX:0 - TY:0 - Element:0
+08:14:40 [gObjSetPosMonster][GetPosition] Location Error number:10 - Type:2 - MonsterClass:193 - Map:27 - Dis:30 - X:63 - Y:6 - Dir :2 - TX:0 - TY:0 - Element:0
+08:14:40 [gObjSetPosMonster][GetPosition] Location Error number:13 - Type:2 - MonsterClass:332 - Map:36 - Dis:30 - X:68 - Y:6 - Dir :6 - TX:0 - TY:0 - Element:0
+08:14:40 [gObjSetPosMonster][GetPosition] Location Error number:113 - Type:2 - MonsterClass:423 - Map:51 - Dis:5 - X:113 - Y:1 - Dir :0 - TX:0 - TY:0 - Element:0
+08:14:40 [gObjSetPosMonster][GetPosition] Location Error number:132 - Type:2 - MonsterClass:422 - Map:51 - Dis:5 - X:19 - Y:173 - Dir :0 - TX:0 - TY:0 - Element:0
+08:14:40 [gObjSetPosMonster][GetPosition] Location Error number:22 - Type:1 - MonsterClass:689 - Map:100 - Dis:0 - X:137 - Y:132 - Dir :3 - TX:138 - TY:133 - Element:0
+08:14:41 [FreeChannelSwitch] [Add Server] [ServerCode:20][cur:0/max:100]
+08:14:41 [ KANTURU ][ Map Attr Change ] Map(0) State(0) DetailState(0)
+08:14:41 [ KANTURU ] State(0) -> STANDBY
+08:14:41 [ KANTURU ][ BattleStanby ] State(0) -> START
+08:14:41 [ RAKLION ] State(10) -> IDLE
+08:14:41 [ArcaBattle] ArcaBattle Proc State [0]
+08:14:41 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:2) 
+08:14:41 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:3) 
+08:14:41 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:4) 
+08:14:41 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:2) 
+08:14:41 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:3) 
+08:14:41 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:4) 
+08:14:41 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:2) 
+08:14:41 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:3) 
+08:14:41 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:4) 
+08:15:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:42][Map:3][X:148][Y:219]
+08:17:07 [ObjectManager][20100] AddClient (10.20.30.102)
+08:17:09 [ObjectManager][20100] AddAccountInfo (admin2)
+08:17:13 [Gremory Case][GDGremoryCaseReqItemListSend][Account:admin2][Name:ADMIN][AccountIndex:5][CharacterIndex:7] Request to load Gremory Case item list
+08:17:13 [BlockChat][GDReqBlockChatList] Send Request Block List
+08:17:13 [ObjectManager][20100] AddCharacterInfo (ADMIN)
+08:17:13 [PMATCHING_R][CreateParty PNum:0 LeaderName:ADMIN
+08:17:13 PartyMember(1) :[admin2][ADMIN], 
+08:17:13 [Gremory Case][DGGremoryCaseReqItemListRecv][Account:admin2][Name:ADMIN] Received item list [Character:0]-[Server:0]-[MuMobil:0]-[Private:0]
+08:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:43][Map:0][X:42][Y:199]
+08:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:43][Map:0][X:104][Y:201]
+08:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:43][Map:0][X:21][Y:190]
+08:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:43][Map:0][X:224][Y:193]
+08:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:43][Map:0][X:61][Y:216]
+08:25:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:53][Map:2][X:102][Y:184]
+08:25:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:53][Map:2][X:134][Y:79]
+08:25:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:53][Map:2][X:74][Y:99]
+08:25:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:53][Map:2][X:167][Y:208]
+08:25:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:53][Map:2][X:33][Y:232]
+08:25:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:54][Map:2][X:27][Y:42]
+08:25:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:54][Map:2][X:154][Y:139]
+08:25:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:54][Map:2][X:64][Y:158]
+08:25:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:54][Map:2][X:145][Y:125]
+08:25:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:54][Map:2][X:96][Y:106]
+08:25:00 [InvasionManager][SetMonster][Group:3][Value:0][Class:78][Map:3][X:53][Y:66]
+08:25:00 [InvasionManager][SetMonster][Group:3][Value:0][Class:78][Map:3][X:33][Y:109]
+08:25:00 [InvasionManager][SetMonster][Group:3][Value:0][Class:78][Map:3][X:217][Y:125]
+08:25:00 [InvasionManager][SetMonster][Group:3][Value:0][Class:78][Map:3][X:88][Y:204]
+08:25:00 [InvasionManager][SetMonster][Group:3][Value:0][Class:78][Map:3][X:134][Y:225]
+08:25:00 [InvasionManager][SetMonster][Group:4][Value:2][Class:79][Map:3][X:114][Y:177]
+08:25:00 [InvasionManager][SetMonster][Group:5][Value:0][Class:80][Map:7][X:139][Y:168]
+08:25:00 [InvasionManager][SetMonster][Group:5][Value:0][Class:80][Map:7][X:29][Y:113]
+08:25:00 [InvasionManager][SetMonster][Group:5][Value:0][Class:80][Map:7][X:200][Y:55]
+08:25:00 [InvasionManager][SetMonster][Group:6][Value:0][Class:81][Map:7][X:163][Y:58]
+08:25:00 [InvasionManager][SetMonster][Group:6][Value:0][Class:81][Map:7][X:35][Y:53]
+08:25:00 [InvasionManager][SetMonster][Group:6][Value:0][Class:81][Map:7][X:184][Y:52]
+08:25:00 [InvasionManager][SetMonster][Group:6][Value:0][Class:81][Map:7][X:222][Y:187]
+08:25:00 [InvasionManager][SetMonster][Group:6][Value:0][Class:81][Map:7][X:215][Y:182]
+08:25:00 [InvasionManager][SetMonster][Group:7][Value:0][Class:82][Map:8][X:94][Y:87]
+08:25:00 [InvasionManager][SetMonster][Group:7][Value:0][Class:82][Map:8][X:97][Y:148]
+08:25:00 [InvasionManager][SetMonster][Group:7][Value:0][Class:82][Map:8][X:151][Y:203]
+08:25:00 [InvasionManager][SetMonster][Group:8][Value:0][Class:83][Map:8][X:80][Y:165]
+08:25:00 [InvasionManager][SetMonster][Group:8][Value:0][Class:83][Map:8][X:151][Y:151]
+08:25:00 [InvasionManager][SetMonster][Group:8][Value:0][Class:83][Map:8][X:146][Y:58]
+08:25:00 [InvasionManager][SetMonster][Group:8][Value:0][Class:83][Map:8][X:16][Y:98]
+08:25:00 [InvasionManager][SetMonster][Group:8][Value:0][Class:83][Map:8][X:97][Y:165]
+08:25:00 [InvasionManager][SetMonster][Group:9][Value:0][Class:493][Map:1][X:11][Y:86]
+08:25:00 [InvasionManager][SetMonster][Group:9][Value:0][Class:493][Map:1][X:21][Y:89]
+08:25:00 [InvasionManager][SetMonster][Group:9][Value:0][Class:493][Map:1][X:6][Y:112]
+08:25:00 [InvasionManager][SetMonster][Group:10][Value:0][Class:494][Map:4][X:200][Y:116]
+08:25:00 [InvasionManager][SetMonster][Group:10][Value:0][Class:494][Map:4][X:108][Y:206]
+08:25:00 [InvasionManager][SetMonster][Group:10][Value:0][Class:494][Map:4][X:37][Y:208]
+08:25:00 [InvasionManager][SetMonster][Group:11][Value:0][Class:495][Map:33][X:57][Y:113]
+08:25:00 [InvasionManager][SetMonster][Group:11][Value:0][Class:495][Map:33][X:102][Y:160]
+08:25:00 [InvasionManager][SetMonster][Group:11][Value:0][Class:495][Map:33][X:222][Y:59]
+08:25:00 [InvasionManager][SetMonster][Group:12][Value:0][Class:496][Map:10][X:34][Y:85]
+08:25:00 [InvasionManager][SetMonster][Group:12][Value:0][Class:496][Map:10][X:52][Y:140]
+08:25:00 [InvasionManager][SetMonster][Group:12][Value:0][Class:496][Map:10][X:77][Y:88]
+08:25:00 [InvasionManager][SetMonster][Group:13][Value:0][Class:497][Map:37][X:120][Y:59]
+08:25:00 [InvasionManager][SetMonster][Group:13][Value:0][Class:497][Map:37][X:49][Y:151]
+08:25:00 [InvasionManager][SetMonster][Group:13][Value:0][Class:497][Map:37][X:34][Y:59]
+08:25:00 [InvasionManager][SetMonster][Group:14][Value:0][Class:498][Map:38][X:179][Y:103]
+08:25:00 [InvasionManager][SetMonster][Group:14][Value:0][Class:498][Map:38][X:111][Y:154]
+08:25:00 [InvasionManager][SetMonster][Group:14][Value:0][Class:498][Map:38][X:136][Y:136]
+08:25:00 [InvasionManager][SetMonster][Group:15][Value:0][Class:499][Map:57][X:222][Y:109]
+08:25:00 [InvasionManager][SetMonster][Group:15][Value:0][Class:499][Map:57][X:34][Y:120]
+08:25:00 [InvasionManager][SetMonster][Group:15][Value:0][Class:499][Map:57][X:130][Y:126]
+08:25:00 [InvasionManager][SetMonster][Group:16][Value:0][Class:500][Map:56][X:212][Y:88]
+08:25:00 [InvasionManager][SetMonster][Group:16][Value:0][Class:500][Map:56][X:210][Y:143]
+08:25:00 [InvasionManager][SetMonster][Group:16][Value:0][Class:500][Map:56][X:106][Y:182]
+08:25:00 [InvasionManager][SetMonster][Group:17][Value:1][Class:501][Map:57][X:153][Y:116]
+08:25:00 [InvasionManager][SetMonster][Group:18][Value:0][Class:502][Map:51][X:49][Y:69]
+08:25:00 [InvasionManager][SetMonster][Group:18][Value:0][Class:502][Map:51][X:124][Y:134]
+08:25:00 [InvasionManager][SetMonster][Group:18][Value:0][Class:502][Map:51][X:110][Y:157]
+08:25:00 [InvasionManager][SetMonster][Group:18][Value:0][Class:502][Map:51][X:232][Y:152]
+08:25:00 [InvasionManager][SetMonster][Group:18][Value:0][Class:502][Map:51][X:128][Y:207]
+08:28:03 [ServerInfo] EventItemBag loaded successfully
+08:28:07 [AntiDDoS] Status: 1
+08:28:07 [Language] Load English.xml language definition
+08:28:07 SYSTEM SCRIPTS WELCOME - OK - By RafaelxD
+08:28:08 [WerewolfWarp] Loaded successfully.
+08:28:08 [ServerInfo] Common loaded successfully
+08:29:47 [ServerInfo] EventItemBag loaded successfully
+08:29:51 [AntiDDoS] Status: 1
+08:29:51 [Language] Load English.xml language definition
+08:29:51 SYSTEM SCRIPTS WELCOME - OK - By RafaelxD
+08:29:51 [WerewolfWarp] Loaded successfully.
+08:29:51 [ServerInfo] Common loaded successfully
+08:31:59 [ServerInfo] EventItemBag loaded successfully
+08:32:09 [AntiDDoS] Status: 1
+08:32:09 [Language] Load English.xml language definition
+08:32:09 SYSTEM SCRIPTS WELCOME - OK - By RafaelxD
+08:32:09 [WerewolfWarp] Loaded successfully.
+08:32:09 [ServerInfo] Common loaded successfully
+08:33:04 [ServerInfo] EventItemBag loaded successfully
+08:40:20 [ServerInfo] EventItemBag loaded successfully
+08:40:23 [AntiDDoS] Status: 1
+08:40:23 [Language] Load English.xml language definition
+08:40:23 SYSTEM SCRIPTS WELCOME - OK - By RafaelxD
+08:40:23 [WerewolfWarp] Loaded successfully.
+08:40:23 [ServerInfo] Common loaded successfully
+08:40:33 [ServerInfo] EventItemBag loaded successfully
+08:41:08 [AntiDDoS] Status: 1
+08:41:09 [Language] Load English.xml language definition
+08:41:09 SYSTEM SCRIPTS WELCOME - OK - By RafaelxD
+08:41:09 [WerewolfWarp] Loaded successfully.
+08:41:09 [ServerInfo] Common loaded successfully
+08:41:12 [ServerInfo] EventItemBag loaded successfully
+08:46:29 [AntiDDoS] Status: 1
+08:46:29 [Language] Load English.xml language definition
+08:46:29 SYSTEM SCRIPTS WELCOME - OK - By RafaelxD
+08:46:29 [WerewolfWarp] Loaded successfully.
+08:46:29 [ServerInfo] Common loaded successfully
+08:46:33 [ItemBagManager] warning, it exists in the EventItemBag folder but not in the EventItemBagManager.txt [Itembag index:458]
+08:46:33 [ServerInfo] EventItemBag loaded successfully
+08:48:25 [CGOpenBoxRecv] [Success] Box Open [Index:6176] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+08:48:40 [CGOpenBoxRecv] [Success] Box Open [Index:6177] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+08:48:47 [CGOpenBoxRecv] [Success] Box Open [Index:6178] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+08:49:30 [CGOpenBoxRecv] [Success] Box Open [Index:7200] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+08:49:39 [CGOpenBoxRecv] [Success] Box Open [Index:7201] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+08:49:47 [CGOpenBoxRecv] [Success] Box Open [Index:7202] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:135][Map:3][X:203][Y:82]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:136][Map:3][X:202][Y:79]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:136][Map:3][X:202][Y:73]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:136][Map:3][X:200][Y:84]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:136][Map:3][X:201][Y:79]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:136][Map:3][X:198][Y:80]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:136][Map:3][X:200][Y:77]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:136][Map:3][X:202][Y:82]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:136][Map:3][X:197][Y:79]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:136][Map:3][X:200][Y:82]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:136][Map:3][X:203][Y:76]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:137][Map:3][X:202][Y:73]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:137][Map:3][X:197][Y:74]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:137][Map:3][X:199][Y:79]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:137][Map:3][X:203][Y:83]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:137][Map:3][X:197][Y:74]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:137][Map:3][X:197][Y:70]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:137][Map:3][X:201][Y:70]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:137][Map:3][X:198][Y:78]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:137][Map:3][X:197][Y:83]
+08:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:137][Map:3][X:198][Y:81]
+08:55:57 [CGOpenBoxRecv] [Success] Box Open [Index:7200] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+08:55:59 [CGOpenBoxRecv] [Success] Box Open [Index:7200] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+08:56:02 [CGOpenBoxRecv] [Success] Box Open [Index:7201] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+08:56:04 [CGOpenBoxRecv] [Success] Box Open [Index:7201] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+08:56:06 [CGOpenBoxRecv] [Success] Box Open [Index:7202] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+08:56:08 [CGOpenBoxRecv] [Success] Box Open [Index:7202] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+08:56:09 [CGOpenBoxRecv] [Error] [Item Bag] Error getting Item Bag data [Account:admin2] [Name:ADMIN] [ItemIndex:7200] [InventoryType:21]
+08:56:14 [CGOpenBoxRecv] [Error] [Item Bag] Error getting Item Bag data [Account:admin2] [Name:ADMIN] [ItemIndex:7200] [InventoryType:21]
+08:56:32 [CGOpenBoxRecv] [Success] Box Open [Index:7200] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+08:56:35 [CGOpenBoxRecv] [Error] [Item Bag] Error getting Item Bag data [Account:admin2] [Name:ADMIN] [ItemIndex:7200] [InventoryType:21]
+08:56:37 [CGOpenBoxRecv] [Success] Box Open [Index:7202] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+08:56:41 [CGOpenBoxRecv] [Success] Box Open [Index:7201] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+08:57:03 [PMATCHING_R][DestroyParty] PNum:0
+08:57:03 [ObjectManager][20100] DelCharacterInfo (ADMIN)
+08:57:08 [Gremory Case][GDGremoryCaseReqItemListSend][Account:admin2][Name:ADMIN][AccountIndex:5][CharacterIndex:7] Request to load Gremory Case item list
+08:57:08 [BlockChat][GDReqBlockChatList] Send Request Block List
+08:57:08 [ObjectManager][20100] AddCharacterInfo (ADMIN)
+08:57:08 [PMATCHING_R][CreateParty PNum:0 LeaderName:ADMIN
+08:57:08 PartyMember(1) :[admin2][ADMIN], 
+08:57:08 [Gremory Case][DGGremoryCaseReqItemListRecv][Account:admin2][Name:ADMIN] Received item list [Character:0]-[Server:0]-[MuMobil:0]-[Private:0]
+08:57:21 [CGOpenBoxRecv] [Error] [Item Bag] Error getting Item Bag data [Account:admin2] [Name:ADMIN] [ItemIndex:7200] [InventoryType:21]
+08:57:40 [CGOpenBoxRecv] [Success] Box Open [Index:7200] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+08:57:43 [CGOpenBoxRecv] [Success] Box Open [Index:7200] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+08:57:45 [CGOpenBoxRecv] [Success] Box Open [Index:7200] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+08:57:53 [CGOpenBoxRecv] [Success] Box Open [Index:7200] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+08:57:54 [CGOpenBoxRecv] [Success] Box Open [Index:7200] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+09:00:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:560][Map:56][X:53][Y:107]
+09:00:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:560][Map:56][X:52][Y:110]
+09:00:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:560][Map:56][X:50][Y:112]
+09:00:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:560][Map:56][X:52][Y:109]
+09:00:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:560][Map:56][X:54][Y:112]
+09:00:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:560][Map:56][X:50][Y:109]
+09:00:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:560][Map:56][X:54][Y:106]
+09:00:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:561][Map:56][X:56][Y:107]
+09:12:28 [CGOpenBoxRecv] [Success] Box Open [Index:10360] [Account:admin2] [Name:ADMIN] [InventoryType:0]
+09:13:19 [CGOpenBoxRecv] [Success] Box Open [Index:10361] [Account:admin2] [Name:ADMIN] [InventoryType:0]
+09:13:36 [RuudShop] Saving Ruud Money Account[admin2] Name[ADMIN] RuudMoney[100036765]
+09:13:36 [CGOpenBoxRecv] [Success] Box Open [Index:10365] [Account:admin2] [Name:ADMIN] [InventoryType:0]
+09:14:12 [CGOpenBoxRecv] [Success] Box Open [Index:10382] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+09:14:40 [ KANTURU ][ BattleStanby ] State(1) -> NOTIFY
+09:14:54 [CGOpenBoxRecv] [Success] Box Open [Index:10383] [Account:admin2] [Name:ADMIN] [InventoryType:0]
+09:15:04 [CGOpenBoxRecv] [Success] Box Open [Index:10384] [Account:admin2] [Name:ADMIN] [InventoryType:0]
+09:15:12 [CGOpenBoxRecv] [Success] Box Open [Index:10385] [Account:admin2] [Name:ADMIN] [InventoryType:21]
+09:15:32 [CGOpenBoxRecv] [Success] Box Open [Index:10386] [Account:admin2] [Name:ADMIN] [InventoryType:0]
+09:15:39 [ KANTURU ][ BattleStanby ] State(2) -> END
+09:15:39 [ KANTURU ][ BattleStanby ] State(3) -> NONE
+09:15:39 [ KANTURU ][ Map Attr Change ] Map(0) State(1) DetailState(0)
+09:15:39 [ KANTURU ] State(1) -> BATTLE_OF_MAYA
+09:15:39 [ KANTURU ][ BattleOfMaya ] State(0) -> STANBY1
+09:15:48 [CGOpenBoxRecv] [Success] Box Open [Index:10387] [Account:admin2] [Name:ADMIN] [InventoryType:0]
+09:17:32 [PMATCHING_R][DestroyParty] PNum:0
+09:17:32 [ObjectManager][20100] DelCharacterInfo (ADMIN)
+09:17:38 [Gremory Case][GDGremoryCaseReqItemListSend][Account:admin2][Name:Alchteste][AccountIndex:5][CharacterIndex:14] Request to load Gremory Case item list
+09:17:38 [BlockChat][GDReqBlockChatList] Send Request Block List
+09:17:38 [ObjectManager][20100] AddCharacterInfo (Alchteste)
+09:17:38 [Gremory Case][DGGremoryCaseReqItemListRecv][Account:admin2][Name:Alchteste] Received item list [Character:0]-[Server:0]-[MuMobil:0]-[Private:0]
+09:17:38 [ KANTURU ][ BattleOfMaya ] State(1) -> NOTIFY1
+09:17:38 [ KANTURU ][ BattleOfMaya ] Fail!! All Battle User Die - DetailState:2
+09:17:38 [ KANTURU ][ BattleOfMaya ] State(2) -> END
+09:17:38 [ KANTURU ][ BattleOfMaya ] Success Value[0]
+09:17:40 [ KANTURU ][ BattleOfMaya ] State(17) -> ENDCYCLE
+09:17:40 [ KANTURU ][ BattleOfMaya ] State(18) -> NONE
+09:17:40 [ KANTURU ][ Map Attr Change ] Map(0) State(2) DetailState(0)
+09:17:40 [ KANTURU ] State(2) -> END
+09:17:41 [ KANTURU ][ Map Attr Change ] Map(0) State(5) DetailState(0)
+09:17:41 [ KANTURU ] State(5) -> NONE
+09:17:41 [ KANTURU ][ Map Attr Change ] Map(0) State(0) DetailState(0)
+09:17:41 [ KANTURU ] State(0) -> STANDBY
+09:17:41 [ KANTURU ][ BattleStanby ] State(0) -> START
+09:17:45 [CGMuQuestReqCompleteMissionRecv] Complete Mission [TargetNumber:0][QuestChapter:15] [QuestIndex:385][Account:admin2][Name:Alchteste]
+09:17:46 [CGMuQuestReqCompleteMissionRecv] Complete Mission [TargetNumber:0][QuestChapter:15] [QuestIndex:386][Account:admin2][Name:Alchteste]
+09:17:46 [CGMuQuestReqCompleteMissionRecv] Complete Mission [TargetNumber:0][QuestChapter:15] [QuestIndex:387][Account:admin2][Name:Alchteste]
+09:17:46 [CGMuQuestReqCompleteMissionRecv] Complete Mission [TargetNumber:0][QuestChapter:15] [QuestIndex:388][Account:admin2][Name:Alchteste]
+09:19:20 [CGOpenBoxRecv] [Error] [Normal Item] Insufficient space to make the purchase [Account:admin2] [Name:Alchteste] [InventoryType:0]
+09:19:24 [RuudShop] Saving Ruud Money Account[admin2] Name[Alchteste] RuudMoney[161]
+09:19:24 [CGOpenBoxRecv] [Success] Box Open [Index:7568] [Account:admin2] [Name:Alchteste] [InventoryType:0]
+09:21:19 [ServerInfo] Util loaded successfully
+09:24:33 [ObjectManager][20100] DelCharacterInfo (Alchteste)
+09:24:35 [Gremory Case][GDGremoryCaseReqItemListSend][Account:admin2][Name:Alchteste][AccountIndex:5][CharacterIndex:14] Request to load Gremory Case item list
+09:24:35 [BlockChat][GDReqBlockChatList] Send Request Block List
+09:24:35 [ObjectManager][20100] AddCharacterInfo (Alchteste)
+09:24:35 [Gremory Case][DGGremoryCaseReqItemListRecv][Account:admin2][Name:Alchteste] Received item list [Character:0]-[Server:0]-[MuMobil:0]-[Private:0]
+09:25:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:652][Map:80][X:163][Y:52]
+09:25:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:652][Map:80][X:39][Y:56]
+09:25:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:652][Map:80][X:47][Y:94]
+09:25:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:652][Map:80][X:185][Y:32]
+09:25:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:652][Map:80][X:217][Y:27]
+09:26:14 [GoblinCombination][CombinationProc][ID:11] error in combination... [Account:admin2][Name:Alchteste][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF]
+09:29:12 [ServerInfo] CashShop loaded successfully
+09:29:14 [ServerInfo] ChaosMix loaded successfully
+09:30:50 [ObjectManager][20100] DelCharacterInfo (Alchteste)
+09:30:50 [ObjectManager][20100] DelAccountInfo (admin2)
+09:30:50 [ObjectManager][20100] DelClient (10.20.30.102) [fName:CSocketManager::ServerWorkerThread,line:1197]
+09:34:16 [ObjectManager][20100] AddClient (10.20.30.102)
+09:34:20 [ObjectManager][20100] AddAccountInfo (admin2)
+09:34:23 [Gremory Case][GDGremoryCaseReqItemListSend][Account:admin2][Name:Alchteste][AccountIndex:5][CharacterIndex:14] Request to load Gremory Case item list
+09:34:23 [BlockChat][GDReqBlockChatList] Send Request Block List
+09:34:23 [ObjectManager][20100] AddCharacterInfo (Alchteste)
+09:34:23 [Gremory Case][DGGremoryCaseReqItemListRecv][Account:admin2][Name:Alchteste] Received item list [Character:0]-[Server:0]-[MuMobil:0]-[Private:0]
+09:34:58 [ObjectManager][20100] DelCharacterInfo (Alchteste)
+09:34:58 [ObjectManager][20100] DelAccountInfo (admin2)
+09:34:58 [ObjectManager][20100] DelClient (10.20.30.102) [fName:CSocketManager::ServerWorkerThread,line:1197]
+09:38:00 [ObjectManager][20100] AddClient (10.20.30.102)
+09:38:02 [ObjectManager][20100] AddAccountInfo (admin2)
+09:38:06 [Gremory Case][GDGremoryCaseReqItemListSend][Account:admin2][Name:Alchteste][AccountIndex:5][CharacterIndex:14] Request to load Gremory Case item list
+09:38:06 [BlockChat][GDReqBlockChatList] Send Request Block List
+09:38:06 [ObjectManager][20100] AddCharacterInfo (Alchteste)
+09:38:06 [Gremory Case][DGGremoryCaseReqItemListRecv][Account:admin2][Name:Alchteste] Received item list [Character:0]-[Server:0]-[MuMobil:0]-[Private:0]
+09:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:674][Map:3][X:166][Y:20]
+09:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:674][Map:3][X:135][Y:23]
+09:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:674][Map:3][X:121][Y:146]
+09:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:674][Map:3][X:192][Y:238]
+09:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:674][Map:3][X:142][Y:188]
+09:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:674][Map:3][X:230][Y:88]
+09:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:674][Map:3][X:47][Y:163]
+09:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:674][Map:3][X:119][Y:106]
+09:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:674][Map:3][X:197][Y:22]
+09:50:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:674][Map:3][X:154][Y:206]
+09:50:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:675][Map:4][X:187][Y:91]
+09:50:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:675][Map:4][X:89][Y:119]
+09:50:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:675][Map:4][X:16][Y:23]
+09:50:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:675][Map:4][X:216][Y:65]
+09:50:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:675][Map:4][X:15][Y:124]
+09:50:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:675][Map:4][X:187][Y:26]
+09:50:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:675][Map:4][X:221][Y:238]
+09:50:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:675][Map:4][X:213][Y:90]
+09:50:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:675][Map:4][X:51][Y:94]
+09:50:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:675][Map:4][X:214][Y:186]
+10:05:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:365][Map:8][X:142][Y:57]
+10:05:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:365][Map:8][X:61][Y:87]
+10:05:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:365][Map:8][X:97][Y:42]
+10:05:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:365][Map:8][X:92][Y:66]
+10:05:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:365][Map:8][X:168][Y:205]
+10:05:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:365][Map:8][X:147][Y:54]
+10:05:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:365][Map:8][X:67][Y:146]
+10:05:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:365][Map:8][X:66][Y:159]
+10:05:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:365][Map:8][X:109][Y:231]
+10:05:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:365][Map:8][X:114][Y:49]
+10:10:30 [ObjectManager][20100] DelCharacterInfo (Alchteste)
+10:10:30 [ObjectManager][20100] DelAccountInfo (admin2)
+10:10:30 [ObjectManager][20100] DelClient (10.20.30.102) [fName:CSocketManager::ServerWorkerThread,line:1197]
+10:15:01 [InvasionManager][SetMonster][Group:0][Value:4][Class:413][Map:37][X:227][Y:82]
+10:15:01 [InvasionManager][SetMonster][Group:0][Value:4][Class:413][Map:37][X:166][Y:119]
+10:15:01 [InvasionManager][SetMonster][Group:0][Value:4][Class:413][Map:37][X:163][Y:227]
+10:15:01 [InvasionManager][SetMonster][Group:0][Value:4][Class:413][Map:37][X:96][Y:71]
+10:15:01 [InvasionManager][SetMonster][Group:0][Value:4][Class:413][Map:37][X:67][Y:234]
+10:15:01 [InvasionManager][SetMonster][Group:0][Value:4][Class:413][Map:37][X:221][Y:129]
+10:15:01 [InvasionManager][SetMonster][Group:0][Value:4][Class:413][Map:37][X:146][Y:239]
+10:15:01 [InvasionManager][SetMonster][Group:0][Value:4][Class:413][Map:37][X:69][Y:31]
+10:15:01 [InvasionManager][SetMonster][Group:0][Value:4][Class:413][Map:37][X:145][Y:17]
+10:15:01 [InvasionManager][SetMonster][Group:0][Value:4][Class:413][Map:37][X:188][Y:99]
+10:17:40 [ KANTURU ][ BattleStanby ] State(1) -> NOTIFY
+10:18:39 [ KANTURU ][ BattleStanby ] State(2) -> END
+10:18:39 [ KANTURU ][ BattleStanby ] State(3) -> NONE
+10:18:39 [ KANTURU ][ Map Attr Change ] Map(0) State(1) DetailState(0)
+10:18:39 [ KANTURU ] State(1) -> BATTLE_OF_MAYA
+10:18:39 [ KANTURU ][ BattleOfMaya ] State(0) -> STANBY1
+10:20:38 [ KANTURU ][ BattleOfMaya ] State(1) -> NOTIFY1
+10:20:38 [ KANTURU ][ BattleOfMaya ] Fail!! All Battle User Die - DetailState:2
+10:20:38 [ KANTURU ][ BattleOfMaya ] State(2) -> END
+10:20:38 [ KANTURU ][ BattleOfMaya ] Success Value[0]
+10:20:40 [ KANTURU ][ BattleOfMaya ] State(17) -> ENDCYCLE
+10:20:40 [ KANTURU ][ BattleOfMaya ] State(18) -> NONE
+10:20:40 [ KANTURU ][ Map Attr Change ] Map(0) State(2) DetailState(0)
+10:20:40 [ KANTURU ] State(2) -> END
+10:20:40 [ KANTURU ][ Map Attr Change ] Map(0) State(5) DetailState(0)
+10:20:40 [ KANTURU ] State(5) -> NONE
+10:20:40 [ KANTURU ][ Map Attr Change ] Map(0) State(0) DetailState(0)
+10:20:40 [ KANTURU ] State(0) -> STANDBY
+10:20:40 [ KANTURU ][ BattleStanby ] State(0) -> START
+10:23:27 [ObjectManager][20100] AddClient (10.20.30.102)
+10:23:31 [ObjectManager][20100] AddAccountInfo (admin2)
+10:23:34 [Gremory Case][GDGremoryCaseReqItemListSend][Account:admin2][Name:ADMIN][AccountIndex:5][CharacterIndex:7] Request to load Gremory Case item list
+10:23:34 [BlockChat][GDReqBlockChatList] Send Request Block List
+10:23:34 [ObjectManager][20100] AddCharacterInfo (ADMIN)
+10:23:34 [PMATCHING_R][CreateParty PNum:0 LeaderName:ADMIN
+10:23:34 PartyMember(1) :[admin2][ADMIN], 
+10:23:34 [Gremory Case][DGGremoryCaseReqItemListRecv][Account:admin2][Name:ADMIN] Received item list [Character:0]-[Server:0]-[MuMobil:0]-[Private:0]
+10:24:39 [PMATCHING_R][DestroyParty] PNum:0
+10:24:39 [ObjectManager][20100] DelCharacterInfo (ADMIN)
+10:24:54 [Gremory Case][GDGremoryCaseReqItemListSend][Account:admin2][Name:ADMIN][AccountIndex:5][CharacterIndex:7] Request to load Gremory Case item list
+10:24:54 [BlockChat][GDReqBlockChatList] Send Request Block List
+10:24:54 [ObjectManager][20100] AddCharacterInfo (ADMIN)
+10:24:54 [PMATCHING_R][CreateParty PNum:0 LeaderName:ADMIN
+10:24:54 PartyMember(1) :[admin2][ADMIN], 
+10:24:54 [Gremory Case][DGGremoryCaseReqItemListRecv][Account:admin2][Name:ADMIN] Received item list [Character:0]-[Server:0]-[MuMobil:0]-[Private:0]
+10:25:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:463][Map:7][X:44][Y:182]
+10:25:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:463][Map:7][X:214][Y:187]
+10:25:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:463][Map:7][X:91][Y:147]
+10:25:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:463][Map:7][X:40][Y:171]
+10:25:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:463][Map:7][X:107][Y:41]
+10:25:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:463][Map:7][X:58][Y:52]
+10:25:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:463][Map:7][X:118][Y:32]
+10:25:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:463][Map:7][X:205][Y:22]
+10:25:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:463][Map:7][X:239][Y:26]
+10:25:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:463][Map:7][X:81][Y:44]
+10:25:11 [PMATCHING_R][DestroyParty] PNum:0
+10:25:11 [ObjectManager][20100] DelCharacterInfo (ADMIN)
+10:25:20 [Gremory Case][GDGremoryCaseReqItemListSend][Account:admin2][Name:Alchteste][AccountIndex:5][CharacterIndex:14] Request to load Gremory Case item list
+10:25:20 [BlockChat][GDReqBlockChatList] Send Request Block List
+10:25:20 [ObjectManager][20100] AddCharacterInfo (Alchteste)
+10:25:20 [Gremory Case][DGGremoryCaseReqItemListRecv][Account:admin2][Name:Alchteste] Received item list [Character:0]-[Server:0]-[MuMobil:0]-[Private:0]
+10:25:24 [CGMuQuestReqCompleteMissionRecv] Complete Mission [TargetNumber:0][QuestChapter:15] [QuestIndex:389][Account:admin2][Name:Alchteste]
+10:25:24 [CGMuQuestReqCompleteMissionRecv] Complete Mission [TargetNumber:0][QuestChapter:15] [QuestIndex:390][Account:admin2][Name:Alchteste]
+10:25:24 [CGMuQuestReqCompleteMissionRecv] Complete Mission [TargetNumber:0][QuestChapter:15] [QuestIndex:391][Account:admin2][Name:Alchteste]
+10:25:25 [CGMuQuestReqCompleteMissionRecv] Complete Mission [TargetNumber:0][QuestChapter:15] [QuestIndex:392][Account:admin2][Name:Alchteste]
+10:25:25 [CGMuQuestReqCompleteMissionRecv] Complete Mission [TargetNumber:0][QuestChapter:15] [QuestIndex:393][Account:admin2][Name:Alchteste]
+10:25:25 [CGMuQuestReqCompleteMissionRecv] Complete Mission [TargetNumber:0][QuestChapter:15] [QuestIndex:394][Account:admin2][Name:Alchteste]
+10:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:466][Map:0][X:154][Y:56]
+10:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:466][Map:0][X:151][Y:59]
+10:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:466][Map:0][X:152][Y:55]
+10:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:466][Map:0][X:149][Y:49]
+10:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:466][Map:0][X:160][Y:63]
+10:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:466][Map:0][X:159][Y:61]
+10:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:466][Map:0][X:152][Y:47]
+10:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:466][Map:0][X:151][Y:59]
+10:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:466][Map:0][X:152][Y:63]
+10:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:466][Map:0][X:161][Y:62]
+10:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:476][Map:0][X:157][Y:60]
+11:14:13 [Boss][LordFerea][Delete] function:CBossFightSystem::ClearMonsters, Line:335
+11:14:13 [Boss][NIx][Delete] function:CBossFightSystem::ClearMonsters, Line:335
+11:14:13 [Boss][Lod][God of Darkness] function:CBossFightSystem::ClearMonsters, Line:335
+11:14:13 [ServerInfo] Event loaded successfully
+11:14:18 [ServerInfo] Monster loaded successfully
+11:14:18 [LordSilvester][ClearBattleInfo] Battle finished deleting information
+11:14:18 [Blood Castle] (1) SetState BLANK
+11:14:18 [Blood Castle] (2) SetState BLANK
+11:14:18 [Blood Castle] (3) SetState BLANK
+11:14:18 [Blood Castle] (4) SetState BLANK
+11:14:18 [Blood Castle] (5) SetState BLANK
+11:14:18 [Blood Castle] (6) SetState BLANK
+11:14:18 [Blood Castle] (7) SetState BLANK
+11:14:18 [Blood Castle] (8) SetState BLANK
+11:14:18 [Castle Deep] SetState BLANK
+11:14:18 [Chaos Castle] (1) SetState BLANK
+11:14:18 [Chaos Castle] (2) SetState BLANK
+11:14:18 [Chaos Castle] (3) SetState BLANK
+11:14:18 [Chaos Castle] (4) SetState BLANK
+11:14:18 [Chaos Castle] (5) SetState BLANK
+11:14:18 [Chaos Castle] (6) SetState BLANK
+11:14:18 [Chaos Castle] (7) SetState BLANK
+11:14:18 [Chaos Castle Survival] SetState BLANK
+11:14:18 [Devil Square] (1) SetState BLANK
+11:14:18 [Devil Square] (2) SetState BLANK
+11:14:18 [Devil Square] (3) SetState BLANK
+11:14:18 [Devil Square] (4) SetState BLANK
+11:14:18 [Devil Square] (5) SetState BLANK
+11:14:18 [Devil Square] (6) SetState BLANK
+11:14:18 [Devil Square] (7) SetState BLANK
+11:14:18 [ ITR ] [IllusionTemple_EventInit] Illusion Temple Renewal match event initialization
+11:14:18 [ITR] TempleNumber Reset :[0]
+11:14:18 [ ITR ] (0) Sync Open Time. [766]min remain
+11:14:18 [ITR] TempleNumber Reset :[1]
+11:14:18 [ ITR ] (1) Sync Open Time. [766]min remain
+11:14:18 [ITR] TempleNumber Reset :[2]
+11:14:18 [ ITR ] (2) Sync Open Time. [766]min remain
+11:14:18 [ITR] TempleNumber Reset :[3]
+11:14:18 [ ITR ] (3) Sync Open Time. [766]min remain
+11:14:18 [ITR] TempleNumber Reset :[4]
+11:14:18 [ ITR ] (4) Sync Open Time. [766]min remain
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:658, Map:45, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:659, Map:45, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:660, Map:45, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:661, Map:45, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:662, Map:45, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:663, Map:45, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:664, Map:45, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:665, Map:45, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:666, Map:45, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:667, Map:45, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:668, Map:45, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:658, Map:46, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:659, Map:46, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:660, Map:46, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:661, Map:46, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:662, Map:46, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:663, Map:46, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:664, Map:46, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:665, Map:46, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:666, Map:46, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:667, Map:46, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:668, Map:46, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:658, Map:47, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:659, Map:47, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:660, Map:47, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:661, Map:47, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:662, Map:47, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:663, Map:47, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:664, Map:47, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:665, Map:47, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:666, Map:47, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:667, Map:47, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:668, Map:47, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:658, Map:48, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:659, Map:48, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:660, Map:48, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:661, Map:48, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:662, Map:48, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:663, Map:48, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:664, Map:48, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:665, Map:48, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:666, Map:48, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:667, Map:48, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:668, Map:48, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:658, Map:49, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:659, Map:49, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:660, Map:49, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:661, Map:49, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:662, Map:49, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:663, Map:49, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:664, Map:49, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:665, Map:49, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:666, Map:49, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:667, Map:49, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+11:14:18 [ ITR ][AddITRNpcInfo] NpcID:668, Map:49, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+11:14:18 [ ITL ] [IllusionTempleLeague_EventInit] event reset
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:658, Map:98, Dis:0, X:169, Y:84, Dir:2 ,byMapTagNpcIdentNo:0
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:659, Map:98, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:660, Map:98, Dis:0, X:151, Y:118, Dir:0 ,byMapTagNpcIdentNo:2
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:661, Map:98, Dis:0, X:151, Y:87, Dir:0 ,byMapTagNpcIdentNo:3
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:662, Map:98, Dis:0, X:166, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:663, Map:98, Dis:0, X:173, Y:66, Dir:0 ,byMapTagNpcIdentNo:5
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:664, Map:98, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:665, Map:98, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:666, Map:98, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:667, Map:98, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:668, Map:98, Dis:0, X:207, Y:47, Dir:0 ,byMapTagNpcIdentNo:10
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:658, Map:99, Dis:0, X:169, Y:84, Dir:2 ,byMapTagNpcIdentNo:0
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:659, Map:99, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:660, Map:99, Dis:0, X:151, Y:118, Dir:0 ,byMapTagNpcIdentNo:2
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:661, Map:99, Dis:0, X:151, Y:87, Dir:0 ,byMapTagNpcIdentNo:3
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:662, Map:99, Dis:0, X:166, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:663, Map:99, Dis:0, X:173, Y:66, Dir:0 ,byMapTagNpcIdentNo:5
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:664, Map:99, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:665, Map:99, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:666, Map:99, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:667, Map:99, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+11:14:18 [ ITL ][AddITLNpcInfo] NpcID:668, Map:99, Dis:0, X:207, Y:47, Dir:0 ,byMapTagNpcIdentNo:10
+11:14:18 [AcheronGuardian] Sync Start Time. [45] min remain
+11:14:18 [BossFightSystem][SetMonster][Group:0][Class:275][Map:36][X:26][Y:76]
+11:14:18 [BossFightSystem][SetMonster][Group:0][Class:561][Map:56][X:50][Y:103]
+11:14:18 [BossFightSystem][SetMonster][Group:0][Class:560][Map:56][X:50][Y:103]
+11:14:18 [BossFightSystem][SetMonster][Group:0][Class:560][Map:56][X:50][Y:103]
+11:14:18 [BossFightSystem][SetMonster][Group:0][Class:560][Map:56][X:50][Y:103]
+11:14:18 [BossFightSystem][SetMonster][Group:0][Class:560][Map:56][X:50][Y:103]
+11:14:18 [BossFightSystem][SetMonster][Group:0][Class:560][Map:56][X:50][Y:103]
+11:14:18 [BossFightSystem][SetMonster][Group:0][Class:560][Map:56][X:50][Y:103]
+11:14:18 [BossFightSystem][SetMonster][Group:0][Class:560][Map:56][X:50][Y:103]
+11:14:18 [ArcaBattle] ArcaBattle Proc State [0]
+11:14:18 [AcheronGuardian] Acheron Event Play [1]
+11:14:18 [BossFightSystem][SetMonster][Group:0][Class:673][Map:100][X:126][Y:108]
+11:14:18 [BossFightSystem][SetMonster][Group:0][Class:716][Map:110][X:147][Y:141]
+11:14:18 [BossFightSystem][SetMonster][Group:0][Class:735][Map:112][X:24][Y:123]
+11:14:18 [BossFightSystem][SetMonster][Group:0][Class:746][Map:113][X:30][Y:218]
+11:14:18 [BossFightSystem][SetMonster][Group:0][Class:790][Map:122][X:184][Y:18]
+11:14:18 [ RAKLION ] State(0) -> END
+11:14:18 [ RAKLION ] [ BossEggDelete ] : BossEgg(0 ea)
+11:14:18 [ RAKLION ] [ DeleteSummonMonster ] Delete All SummonMonster
+11:14:18 [ RAKLION ] [ BossEggRegen ] : BossEgg(15 ea)
+11:14:18 [Bot Hide][0] (BotHideDW) Sync Start Time. [45] min remain
+11:14:18 [Bot Hide][0] (BotHideDW) SetState EMPTY
+11:14:18 [Bot Hide][1] (BotHideBK) Sync Start Time. [105] min remain
+11:14:18 [Bot Hide][1] (BotHideBK) SetState EMPTY
+11:14:18 [Bot Hide][2] (BotHideFE) Sync Start Time. [165] min remain
+11:14:18 [Bot Hide][2] (BotHideFE) SetState EMPTY
+11:14:18 [Bot Hide][3] (BotHideMG) Sync Start Time. [225] min remain
+11:14:18 [Bot Hide][3] (BotHideMG) SetState EMPTY
+11:14:18 [Bot Hide][4] (BotHideDL) Sync Start Time. [285] min remain
+11:14:18 [Bot Hide][4] (BotHideDL) SetState EMPTY
+11:14:18 [Bot Hide][5] (BotHideSU) Sync Start Time. [345] min remain
+11:14:18 [Bot Hide][5] (BotHideSU) SetState EMPTY
+11:14:18 [Bot Hide][6] (BotHideRF) Sync Start Time. [405] min remain
+11:14:18 [Bot Hide][6] (BotHideRF) SetState EMPTY
+11:14:18 [Bot Hide][7] (BotHideGL) Sync Start Time. [465] min remain
+11:14:18 [Bot Hide][7] (BotHideGL) SetState EMPTY
+11:14:18 [Bot Hide][8] (BotHideRW) Sync Start Time. [525] min remain
+11:14:18 [Bot Hide][8] (BotHideRW) SetState EMPTY
+11:14:18 [Bot Hide][9] (BotHideSL) Sync Start Time. [585] min remain
+11:14:18 [Bot Hide][9] (BotHideSL) SetState EMPTY
+11:14:18 [Bot Hide][10] (BotHideGC) Sync Start Time. [645] min remain
+11:14:18 [Bot Hide][10] (BotHideGC) SetState EMPTY
+11:14:18 [Bot Hide][11] (BotHideKM) Sync Start Time. [705] min remain
+11:14:18 [Bot Hide][11] (BotHideKM) SetState EMPTY
+11:14:18 [Bot Hide][12] (BotHideLM) Sync Start Time. [765] min remain
+11:14:18 [Bot Hide][12] (BotHideLM) SetState EMPTY
+11:14:18 [Bot Hide][13] (BotHideIK) Sync Start Time. [825] min remain
+11:14:18 [Bot Hide][13] (BotHideIK) SetState EMPTY
+11:14:18 [Boss Battle Event] Sync Start Time. [770] min remain
+11:14:18 [Boss Battle Event] SetState EMPTY
+11:14:18 [gObjSetPosMonster][GetPosition] Location Error number:159 - Type:2 - MonsterClass:12 - Map:1 - Dis:5 - X:185 - Y:195 - Dir :0 - TX:0 - TY:0 - Element:0
+11:14:18 [gObjSetPosMonster][GetPosition] Location Error number:172 - Type:2 - MonsterClass:15 - Map:1 - Dis:5 - X:211 - Y:3 - Dir :0 - TX:0 - TY:0 - Element:0
+11:14:18 [gObjSetPosMonster][GetPosition] Location Error number:190 - Type:2 - MonsterClass:15 - Map:1 - Dis:5 - X:150 - Y:-2 - Dir :0 - TX:0 - TY:0 - Element:0
+11:14:18 [gObjSetPosMonster][GetPosition] Location Error number:214 - Type:2 - MonsterClass:9 - Map:1 - Dis:5 - X:138 - Y:13 - Dir :0 - TX:0 - TY:0 - Element:0
+11:14:18 [gObjSetPosMonster][GetPosition] Location Error number:228 - Type:2 - MonsterClass:8 - Map:1 - Dis:5 - X:58 - Y:22 - Dir :0 - TX:0 - TY:0 - Element:0
+11:14:18 [ RAKLION ] State(10) -> IDLE
+11:14:18 [gObjSetPosMonster][GetPosition] Location Error number:217 - Type:2 - MonsterClass:52 - Map:7 - Dis:5 - X:80 - Y:-1 - Dir :0 - TX:0 - TY:0 - Element:0
+11:14:18 [gObjSetPosMonster][GetPosition] Location Error number:10 - Type:2 - MonsterClass:185 - Map:26 - Dis:30 - X:62 - Y:6 - Dir :2 - TX:0 - TY:0 - Element:0
+11:14:18 [gObjSetPosMonster][GetPosition] Location Error number:18 - Type:2 - MonsterClass:186 - Map:26 - Dis:30 - X:94 - Y:3 - Dir :6 - TX:0 - TY:0 - Element:0
+11:14:18 [gObjSetPosMonster][GetPosition] Location Error number:10 - Type:2 - MonsterClass:263 - Map:28 - Dis:30 - X:61 - Y:6 - Dir :3 - TX:0 - TY:0 - Element:0
+11:14:18 [gObjSetPosMonster][GetPosition] Location Error number:10 - Type:2 - MonsterClass:331 - Map:36 - Dis:30 - X:57 - Y:6 - Dir :7 - TX:0 - TY:0 - Element:0
+11:14:18 [gObjSetPosMonster][GetPosition] Location Error number:18 - Type:2 - MonsterClass:332 - Map:36 - Dis:30 - X:89 - Y:3 - Dir :7 - TX:0 - TY:0 - Element:0
+11:14:18 [gObjSetPosMonster][GetPosition] Location Error number:113 - Type:2 - MonsterClass:423 - Map:51 - Dis:5 - X:114 - Y:1 - Dir :0 - TX:0 - TY:0 - Element:0
+11:14:18 [gObjSetPosMonster][GetPosition] Location Error number:132 - Type:2 - MonsterClass:422 - Map:51 - Dis:5 - X:15 - Y:174 - Dir :0 - TX:0 - TY:0 - Element:0
+11:14:18 [gObjSetPosMonster][GetPosition] Location Error number:22 - Type:1 - MonsterClass:689 - Map:100 - Dis:0 - X:137 - Y:132 - Dir :5 - TX:138 - TY:133 - Element:0
+11:20:39 [ KANTURU ][ BattleStanby ] State(1) -> NOTIFY
+11:21:38 [ KANTURU ][ BattleStanby ] State(2) -> END
+11:21:38 [ KANTURU ][ BattleStanby ] State(3) -> NONE
+11:21:38 [ KANTURU ][ Map Attr Change ] Map(0) State(1) DetailState(0)
+11:21:38 [ KANTURU ] State(1) -> BATTLE_OF_MAYA
+11:21:38 [ KANTURU ][ BattleOfMaya ] State(0) -> STANBY1
+11:23:37 [ KANTURU ][ BattleOfMaya ] State(1) -> NOTIFY1
+11:23:37 [ KANTURU ][ BattleOfMaya ] Fail!! All Battle User Die - DetailState:2
+11:23:37 [ KANTURU ][ BattleOfMaya ] State(2) -> END
+11:23:37 [ KANTURU ][ BattleOfMaya ] Success Value[0]
+11:23:40 [ KANTURU ][ BattleOfMaya ] State(17) -> ENDCYCLE
+11:23:40 [ KANTURU ][ BattleOfMaya ] State(18) -> NONE
+11:23:40 [ KANTURU ][ Map Attr Change ] Map(0) State(2) DetailState(0)
+11:23:40 [ KANTURU ] State(2) -> END
+11:23:40 [ KANTURU ][ Map Attr Change ] Map(0) State(5) DetailState(0)
+11:23:40 [ KANTURU ] State(5) -> NONE
+11:23:40 [ KANTURU ][ Map Attr Change ] Map(0) State(0) DetailState(0)
+11:23:40 [ KANTURU ] State(0) -> STANDBY
+11:23:40 [ KANTURU ][ BattleStanby ] State(0) -> START
+11:52:02 [Boss][LordFerea][Delete] function:CServerInfo::ReloadMonsterInfo, Line:1453
+11:52:02 [Boss][NIx][Delete] function:CServerInfo::ReloadMonsterInfo, Line:1453
+11:52:02 [Boss][Lod][God of Darkness] function:CServerInfo::ReloadMonsterInfo, Line:1453
+11:52:02 [ServerInfo] Monster loaded successfully
+11:52:02 [LordSilvester][ClearBattleInfo] Battle finished deleting information
+11:52:02 [Blood Castle] (1) SetState BLANK
+11:52:02 [Blood Castle] (2) SetState BLANK
+11:52:02 [Blood Castle] (3) SetState BLANK
+11:52:02 [Blood Castle] (4) SetState BLANK
+11:52:02 [Blood Castle] (5) SetState BLANK
+11:52:02 [Blood Castle] (6) SetState BLANK
+11:52:02 [Blood Castle] (7) SetState BLANK
+11:52:02 [Blood Castle] (8) SetState BLANK
+11:52:02 [Castle Deep] SetState BLANK
+11:52:02 [Chaos Castle] (1) SetState BLANK
+11:52:02 [Chaos Castle] (2) SetState BLANK
+11:52:02 [Chaos Castle] (3) SetState BLANK
+11:52:02 [Chaos Castle] (4) SetState BLANK
+11:52:02 [Chaos Castle] (5) SetState BLANK
+11:52:02 [Chaos Castle] (6) SetState BLANK
+11:52:02 [Chaos Castle] (7) SetState BLANK
+11:52:02 [Chaos Castle Survival] SetState BLANK
+11:52:02 [Devil Square] (1) SetState BLANK
+11:52:02 [Devil Square] (2) SetState BLANK
+11:52:02 [Devil Square] (3) SetState BLANK
+11:52:02 [Devil Square] (4) SetState BLANK
+11:52:02 [Devil Square] (5) SetState BLANK
+11:52:02 [Devil Square] (6) SetState BLANK
+11:52:02 [Devil Square] (7) SetState BLANK
+11:52:02 [ ITR ] [IllusionTemple_EventInit] Illusion Temple Renewal match event initialization
+11:52:02 [ITR] TempleNumber Reset :[0]
+11:52:02 [ ITR ] (0) Sync Open Time. [728]min remain
+11:52:02 [ITR] TempleNumber Reset :[1]
+11:52:02 [ ITR ] (1) Sync Open Time. [728]min remain
+11:52:02 [ITR] TempleNumber Reset :[2]
+11:52:02 [ ITR ] (2) Sync Open Time. [728]min remain
+11:52:02 [ITR] TempleNumber Reset :[3]
+11:52:02 [ ITR ] (3) Sync Open Time. [728]min remain
+11:52:02 [ITR] TempleNumber Reset :[4]
+11:52:02 [ ITR ] (4) Sync Open Time. [728]min remain
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:658, Map:45, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:659, Map:45, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:660, Map:45, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:661, Map:45, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:662, Map:45, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:663, Map:45, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:664, Map:45, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:665, Map:45, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:666, Map:45, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:667, Map:45, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:668, Map:45, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:658, Map:46, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:659, Map:46, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:660, Map:46, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:661, Map:46, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:662, Map:46, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:663, Map:46, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:664, Map:46, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:665, Map:46, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:666, Map:46, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:667, Map:46, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:668, Map:46, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:658, Map:47, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:659, Map:47, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:660, Map:47, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:661, Map:47, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:662, Map:47, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:663, Map:47, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:664, Map:47, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:665, Map:47, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:666, Map:47, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:667, Map:47, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:668, Map:47, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:658, Map:48, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:659, Map:48, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:660, Map:48, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:661, Map:48, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:662, Map:48, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:663, Map:48, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:664, Map:48, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:665, Map:48, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:666, Map:48, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:667, Map:48, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:668, Map:48, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:658, Map:49, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:659, Map:49, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:660, Map:49, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:661, Map:49, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:662, Map:49, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:663, Map:49, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:664, Map:49, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:665, Map:49, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:666, Map:49, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:667, Map:49, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+11:52:02 [ ITR ][AddITRNpcInfo] NpcID:668, Map:49, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+11:52:02 [ ITL ] [IllusionTempleLeague_EventInit] event reset
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:658, Map:98, Dis:0, X:169, Y:84, Dir:2 ,byMapTagNpcIdentNo:0
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:659, Map:98, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:660, Map:98, Dis:0, X:151, Y:118, Dir:0 ,byMapTagNpcIdentNo:2
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:661, Map:98, Dis:0, X:151, Y:87, Dir:0 ,byMapTagNpcIdentNo:3
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:662, Map:98, Dis:0, X:166, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:663, Map:98, Dis:0, X:173, Y:66, Dir:0 ,byMapTagNpcIdentNo:5
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:664, Map:98, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:665, Map:98, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:666, Map:98, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:667, Map:98, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:668, Map:98, Dis:0, X:207, Y:47, Dir:0 ,byMapTagNpcIdentNo:10
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:658, Map:99, Dis:0, X:169, Y:84, Dir:2 ,byMapTagNpcIdentNo:0
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:659, Map:99, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:660, Map:99, Dis:0, X:151, Y:118, Dir:0 ,byMapTagNpcIdentNo:2
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:661, Map:99, Dis:0, X:151, Y:87, Dir:0 ,byMapTagNpcIdentNo:3
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:662, Map:99, Dis:0, X:166, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:663, Map:99, Dis:0, X:173, Y:66, Dir:0 ,byMapTagNpcIdentNo:5
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:664, Map:99, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:665, Map:99, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:666, Map:99, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:667, Map:99, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+11:52:02 [ ITL ][AddITLNpcInfo] NpcID:668, Map:99, Dis:0, X:207, Y:47, Dir:0 ,byMapTagNpcIdentNo:10
+11:52:02 [AcheronGuardian] Sync Start Time. [7] min remain
+11:52:02 [ArcaBattle] ArcaBattle Proc State [0]
+11:52:02 [AcheronGuardian] Acheron Event Play [1]
+11:52:02 [BossFightSystem][SetMonster][Group:0][Class:275][Map:36][X:26][Y:76]
+11:52:02 [BossFightSystem][SetMonster][Group:3][Class:561][Map:56][X:178][Y:114]
+11:52:02 [BossFightSystem][SetMonster][Group:3][Class:560][Map:56][X:178][Y:114]
+11:52:02 [BossFightSystem][SetMonster][Group:3][Class:560][Map:56][X:178][Y:114]
+11:52:02 [BossFightSystem][SetMonster][Group:3][Class:560][Map:56][X:178][Y:114]
+11:52:02 [BossFightSystem][SetMonster][Group:3][Class:560][Map:56][X:178][Y:114]
+11:52:02 [BossFightSystem][SetMonster][Group:3][Class:560][Map:56][X:178][Y:114]
+11:52:02 [BossFightSystem][SetMonster][Group:3][Class:560][Map:56][X:178][Y:114]
+11:52:02 [BossFightSystem][SetMonster][Group:3][Class:560][Map:56][X:178][Y:114]
+11:52:02 [BossFightSystem][SetMonster][Group:0][Class:673][Map:100][X:126][Y:108]
+11:52:02 [BossFightSystem][SetMonster][Group:0][Class:716][Map:110][X:147][Y:141]
+11:52:02 [BossFightSystem][SetMonster][Group:0][Class:735][Map:112][X:24][Y:123]
+11:52:02 [BossFightSystem][SetMonster][Group:0][Class:746][Map:113][X:30][Y:218]
+11:52:02 [BossFightSystem][SetMonster][Group:0][Class:790][Map:122][X:184][Y:18]
+11:52:02 [ RAKLION ] State(0) -> END
+11:52:02 [ RAKLION ] [ BossEggDelete ] : BossEgg(0 ea)
+11:52:02 [ RAKLION ] [ DeleteSummonMonster ] Delete All SummonMonster
+11:52:02 [ RAKLION ] [ BossEggRegen ] : BossEgg(15 ea)
+11:52:02 [Bot Hide][0] (BotHideDW) Sync Start Time. [7] min remain
+11:52:02 [Bot Hide][0] (BotHideDW) SetState EMPTY
+11:52:02 [Bot Hide][1] (BotHideBK) Sync Start Time. [67] min remain
+11:52:02 [Bot Hide][1] (BotHideBK) SetState EMPTY
+11:52:02 [Bot Hide][2] (BotHideFE) Sync Start Time. [127] min remain
+11:52:02 [Bot Hide][2] (BotHideFE) SetState EMPTY
+11:52:02 [Bot Hide][3] (BotHideMG) Sync Start Time. [187] min remain
+11:52:02 [Bot Hide][3] (BotHideMG) SetState EMPTY
+11:52:02 [Bot Hide][4] (BotHideDL) Sync Start Time. [247] min remain
+11:52:02 [Bot Hide][4] (BotHideDL) SetState EMPTY
+11:52:02 [Bot Hide][5] (BotHideSU) Sync Start Time. [307] min remain
+11:52:02 [Bot Hide][5] (BotHideSU) SetState EMPTY
+11:52:02 [Bot Hide][6] (BotHideRF) Sync Start Time. [367] min remain
+11:52:02 [Bot Hide][6] (BotHideRF) SetState EMPTY
+11:52:02 [Bot Hide][7] (BotHideGL) Sync Start Time. [427] min remain
+11:52:02 [Bot Hide][7] (BotHideGL) SetState EMPTY
+11:52:02 [Bot Hide][8] (BotHideRW) Sync Start Time. [487] min remain
+11:52:02 [Bot Hide][8] (BotHideRW) SetState EMPTY
+11:52:02 [Bot Hide][9] (BotHideSL) Sync Start Time. [547] min remain
+11:52:02 [Bot Hide][9] (BotHideSL) SetState EMPTY
+11:52:02 [Bot Hide][10] (BotHideGC) Sync Start Time. [607] min remain
+11:52:02 [Bot Hide][10] (BotHideGC) SetState EMPTY
+11:52:02 [Bot Hide][11] (BotHideKM) Sync Start Time. [667] min remain
+11:52:02 [Bot Hide][11] (BotHideKM) SetState EMPTY
+11:52:02 [Bot Hide][12] (BotHideLM) Sync Start Time. [727] min remain
+11:52:02 [Bot Hide][12] (BotHideLM) SetState EMPTY
+11:52:02 [Bot Hide][13] (BotHideIK) Sync Start Time. [787] min remain
+11:52:02 [Bot Hide][13] (BotHideIK) SetState EMPTY
+11:52:02 [Boss Battle Event] Sync Start Time. [732] min remain
+11:52:02 [Boss Battle Event] SetState EMPTY
+11:52:02 [gObjSetPosMonster][GetPosition] Location Error number:159 - Type:2 - MonsterClass:12 - Map:1 - Dis:5 - X:185 - Y:194 - Dir :0 - TX:0 - TY:0 - Element:0
+11:52:02 [gObjSetPosMonster][GetPosition] Location Error number:172 - Type:2 - MonsterClass:15 - Map:1 - Dis:5 - X:210 - Y:3 - Dir :0 - TX:0 - TY:0 - Element:0
+11:52:02 [gObjSetPosMonster][GetPosition] Location Error number:190 - Type:2 - MonsterClass:15 - Map:1 - Dis:5 - X:149 - Y:-2 - Dir :0 - TX:0 - TY:0 - Element:0
+11:52:02 [gObjSetPosMonster][GetPosition] Location Error number:214 - Type:2 - MonsterClass:9 - Map:1 - Dis:5 - X:140 - Y:16 - Dir :0 - TX:0 - TY:0 - Element:0
+11:52:02 [gObjSetPosMonster][GetPosition] Location Error number:228 - Type:2 - MonsterClass:8 - Map:1 - Dis:5 - X:53 - Y:23 - Dir :0 - TX:0 - TY:0 - Element:0
+11:52:02 [ RAKLION ] State(10) -> IDLE
+11:52:02 [gObjSetPosMonster][GetPosition] Location Error number:18 - Type:2 - MonsterClass:332 - Map:36 - Dis:30 - X:94 - Y:3 - Dir :4 - TX:0 - TY:0 - Element:0
+11:52:02 [gObjSetPosMonster][GetPosition] Location Error number:113 - Type:2 - MonsterClass:423 - Map:51 - Dis:5 - X:114 - Y:1 - Dir :0 - TX:0 - TY:0 - Element:0
+11:52:02 [gObjSetPosMonster][GetPosition] Location Error number:132 - Type:2 - MonsterClass:422 - Map:51 - Dis:5 - X:15 - Y:174 - Dir :0 - TX:0 - TY:0 - Element:0
+11:52:02 [gObjSetPosMonster][GetPosition] Location Error number:22 - Type:1 - MonsterClass:689 - Map:100 - Dis:0 - X:137 - Y:132 - Dir :3 - TX:138 - TY:133 - Element:0
+11:52:57 [RuudShop] Saving Ruud Money Account[admin2] Name[Alchteste] RuudMoney[213]
+12:00:00 [Bot Hide][0] (BotHideDW) SetState STAND
+12:00:01 [Bot Hide] [BotHideDW] [Map:51] [X:107] [Y:69]
+12:00:01 [Bot Hide][0] (BotHideDW) SetState START
+12:05:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:55][Map:3][X:195][Y:72]
+12:05:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:56][Map:3][X:204][Y:75]
+12:05:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:56][Map:3][X:199][Y:72]
+12:05:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:56][Map:3][X:199][Y:75]
+12:05:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:56][Map:3][X:199][Y:75]
+12:05:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:56][Map:3][X:202][Y:81]
+12:15:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:42][Map:3][X:178][Y:197]
+12:15:22 [ObjectManager][20100] DelCharacterInfo (Alchteste)
+12:15:22 [ObjectManager][20100] DelAccountInfo (admin2)
+12:15:22 [ObjectManager][20100] DelClient (10.20.30.102) [fName:CSocketManager::ServerWorkerThread,line:1197]
+12:23:39 [ KANTURU ][ BattleStanby ] State(1) -> NOTIFY
+12:24:38 [ KANTURU ][ BattleStanby ] State(2) -> END
+12:24:38 [ KANTURU ][ BattleStanby ] State(3) -> NONE
+12:24:38 [ KANTURU ][ Map Attr Change ] Map(0) State(1) DetailState(0)
+12:24:38 [ KANTURU ] State(1) -> BATTLE_OF_MAYA
+12:24:38 [ KANTURU ][ BattleOfMaya ] State(0) -> STANBY1
+12:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:43][Map:0][X:93][Y:10]
+12:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:43][Map:0][X:23][Y:197]
+12:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:43][Map:0][X:16][Y:37]
+12:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:43][Map:0][X:32][Y:221]
+12:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:43][Map:0][X:126][Y:50]
+12:25:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:53][Map:2][X:103][Y:154]
+12:25:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:53][Map:2][X:28][Y:208]
+12:25:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:53][Map:2][X:58][Y:14]
+12:25:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:53][Map:2][X:22][Y:67]
+12:25:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:53][Map:2][X:171][Y:136]
+12:25:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:54][Map:2][X:14][Y:136]
+12:25:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:54][Map:2][X:34][Y:154]
+12:25:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:54][Map:2][X:156][Y:200]
+12:25:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:54][Map:2][X:148][Y:128]
+12:25:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:54][Map:2][X:64][Y:60]
+12:25:00 [InvasionManager][SetMonster][Group:3][Value:0][Class:78][Map:3][X:112][Y:215]
+12:25:00 [InvasionManager][SetMonster][Group:3][Value:0][Class:78][Map:3][X:205][Y:95]
+12:25:00 [InvasionManager][SetMonster][Group:3][Value:0][Class:78][Map:3][X:186][Y:43]
+12:25:00 [InvasionManager][SetMonster][Group:3][Value:0][Class:78][Map:3][X:31][Y:150]
+12:25:00 [InvasionManager][SetMonster][Group:3][Value:0][Class:78][Map:3][X:163][Y:13]
+12:25:00 [InvasionManager][SetMonster][Group:4][Value:2][Class:79][Map:3][X:224][Y:61]
+12:25:00 [InvasionManager][SetMonster][Group:5][Value:0][Class:80][Map:7][X:25][Y:87]
+12:25:00 [InvasionManager][SetMonster][Group:5][Value:0][Class:80][Map:7][X:35][Y:120]
+12:25:00 [InvasionManager][SetMonster][Group:5][Value:0][Class:80][Map:7][X:179][Y:55]
+12:25:00 [InvasionManager][SetMonster][Group:6][Value:0][Class:81][Map:7][X:157][Y:57]
+12:25:00 [InvasionManager][SetMonster][Group:6][Value:0][Class:81][Map:7][X:184][Y:56]
+12:25:00 [InvasionManager][SetMonster][Group:6][Value:0][Class:81][Map:7][X:80][Y:21]
+12:25:00 [InvasionManager][SetMonster][Group:6][Value:0][Class:81][Map:7][X:227][Y:60]
+12:25:00 [InvasionManager][SetMonster][Group:6][Value:0][Class:81][Map:7][X:32][Y:109]
+12:25:00 [InvasionManager][SetMonster][Group:7][Value:0][Class:82][Map:8][X:100][Y:140]
+12:25:00 [InvasionManager][SetMonster][Group:7][Value:0][Class:82][Map:8][X:117][Y:197]
+12:25:00 [InvasionManager][SetMonster][Group:7][Value:0][Class:82][Map:8][X:12][Y:232]
+12:25:00 [InvasionManager][SetMonster][Group:8][Value:0][Class:83][Map:8][X:97][Y:28]
+12:25:00 [InvasionManager][SetMonster][Group:8][Value:0][Class:83][Map:8][X:58][Y:151]
+12:25:00 [InvasionManager][SetMonster][Group:8][Value:0][Class:83][Map:8][X:136][Y:81]
+12:25:00 [InvasionManager][SetMonster][Group:8][Value:0][Class:83][Map:8][X:51][Y:227]
+12:25:00 [InvasionManager][SetMonster][Group:8][Value:0][Class:83][Map:8][X:128][Y:38]
+12:25:00 [InvasionManager][SetMonster][Group:9][Value:0][Class:493][Map:1][X:7][Y:86]
+12:25:00 [InvasionManager][SetMonster][Group:9][Value:0][Class:493][Map:1][X:21][Y:54]
+12:25:00 [InvasionManager][SetMonster][Group:9][Value:0][Class:493][Map:1][X:42][Y:58]
+12:25:00 [InvasionManager][SetMonster][Group:10][Value:0][Class:494][Map:4][X:80][Y:109]
+12:25:00 [InvasionManager][SetMonster][Group:10][Value:0][Class:494][Map:4][X:32][Y:104]
+12:25:00 [InvasionManager][SetMonster][Group:10][Value:0][Class:494][Map:4][X:133][Y:233]
+12:25:00 [InvasionManager][SetMonster][Group:11][Value:0][Class:495][Map:33][X:40][Y:59]
+12:25:00 [InvasionManager][SetMonster][Group:11][Value:0][Class:495][Map:33][X:131][Y:70]
+12:25:00 [InvasionManager][SetMonster][Group:11][Value:0][Class:495][Map:33][X:107][Y:201]
+12:25:00 [InvasionManager][SetMonster][Group:12][Value:0][Class:496][Map:10][X:53][Y:158]
+12:25:00 [InvasionManager][SetMonster][Group:12][Value:0][Class:496][Map:10][X:44][Y:171]
+12:25:00 [InvasionManager][SetMonster][Group:12][Value:0][Class:496][Map:10][X:49][Y:162]
+12:25:00 [InvasionManager][SetMonster][Group:13][Value:0][Class:497][Map:37][X:117][Y:56]
+12:25:00 [InvasionManager][SetMonster][Group:13][Value:0][Class:497][Map:37][X:102][Y:155]
+12:25:00 [InvasionManager][SetMonster][Group:13][Value:0][Class:497][Map:37][X:180][Y:229]
+12:25:00 [InvasionManager][SetMonster][Group:14][Value:0][Class:498][Map:38][X:104][Y:132]
+12:25:00 [InvasionManager][SetMonster][Group:14][Value:0][Class:498][Map:38][X:94][Y:91]
+12:25:00 [InvasionManager][SetMonster][Group:14][Value:0][Class:498][Map:38][X:98][Y:90]
+12:25:00 [InvasionManager][SetMonster][Group:15][Value:0][Class:499][Map:57][X:90][Y:205]
+12:25:00 [InvasionManager][SetMonster][Group:15][Value:0][Class:499][Map:57][X:25][Y:96]
+12:25:00 [InvasionManager][SetMonster][Group:15][Value:0][Class:499][Map:57][X:141][Y:189]
+12:25:00 [InvasionManager][SetMonster][Group:16][Value:0][Class:500][Map:56][X:210][Y:199]
+12:25:00 [InvasionManager][SetMonster][Group:16][Value:0][Class:500][Map:56][X:17][Y:214]
+12:25:00 [InvasionManager][SetMonster][Group:16][Value:0][Class:500][Map:56][X:25][Y:104]
+12:25:00 [InvasionManager][SetMonster][Group:17][Value:1][Class:501][Map:57][X:93][Y:182]
+12:25:00 [InvasionManager][SetMonster][Group:18][Value:0][Class:502][Map:51][X:155][Y:59]
+12:25:00 [InvasionManager][SetMonster][Group:18][Value:0][Class:502][Map:51][X:103][Y:57]
+12:25:00 [InvasionManager][SetMonster][Group:18][Value:0][Class:502][Map:51][X:89][Y:52]
+12:25:00 [InvasionManager][SetMonster][Group:18][Value:0][Class:502][Map:51][X:110][Y:165]
+12:25:00 [InvasionManager][SetMonster][Group:18][Value:0][Class:502][Map:51][X:195][Y:104]
+12:26:37 [ KANTURU ][ BattleOfMaya ] State(1) -> NOTIFY1
+12:26:37 [ KANTURU ][ BattleOfMaya ] Fail!! All Battle User Die - DetailState:2
+12:26:37 [ KANTURU ][ BattleOfMaya ] State(2) -> END
+12:26:37 [ KANTURU ][ BattleOfMaya ] Success Value[0]
+12:26:39 [ KANTURU ][ BattleOfMaya ] State(17) -> ENDCYCLE
+12:26:39 [ KANTURU ][ BattleOfMaya ] State(18) -> NONE
+12:26:39 [ KANTURU ][ Map Attr Change ] Map(0) State(2) DetailState(0)
+12:26:39 [ KANTURU ] State(2) -> END
+12:26:39 [ KANTURU ][ Map Attr Change ] Map(0) State(5) DetailState(0)
+12:26:39 [ KANTURU ] State(5) -> NONE
+12:26:39 [ KANTURU ][ Map Attr Change ] Map(0) State(0) DetailState(0)
+12:26:39 [ KANTURU ] State(0) -> STANDBY
+12:26:39 [ KANTURU ][ BattleStanby ] State(0) -> START
+12:30:01 [Bot Hide][0] (BotHideDW) SetState CLEAN
+12:31:01 [Bot Hide][0] (BotHideDW) Sync Start Time. [1408] min remain
+12:31:01 [Bot Hide][0] (BotHideDW) SetState EMPTY
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:135][Map:0][X:155][Y:56]
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:136][Map:0][X:156][Y:59]
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:136][Map:0][X:154][Y:52]
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:136][Map:0][X:160][Y:52]
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:136][Map:0][X:159][Y:61]
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:136][Map:0][X:151][Y:64]
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:136][Map:0][X:162][Y:64]
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:136][Map:0][X:159][Y:55]
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:136][Map:0][X:158][Y:63]
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:136][Map:0][X:153][Y:59]
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:136][Map:0][X:154][Y:58]
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:137][Map:0][X:157][Y:58]
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:137][Map:0][X:148][Y:58]
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:137][Map:0][X:159][Y:55]
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:137][Map:0][X:154][Y:55]
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:137][Map:0][X:159][Y:51]
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:137][Map:0][X:159][Y:52]
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:137][Map:0][X:162][Y:52]
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:137][Map:0][X:157][Y:54]
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:137][Map:0][X:160][Y:48]
+12:50:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:137][Map:0][X:154][Y:56]
+13:00:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:560][Map:56][X:134][Y:163]
+13:00:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:560][Map:56][X:132][Y:162]
+13:00:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:560][Map:56][X:128][Y:162]
+13:00:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:560][Map:56][X:127][Y:167]
+13:00:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:560][Map:56][X:130][Y:162]
+13:00:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:560][Map:56][X:133][Y:170]
+13:00:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:560][Map:56][X:132][Y:168]
+13:00:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:561][Map:56][X:128][Y:162]
+13:00:00 [Bot Hide][1] (BotHideBK) SetState STAND
+13:00:01 [Bot Hide] [BotHideBK] [Map:1] [X:7] [Y:245]
+13:00:01 [Bot Hide][1] (BotHideBK) SetState START
+13:25:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:652][Map:37][X:236][Y:128]
+13:25:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:652][Map:37][X:102][Y:151]
+13:25:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:652][Map:37][X:101][Y:113]
+13:25:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:652][Map:37][X:99][Y:114]
+13:25:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:652][Map:37][X:206][Y:186]
+13:25:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:652][Map:37][X:87][Y:132]
+13:25:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:652][Map:37][X:36][Y:72]
+13:25:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:652][Map:37][X:189][Y:105]
+13:25:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:652][Map:37][X:108][Y:148]
+13:25:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:652][Map:37][X:146][Y:136]
+13:26:38 [ KANTURU ][ BattleStanby ] State(1) -> NOTIFY
+13:27:37 [ KANTURU ][ BattleStanby ] State(2) -> END
+13:27:38 [ KANTURU ][ BattleStanby ] State(3) -> NONE
+13:27:38 [ KANTURU ][ Map Attr Change ] Map(0) State(1) DetailState(0)
+13:27:38 [ KANTURU ] State(1) -> BATTLE_OF_MAYA
+13:27:38 [ KANTURU ][ BattleOfMaya ] State(0) -> STANBY1
+13:29:37 [ KANTURU ][ BattleOfMaya ] State(1) -> NOTIFY1
+13:29:37 [ KANTURU ][ BattleOfMaya ] Fail!! All Battle User Die - DetailState:2
+13:29:37 [ KANTURU ][ BattleOfMaya ] State(2) -> END
+13:29:37 [ KANTURU ][ BattleOfMaya ] Success Value[0]
+13:29:39 [ KANTURU ][ BattleOfMaya ] State(17) -> ENDCYCLE
+13:29:39 [ KANTURU ][ BattleOfMaya ] State(18) -> NONE
+13:29:39 [ KANTURU ][ Map Attr Change ] Map(0) State(2) DetailState(0)
+13:29:39 [ KANTURU ] State(2) -> END
+13:29:39 [ KANTURU ][ Map Attr Change ] Map(0) State(5) DetailState(0)
+13:29:39 [ KANTURU ] State(5) -> NONE
+13:29:39 [ KANTURU ][ Map Attr Change ] Map(0) State(0) DetailState(0)
+13:29:39 [ KANTURU ] State(0) -> STANDBY
+13:29:39 [ KANTURU ][ BattleStanby ] State(0) -> START
+13:30:01 [Bot Hide][1] (BotHideBK) SetState CLEAN
+13:31:01 [Bot Hide][1] (BotHideBK) Sync Start Time. [1408] min remain
+13:31:01 [Bot Hide][1] (BotHideBK) SetState EMPTY
+13:31:05 [AntiDDoS] Status: 1
+13:31:05 [Language] Load English.xml language definition
+13:31:05 SYSTEM SCRIPTS WELCOME - OK - By RafaelxD
+13:31:05 [WerewolfWarp] Loaded successfully.
+13:31:05 [ServerInfo] Common loaded successfully
+13:31:14 [ExpPenalty] ExperiencieModule loaded
+13:31:14 [ServerInfo] Character loaded successfully
+13:32:07 [ExpPenalty] ExperiencieModule loaded
+13:32:07 [ServerInfo] Character loaded successfully
+13:32:56 [ObjectManager][20100] AddClient (10.20.30.102)
+13:33:01 [ObjectManager][20100] AddAccountInfo (felner2)
+13:33:10 [Gremory Case][GDGremoryCaseReqItemListSend][Account:felner2][Name:eqweqw][AccountIndex:8][CharacterIndex:18] Request to load Gremory Case item list
+13:33:10 [BlockChat][GDReqBlockChatList] Send Request Block List
+13:33:10 [ObjectManager][20100] AddCharacterInfo (eqweqw)
+13:33:10 [Gremory Case][DGGremoryCaseReqItemListRecv][Account:felner2][Name:eqweqw] Received item list [Character:0]-[Server:0]-[MuMobil:0]-[Private:0]
+13:33:10 [LABYRINTH] [felner2][eqweqw] DGAnsLabyrinthInfo, recv Labyrinth Empty data [Type:0/Group:2].
+13:33:49 [ObjectManager][20100] DelCharacterInfo (eqweqw)
+13:34:06 [Gremory Case][GDGremoryCaseReqItemListSend][Account:felner2][Name:eqweqw][AccountIndex:8][CharacterIndex:18] Request to load Gremory Case item list
+13:34:06 [BlockChat][GDReqBlockChatList] Send Request Block List
+13:34:06 [ObjectManager][20100] AddCharacterInfo (eqweqw)
+13:34:06 [Gremory Case][DGGremoryCaseReqItemListRecv][Account:felner2][Name:eqweqw] Received item list [Character:0]-[Server:0]-[MuMobil:0]-[Private:0]
+13:35:44 [ExpPenalty] ExperiencieModule loaded
+13:35:44 [ServerInfo] Character loaded successfully
+13:35:53 [ObjectManager][20100] DelCharacterInfo (eqweqw)
+13:35:58 [CGCharacterDeleteRecv][Account:felner2] Delete - [Name:eqweqw]
+13:36:03 [Gremory Case][GDGremoryCaseReqItemListSend][Account:felner2][Name:fsafasfas][AccountIndex:8][CharacterIndex:19] Request to load Gremory Case item list
+13:36:03 [BlockChat][GDReqBlockChatList] Send Request Block List
+13:36:03 [ObjectManager][20100] AddCharacterInfo (fsafasfas)
+13:36:03 [Gremory Case][DGGremoryCaseReqItemListRecv][Account:felner2][Name:fsafasfas] Received item list [Character:0]-[Server:0]-[MuMobil:0]-[Private:0]
+13:36:03 [LABYRINTH] [felner2][fsafasfas] DGAnsLabyrinthInfo, recv Labyrinth Empty data [Type:0/Group:2].
+13:37:15 [CGMuQuestReqAcceptQuestRecv] Add New Quest [QuestCount:1][QuestChapter:18][QuestIndex:440][Account:felner2][Name:fsafasfas]
+13:38:13 [CGMuQuestReqCompleteMissionRecv] Complete Mission [TargetNumber:257][QuestChapter:18] [QuestIndex:440][Account:felner2][Name:fsafasfas]
+13:38:19 [CGMuQuestReqAcceptQuestRecv] Add New Quest [QuestCount:1][QuestChapter:1][QuestIndex:2][Account:felner2][Name:fsafasfas]
+13:38:32 [CGMuQuestReqCompleteMissionRecv] Complete Mission [TargetNumber:257][QuestChapter:1] [QuestIndex:2][Account:felner2][Name:fsafasfas]
+13:38:37 [CGMuQuestReqAcceptQuestRecv] Add New Quest [QuestCount:1][QuestChapter:1][QuestIndex:3][Account:felner2][Name:fsafasfas]
+13:38:46 [CGMuQuestReqCompleteMissionRecv] Complete Mission [TargetNumber:257][QuestChapter:1] [QuestIndex:3][Account:felner2][Name:fsafasfas]
+13:38:51 [CGMuQuestReqAcceptQuestRecv] Add New Quest [QuestCount:1][QuestChapter:1][QuestIndex:4][Account:felner2][Name:fsafasfas]
+13:39:04 [CGMuQuestReqCompleteMissionRecv] Complete Mission [TargetNumber:257][QuestChapter:1] [QuestIndex:4][Account:felner2][Name:fsafasfas]
+13:39:08 [CGMuQuestReqAcceptQuestRecv] Add New Quest [QuestCount:1][QuestChapter:1][QuestIndex:5][Account:felner2][Name:fsafasfas]
+13:40:07 [ObjectManager][20100] DelCharacterInfo (fsafasfas)
+13:40:07 [ObjectManager][20100] DelAccountInfo (felner2)
+13:40:07 [ObjectManager][20100] DelClient (10.20.30.102) [fName:CSocketManager::ServerWorkerThread,line:1197]
+13:40:13 [ObjectManager][20101] AddClient (10.20.30.102)
+13:40:15 [ObjectManager][20101] AddAccountInfo (admin2)
+13:40:17 [Gremory Case][GDGremoryCaseReqItemListSend][Account:admin2][Name:Alchteste][AccountIndex:5][CharacterIndex:14] Request to load Gremory Case item list
+13:40:17 [BlockChat][GDReqBlockChatList] Send Request Block List
+13:40:17 [ObjectManager][20101] AddCharacterInfo (Alchteste)
+13:40:17 [Gremory Case][DGGremoryCaseReqItemListRecv][Account:admin2][Name:Alchteste] Received item list [Character:0]-[Server:0]-[MuMobil:0]-[Private:0]
+13:40:18 [CGMuQuestReqProgressQuestInfoRecv][error] Dont Have Valid Quest [QuestChapter:2] [QuestIndex:33][Account:admin2][Name:Alchteste]
+13:43:26 [ObjectManager][20101] DelCharacterInfo (Alchteste)
+13:43:26 [ObjectManager][20101] DelAccountInfo (admin2)
+13:43:26 [ObjectManager][20101] DelClient (10.20.30.102) [fName:CSocketManager::ServerWorkerThread,line:1197]
+13:44:18 [ObjectManager][20100] AddClient (10.20.30.102)
+13:44:19 [ObjectManager][20100] AddAccountInfo (admin2)
+13:44:21 [Gremory Case][GDGremoryCaseReqItemListSend][Account:admin2][Name:Alchteste][AccountIndex:5][CharacterIndex:14] Request to load Gremory Case item list
+13:44:21 [BlockChat][GDReqBlockChatList] Send Request Block List
+13:44:21 [ObjectManager][20100] AddCharacterInfo (Alchteste)
+13:44:22 [Gremory Case][DGGremoryCaseReqItemListRecv][Account:admin2][Name:Alchteste] Received item list [Character:0]-[Server:0]-[MuMobil:0]-[Private:0]
+13:50:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:674][Map:51][X:77][Y:49]
+13:50:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:674][Map:51][X:199][Y:21]
+13:50:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:674][Map:51][X:210][Y:145]
+13:50:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:674][Map:51][X:231][Y:152]
+13:50:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:674][Map:51][X:153][Y:106]
+13:50:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:674][Map:51][X:46][Y:146]
+13:50:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:674][Map:51][X:103][Y:60]
+13:50:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:674][Map:51][X:227][Y:117]
+13:50:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:674][Map:51][X:151][Y:151]
+13:50:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:674][Map:51][X:115][Y:160]
+13:50:00 [InvasionManager][SetMonster][Group:1][Value:2][Class:675][Map:28][X:107][Y:26]
+13:50:00 [InvasionManager][SetMonster][Group:1][Value:2][Class:675][Map:28][X:29][Y:28]
+13:50:00 [InvasionManager][SetMonster][Group:1][Value:2][Class:675][Map:28][X:108][Y:59]
+13:50:00 [InvasionManager][SetMonster][Group:1][Value:2][Class:675][Map:28][X:119][Y:28]
+13:50:00 [InvasionManager][SetMonster][Group:1][Value:2][Class:675][Map:28][X:108][Y:38]
+13:50:00 [InvasionManager][SetMonster][Group:1][Value:2][Class:675][Map:28][X:99][Y:10]
+13:50:00 [InvasionManager][SetMonster][Group:1][Value:2][Class:675][Map:28][X:97][Y:88]
+13:50:00 [InvasionManager][SetMonster][Group:1][Value:2][Class:675][Map:28][X:109][Y:39]
+13:50:00 [InvasionManager][SetMonster][Group:1][Value:2][Class:675][Map:28][X:37][Y:69]
+13:50:00 [InvasionManager][SetMonster][Group:1][Value:2][Class:675][Map:28][X:67][Y:24]
+13:50:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:676][Map:36][X:85][Y:74]
+13:50:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:676][Map:36][X:111][Y:74]
+13:50:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:676][Map:36][X:28][Y:51]
+13:50:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:676][Map:36][X:53][Y:19]
+13:50:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:676][Map:36][X:27][Y:68]
+13:50:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:676][Map:36][X:48][Y:32]
+13:50:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:676][Map:36][X:110][Y:16]
+13:50:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:676][Map:36][X:93][Y:12]
+13:50:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:676][Map:36][X:68][Y:13]
+13:50:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:676][Map:36][X:106][Y:80]
+14:00:00 [Bot Hide][2] (BotHideFE) SetState STAND
+14:00:01 [Bot Hide] [BotHideFE] [Map:7] [X:103] [Y:211]
+14:00:01 [Bot Hide][2] (BotHideFE) SetState START
+14:05:00 [InvasionManager][SetMonster][Group:0][Value:5][Class:365][Map:57][X:116][Y:40]
+14:05:00 [InvasionManager][SetMonster][Group:0][Value:5][Class:365][Map:57][X:41][Y:79]
+14:05:00 [InvasionManager][SetMonster][Group:0][Value:5][Class:365][Map:57][X:52][Y:45]
+14:05:00 [InvasionManager][SetMonster][Group:0][Value:5][Class:365][Map:57][X:102][Y:214]
+14:05:00 [InvasionManager][SetMonster][Group:0][Value:5][Class:365][Map:57][X:217][Y:157]
+14:05:00 [InvasionManager][SetMonster][Group:0][Value:5][Class:365][Map:57][X:32][Y:90]
+14:05:00 [InvasionManager][SetMonster][Group:0][Value:5][Class:365][Map:57][X:71][Y:111]
+14:05:00 [InvasionManager][SetMonster][Group:0][Value:5][Class:365][Map:57][X:109][Y:106]
+14:05:00 [InvasionManager][SetMonster][Group:0][Value:5][Class:365][Map:57][X:192][Y:124]
+14:05:00 [InvasionManager][SetMonster][Group:0][Value:5][Class:365][Map:57][X:213][Y:38]
+14:15:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:413][Map:8][X:143][Y:22]
+14:15:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:413][Map:8][X:115][Y:225]
+14:15:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:413][Map:8][X:89][Y:123]
+14:15:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:413][Map:8][X:154][Y:32]
+14:15:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:413][Map:8][X:112][Y:52]
+14:15:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:413][Map:8][X:37][Y:120]
+14:15:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:413][Map:8][X:164][Y:227]
+14:15:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:413][Map:8][X:78][Y:62]
+14:15:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:413][Map:8][X:167][Y:221]
+14:15:00 [InvasionManager][SetMonster][Group:0][Value:2][Class:413][Map:8][X:151][Y:209]
+14:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:463][Map:4][X:27][Y:233]
+14:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:463][Map:4][X:43][Y:11]
+14:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:463][Map:4][X:178][Y:231]
+14:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:463][Map:4][X:192][Y:18]
+14:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:463][Map:4][X:93][Y:136]
+14:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:463][Map:4][X:128][Y:10]
+14:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:463][Map:4][X:47][Y:42]
+14:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:463][Map:4][X:197][Y:213]
+14:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:463][Map:4][X:128][Y:177]
+14:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:463][Map:4][X:124][Y:36]
+14:29:38 [ KANTURU ][ BattleStanby ] State(1) -> NOTIFY
+14:30:01 [Bot Hide][2] (BotHideFE) SetState CLEAN
+14:30:37 [ KANTURU ][ BattleStanby ] State(2) -> END
+14:30:37 [ KANTURU ][ BattleStanby ] State(3) -> NONE
+14:30:37 [ KANTURU ][ Map Attr Change ] Map(0) State(1) DetailState(0)
+14:30:37 [ KANTURU ] State(1) -> BATTLE_OF_MAYA
+14:30:37 [ KANTURU ][ BattleOfMaya ] State(0) -> STANBY1
+14:31:01 [Bot Hide][2] (BotHideFE) Sync Start Time. [1408] min remain
+14:31:01 [Bot Hide][2] (BotHideFE) SetState EMPTY
+14:32:36 [ KANTURU ][ BattleOfMaya ] State(1) -> NOTIFY1
+14:32:36 [ KANTURU ][ BattleOfMaya ] Fail!! All Battle User Die - DetailState:2
+14:32:36 [ KANTURU ][ BattleOfMaya ] State(2) -> END
+14:32:36 [ KANTURU ][ BattleOfMaya ] Success Value[0]
+14:32:38 [ KANTURU ][ BattleOfMaya ] State(17) -> ENDCYCLE
+14:32:39 [ KANTURU ][ BattleOfMaya ] State(18) -> NONE
+14:32:39 [ KANTURU ][ Map Attr Change ] Map(0) State(2) DetailState(0)
+14:32:39 [ KANTURU ] State(2) -> END
+14:32:39 [ KANTURU ][ Map Attr Change ] Map(0) State(5) DetailState(0)
+14:32:39 [ KANTURU ] State(5) -> NONE
+14:32:39 [ KANTURU ][ Map Attr Change ] Map(0) State(0) DetailState(0)
+14:32:39 [ KANTURU ] State(0) -> STANDBY
+14:32:39 [ KANTURU ][ BattleStanby ] State(0) -> START
+14:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:466][Map:2][X:164][Y:21]
+14:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:466][Map:2][X:158][Y:17]
+14:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:466][Map:2][X:165][Y:16]
+14:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:466][Map:2][X:166][Y:15]
+14:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:466][Map:2][X:160][Y:15]
+14:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:466][Map:2][X:158][Y:21]
+14:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:466][Map:2][X:163][Y:14]
+14:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:466][Map:2][X:166][Y:14]
+14:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:466][Map:2][X:165][Y:13]
+14:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:466][Map:2][X:162][Y:19]
+14:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:476][Map:2][X:159][Y:13]
+15:00:00 [Bot Hide][3] (BotHideMG) SetState STAND
+15:00:01 [Bot Hide] [BotHideMG] [Map:4] [X:228] [Y:61]
+15:00:01 [Bot Hide][3] (BotHideMG) SetState START
+15:30:01 [Bot Hide][3] (BotHideMG) SetState CLEAN
+15:31:01 [Bot Hide][3] (BotHideMG) Sync Start Time. [1408] min remain
+15:31:01 [Bot Hide][3] (BotHideMG) SetState EMPTY
+15:32:38 [ KANTURU ][ BattleStanby ] State(1) -> NOTIFY
+15:33:37 [ KANTURU ][ BattleStanby ] State(2) -> END
+15:33:37 [ KANTURU ][ BattleStanby ] State(3) -> NONE
+15:33:37 [ KANTURU ][ Map Attr Change ] Map(0) State(1) DetailState(0)
+15:33:37 [ KANTURU ] State(1) -> BATTLE_OF_MAYA
+15:33:37 [ KANTURU ][ BattleOfMaya ] State(0) -> STANBY1
+15:35:36 [ KANTURU ][ BattleOfMaya ] State(1) -> NOTIFY1
+15:35:36 [ KANTURU ][ BattleOfMaya ] Fail!! All Battle User Die - DetailState:2
+15:35:36 [ KANTURU ][ BattleOfMaya ] State(2) -> END
+15:35:36 [ KANTURU ][ BattleOfMaya ] Success Value[0]
+15:35:38 [ KANTURU ][ BattleOfMaya ] State(17) -> ENDCYCLE
+15:35:38 [ KANTURU ][ BattleOfMaya ] State(18) -> NONE
+15:35:38 [ KANTURU ][ Map Attr Change ] Map(0) State(2) DetailState(0)
+15:35:38 [ KANTURU ] State(2) -> END
+15:35:38 [ KANTURU ][ Map Attr Change ] Map(0) State(5) DetailState(0)
+15:35:38 [ KANTURU ] State(5) -> NONE
+15:35:38 [ KANTURU ][ Map Attr Change ] Map(0) State(0) DetailState(0)
+15:35:38 [ KANTURU ] State(0) -> STANDBY
+15:35:38 [ KANTURU ][ BattleStanby ] State(0) -> START
+16:00:00 [Bot Hide][4] (BotHideDL) SetState STAND
+16:00:01 [Bot Hide] [BotHideDL] [Map:6] [X:34] [Y:66]
+16:00:01 [Bot Hide][4] (BotHideDL) SetState START
+16:05:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:55][Map:3][X:203][Y:75]
+16:05:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:56][Map:3][X:204][Y:84]
+16:05:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:56][Map:3][X:197][Y:84]
+16:05:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:56][Map:3][X:200][Y:84]
+16:05:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:56][Map:3][X:203][Y:76]
+16:05:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:56][Map:3][X:195][Y:81]
+16:15:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:42][Map:0][X:62][Y:25]
+16:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:43][Map:0][X:185][Y:27]
+16:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:43][Map:0][X:64][Y:106]
+16:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:43][Map:0][X:104][Y:232]
+16:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:43][Map:0][X:155][Y:177]
+16:25:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:43][Map:0][X:42][Y:125]
+16:25:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:53][Map:2][X:131][Y:33]
+16:25:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:53][Map:2][X:135][Y:134]
+16:25:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:53][Map:2][X:72][Y:163]
+16:25:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:53][Map:2][X:151][Y:92]
+16:25:00 [InvasionManager][SetMonster][Group:1][Value:0][Class:53][Map:2][X:149][Y:175]
+16:25:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:54][Map:2][X:60][Y:76]
+16:25:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:54][Map:2][X:59][Y:137]
+16:25:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:54][Map:2][X:219][Y:233]
+16:25:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:54][Map:2][X:27][Y:14]
+16:25:00 [InvasionManager][SetMonster][Group:2][Value:0][Class:54][Map:2][X:125][Y:40]
+16:25:00 [InvasionManager][SetMonster][Group:3][Value:0][Class:78][Map:3][X:58][Y:110]
+16:25:00 [InvasionManager][SetMonster][Group:3][Value:0][Class:78][Map:3][X:52][Y:212]
+16:25:00 [InvasionManager][SetMonster][Group:3][Value:0][Class:78][Map:3][X:238][Y:23]
+16:25:00 [InvasionManager][SetMonster][Group:3][Value:0][Class:78][Map:3][X:45][Y:121]
+16:25:00 [InvasionManager][SetMonster][Group:3][Value:0][Class:78][Map:3][X:177][Y:224]
+16:25:00 [InvasionManager][SetMonster][Group:4][Value:2][Class:79][Map:3][X:126][Y:204]
+16:25:00 [InvasionManager][SetMonster][Group:5][Value:0][Class:80][Map:7][X:125][Y:140]
+16:25:00 [InvasionManager][SetMonster][Group:5][Value:0][Class:80][Map:7][X:231][Y:111]
+16:25:00 [InvasionManager][SetMonster][Group:5][Value:0][Class:80][Map:7][X:71][Y:38]
+16:25:00 [InvasionManager][SetMonster][Group:6][Value:0][Class:81][Map:7][X:119][Y:209]
+16:25:00 [InvasionManager][SetMonster][Group:6][Value:0][Class:81][Map:7][X:101][Y:174]
+16:25:00 [InvasionManager][SetMonster][Group:6][Value:0][Class:81][Map:7][X:127][Y:172]
+16:25:00 [InvasionManager][SetMonster][Group:6][Value:0][Class:81][Map:7][X:92][Y:187]
+16:25:00 [InvasionManager][SetMonster][Group:6][Value:0][Class:81][Map:7][X:93][Y:209]
+16:25:00 [InvasionManager][SetMonster][Group:7][Value:0][Class:82][Map:8][X:70][Y:78]
+16:25:00 [InvasionManager][SetMonster][Group:7][Value:0][Class:82][Map:8][X:86][Y:183]
+16:25:00 [InvasionManager][SetMonster][Group:7][Value:0][Class:82][Map:8][X:22][Y:150]
+16:25:00 [InvasionManager][SetMonster][Group:8][Value:0][Class:83][Map:8][X:38][Y:61]
+16:25:00 [InvasionManager][SetMonster][Group:8][Value:0][Class:83][Map:8][X:175][Y:216]
+16:25:00 [InvasionManager][SetMonster][Group:8][Value:0][Class:83][Map:8][X:63][Y:67]
+16:25:00 [InvasionManager][SetMonster][Group:8][Value:0][Class:83][Map:8][X:118][Y:75]
+16:25:00 [InvasionManager][SetMonster][Group:8][Value:0][Class:83][Map:8][X:95][Y:68]
+16:25:00 [InvasionManager][SetMonster][Group:9][Value:0][Class:493][Map:1][X:34][Y:91]
+16:25:00 [InvasionManager][SetMonster][Group:9][Value:0][Class:493][Map:1][X:31][Y:63]
+16:25:00 [InvasionManager][SetMonster][Group:9][Value:0][Class:493][Map:1][X:32][Y:73]
+16:25:00 [InvasionManager][SetMonster][Group:10][Value:0][Class:494][Map:4][X:82][Y:128]
+16:25:00 [InvasionManager][SetMonster][Group:10][Value:0][Class:494][Map:4][X:162][Y:103]
+16:25:00 [InvasionManager][SetMonster][Group:10][Value:0][Class:494][Map:4][X:179][Y:220]
+16:25:00 [InvasionManager][SetMonster][Group:11][Value:0][Class:495][Map:33][X:31][Y:202]
+16:25:00 [InvasionManager][SetMonster][Group:11][Value:0][Class:495][Map:33][X:131][Y:104]
+16:25:00 [InvasionManager][SetMonster][Group:11][Value:0][Class:495][Map:33][X:211][Y:83]
+16:25:00 [InvasionManager][SetMonster][Group:12][Value:0][Class:496][Map:10][X:52][Y:155]
+16:25:00 [InvasionManager][SetMonster][Group:12][Value:0][Class:496][Map:10][X:53][Y:72]
+16:25:00 [InvasionManager][SetMonster][Group:12][Value:0][Class:496][Map:10][X:48][Y:207]
+16:25:00 [InvasionManager][SetMonster][Group:13][Value:0][Class:497][Map:37][X:217][Y:139]
+16:25:00 [InvasionManager][SetMonster][Group:13][Value:0][Class:497][Map:37][X:196][Y:140]
+16:25:00 [InvasionManager][SetMonster][Group:13][Value:0][Class:497][Map:37][X:69][Y:93]
+16:25:00 [InvasionManager][SetMonster][Group:14][Value:0][Class:498][Map:38][X:144][Y:182]
+16:25:00 [InvasionManager][SetMonster][Group:14][Value:0][Class:498][Map:38][X:140][Y:137]
+16:25:00 [InvasionManager][SetMonster][Group:14][Value:0][Class:498][Map:38][X:176][Y:116]
+16:25:00 [InvasionManager][SetMonster][Group:15][Value:0][Class:499][Map:57][X:147][Y:226]
+16:25:00 [InvasionManager][SetMonster][Group:15][Value:0][Class:499][Map:57][X:53][Y:188]
+16:25:00 [InvasionManager][SetMonster][Group:15][Value:0][Class:499][Map:57][X:185][Y:94]
+16:25:00 [InvasionManager][SetMonster][Group:16][Value:0][Class:500][Map:56][X:15][Y:89]
+16:25:00 [InvasionManager][SetMonster][Group:16][Value:0][Class:500][Map:56][X:41][Y:122]
+16:25:00 [InvasionManager][SetMonster][Group:16][Value:0][Class:500][Map:56][X:106][Y:202]
+16:25:00 [InvasionManager][SetMonster][Group:17][Value:1][Class:501][Map:57][X:227][Y:81]
+16:25:00 [InvasionManager][SetMonster][Group:18][Value:0][Class:502][Map:51][X:111][Y:138]
+16:25:00 [InvasionManager][SetMonster][Group:18][Value:0][Class:502][Map:51][X:114][Y:82]
+16:25:00 [InvasionManager][SetMonster][Group:18][Value:0][Class:502][Map:51][X:182][Y:101]
+16:25:00 [InvasionManager][SetMonster][Group:18][Value:0][Class:502][Map:51][X:67][Y:137]
+16:25:00 [InvasionManager][SetMonster][Group:18][Value:0][Class:502][Map:51][X:212][Y:112]
+16:30:01 [Bot Hide][4] (BotHideDL) SetState CLEAN
+16:31:01 [Bot Hide][4] (BotHideDL) Sync Start Time. [1408] min remain
+16:31:01 [Bot Hide][4] (BotHideDL) SetState EMPTY
+16:35:37 [ KANTURU ][ BattleStanby ] State(1) -> NOTIFY
+16:36:36 [ KANTURU ][ BattleStanby ] State(2) -> END
+16:36:36 [ KANTURU ][ BattleStanby ] State(3) -> NONE
+16:36:36 [ KANTURU ][ Map Attr Change ] Map(0) State(1) DetailState(0)
+16:36:36 [ KANTURU ] State(1) -> BATTLE_OF_MAYA
+16:36:36 [ KANTURU ][ BattleOfMaya ] State(0) -> STANBY1
+16:38:35 [ KANTURU ][ BattleOfMaya ] State(1) -> NOTIFY1
+16:38:35 [ KANTURU ][ BattleOfMaya ] Fail!! All Battle User Die - DetailState:2
+16:38:35 [ KANTURU ][ BattleOfMaya ] State(2) -> END
+16:38:35 [ KANTURU ][ BattleOfMaya ] Success Value[0]
+16:38:38 [ KANTURU ][ BattleOfMaya ] State(17) -> ENDCYCLE
+16:38:38 [ KANTURU ][ BattleOfMaya ] State(18) -> NONE
+16:38:38 [ KANTURU ][ Map Attr Change ] Map(0) State(2) DetailState(0)
+16:38:38 [ KANTURU ] State(2) -> END
+16:38:38 [ KANTURU ][ Map Attr Change ] Map(0) State(5) DetailState(0)
+16:38:38 [ KANTURU ] State(5) -> NONE
+16:38:38 [ KANTURU ][ Map Attr Change ] Map(0) State(0) DetailState(0)
+16:38:38 [ KANTURU ] State(0) -> STANDBY
+16:38:38 [ KANTURU ][ BattleStanby ] State(0) -> START
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:135][Map:3][X:201][Y:78]
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:136][Map:3][X:202][Y:73]
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:136][Map:3][X:198][Y:71]
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:136][Map:3][X:202][Y:80]
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:136][Map:3][X:200][Y:76]
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:136][Map:3][X:202][Y:72]
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:136][Map:3][X:200][Y:75]
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:136][Map:3][X:198][Y:84]
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:136][Map:3][X:198][Y:85]
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:136][Map:3][X:201][Y:80]
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:136][Map:3][X:202][Y:84]
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:137][Map:3][X:201][Y:70]
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:137][Map:3][X:202][Y:80]
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:137][Map:3][X:201][Y:74]
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:137][Map:3][X:199][Y:71]
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:137][Map:3][X:201][Y:77]
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:137][Map:3][X:199][Y:71]
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:137][Map:3][X:203][Y:78]
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:137][Map:3][X:199][Y:76]
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:137][Map:3][X:200][Y:70]
+16:50:01 [InvasionManager][SetMonster][Group:0][Value:2][Class:137][Map:3][X:203][Y:83]
+17:00:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:560][Map:56][X:51][Y:112]
+17:00:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:560][Map:56][X:54][Y:113]
+17:00:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:560][Map:56][X:55][Y:107]
+17:00:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:560][Map:56][X:53][Y:103]
+17:00:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:560][Map:56][X:51][Y:109]
+17:00:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:560][Map:56][X:51][Y:107]
+17:00:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:560][Map:56][X:53][Y:109]
+17:00:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:561][Map:56][X:50][Y:113]
+17:00:00 [Bot Hide][5] (BotHideSU) SetState STAND
+17:00:01 [Bot Hide] [BotHideSU] [Map:37] [X:47] [Y:48]
+17:00:01 [Bot Hide][5] (BotHideSU) SetState START
+17:25:01 [InvasionManager][SetMonster][Group:0][Value:5][Class:652][Map:91][X:49][Y:67]
+17:25:01 [InvasionManager][SetMonster][Group:0][Value:5][Class:652][Map:91][X:234][Y:83]
+17:25:01 [InvasionManager][SetMonster][Group:0][Value:5][Class:652][Map:91][X:181][Y:93]
+17:25:01 [InvasionManager][SetMonster][Group:0][Value:5][Class:652][Map:91][X:153][Y:193]
+17:25:01 [InvasionManager][SetMonster][Group:0][Value:5][Class:652][Map:91][X:236][Y:234]
+17:25:01 [InvasionManager][SetMonster][Group:0][Value:5][Class:652][Map:91][X:57][Y:79]
+17:25:01 [InvasionManager][SetMonster][Group:0][Value:5][Class:652][Map:91][X:134][Y:55]
+17:25:01 [InvasionManager][SetMonster][Group:0][Value:5][Class:652][Map:91][X:88][Y:118]
+17:25:01 [InvasionManager][SetMonster][Group:0][Value:5][Class:652][Map:91][X:179][Y:214]
+17:25:01 [InvasionManager][SetMonster][Group:0][Value:5][Class:652][Map:91][X:106][Y:123]
+17:30:01 [Bot Hide][5] (BotHideSU) SetState CLEAN
+17:31:01 [Bot Hide][5] (BotHideSU) Sync Start Time. [1408] min remain
+17:31:01 [Bot Hide][5] (BotHideSU) SetState EMPTY
+17:38:37 [ KANTURU ][ BattleStanby ] State(1) -> NOTIFY
+17:39:36 [ KANTURU ][ BattleStanby ] State(2) -> END
+17:39:36 [ KANTURU ][ BattleStanby ] State(3) -> NONE
+17:39:36 [ KANTURU ][ Map Attr Change ] Map(0) State(1) DetailState(0)
+17:39:36 [ KANTURU ] State(1) -> BATTLE_OF_MAYA
+17:39:36 [ KANTURU ][ BattleOfMaya ] State(0) -> STANBY1
+17:41:35 [ KANTURU ][ BattleOfMaya ] State(1) -> NOTIFY1
+17:41:35 [ KANTURU ][ BattleOfMaya ] Fail!! All Battle User Die - DetailState:2
+17:41:35 [ KANTURU ][ BattleOfMaya ] State(2) -> END
+17:41:35 [ KANTURU ][ BattleOfMaya ] Success Value[0]
+17:41:37 [ KANTURU ][ BattleOfMaya ] State(17) -> ENDCYCLE
+17:41:37 [ KANTURU ][ BattleOfMaya ] State(18) -> NONE
+17:41:37 [ KANTURU ][ Map Attr Change ] Map(0) State(2) DetailState(0)
+17:41:37 [ KANTURU ] State(2) -> END
+17:41:37 [ KANTURU ][ Map Attr Change ] Map(0) State(5) DetailState(0)
+17:41:37 [ KANTURU ] State(5) -> NONE
+17:41:37 [ KANTURU ][ Map Attr Change ] Map(0) State(0) DetailState(0)
+17:41:37 [ KANTURU ] State(0) -> STANDBY
+17:41:37 [ KANTURU ][ BattleStanby ] State(0) -> START
+17:50:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:674][Map:51][X:94][Y:49]
+17:50:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:674][Map:51][X:175][Y:91]
+17:50:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:674][Map:51][X:180][Y:178]
+17:50:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:674][Map:51][X:105][Y:44]
+17:50:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:674][Map:51][X:222][Y:138]
+17:50:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:674][Map:51][X:106][Y:109]
+17:50:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:674][Map:51][X:110][Y:223]
+17:50:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:674][Map:51][X:153][Y:165]
+17:50:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:674][Map:51][X:174][Y:126]
+17:50:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:674][Map:51][X:208][Y:49]
+17:50:00 [InvasionManager][SetMonster][Group:1][Value:1][Class:675][Map:10][X:36][Y:208]
+17:50:00 [InvasionManager][SetMonster][Group:1][Value:1][Class:675][Map:10][X:49][Y:220]
+17:50:00 [InvasionManager][SetMonster][Group:1][Value:1][Class:675][Map:10][X:49][Y:141]
+17:50:00 [InvasionManager][SetMonster][Group:1][Value:1][Class:675][Map:10][X:46][Y:140]
+17:50:00 [InvasionManager][SetMonster][Group:1][Value:1][Class:675][Map:10][X:11][Y:38]
+17:50:00 [InvasionManager][SetMonster][Group:1][Value:1][Class:675][Map:10][X:95][Y:43]
+17:50:00 [InvasionManager][SetMonster][Group:1][Value:1][Class:675][Map:10][X:48][Y:183]
+17:50:00 [InvasionManager][SetMonster][Group:1][Value:1][Class:675][Map:10][X:73][Y:25]
+17:50:00 [InvasionManager][SetMonster][Group:1][Value:1][Class:675][Map:10][X:73][Y:45]
+17:50:00 [InvasionManager][SetMonster][Group:1][Value:1][Class:675][Map:10][X:44][Y:190]
+18:00:00 [Bot Hide][6] (BotHideRF) SetState STAND
+18:00:01 [Bot Hide] [BotHideRF] [Map:56] [X:237] [Y:88]
+18:00:01 [Bot Hide][6] (BotHideRF) SetState START
+18:05:00 [InvasionManager][SetMonster][Group:0][Value:5][Class:365][Map:57][X:43][Y:41]
+18:05:00 [InvasionManager][SetMonster][Group:0][Value:5][Class:365][Map:57][X:183][Y:186]
+18:05:00 [InvasionManager][SetMonster][Group:0][Value:5][Class:365][Map:57][X:36][Y:132]
+18:05:00 [InvasionManager][SetMonster][Group:0][Value:5][Class:365][Map:57][X:47][Y:129]
+18:05:00 [InvasionManager][SetMonster][Group:0][Value:5][Class:365][Map:57][X:98][Y:28]
+18:05:00 [InvasionManager][SetMonster][Group:0][Value:5][Class:365][Map:57][X:225][Y:147]
+18:05:00 [InvasionManager][SetMonster][Group:0][Value:5][Class:365][Map:57][X:139][Y:197]
+18:05:00 [InvasionManager][SetMonster][Group:0][Value:5][Class:365][Map:57][X:25][Y:193]
+18:05:00 [InvasionManager][SetMonster][Group:0][Value:5][Class:365][Map:57][X:42][Y:87]
+18:05:00 [InvasionManager][SetMonster][Group:0][Value:5][Class:365][Map:57][X:215][Y:84]
+18:15:00 [InvasionManager][SetMonster][Group:0][Value:4][Class:413][Map:37][X:137][Y:100]
+18:15:00 [InvasionManager][SetMonster][Group:0][Value:4][Class:413][Map:37][X:167][Y:155]
+18:15:00 [InvasionManager][SetMonster][Group:0][Value:4][Class:413][Map:37][X:105][Y:156]
+18:15:00 [InvasionManager][SetMonster][Group:0][Value:4][Class:413][Map:37][X:139][Y:161]
+18:15:00 [InvasionManager][SetMonster][Group:0][Value:4][Class:413][Map:37][X:105][Y:160]
+18:15:00 [InvasionManager][SetMonster][Group:0][Value:4][Class:413][Map:37][X:145][Y:217]
+18:15:00 [InvasionManager][SetMonster][Group:0][Value:4][Class:413][Map:37][X:238][Y:100]
+18:15:00 [InvasionManager][SetMonster][Group:0][Value:4][Class:413][Map:37][X:191][Y:203]
+18:15:00 [InvasionManager][SetMonster][Group:0][Value:4][Class:413][Map:37][X:48][Y:56]
+18:15:00 [InvasionManager][SetMonster][Group:0][Value:4][Class:413][Map:37][X:150][Y:17]
+18:25:00 [InvasionManager][SetMonster][Group:0][Value:4][Class:463][Map:37][X:118][Y:45]
+18:25:00 [InvasionManager][SetMonster][Group:0][Value:4][Class:463][Map:37][X:162][Y:54]
+18:25:00 [InvasionManager][SetMonster][Group:0][Value:4][Class:463][Map:37][X:117][Y:91]
+18:25:00 [InvasionManager][SetMonster][Group:0][Value:4][Class:463][Map:37][X:168][Y:158]
+18:25:00 [InvasionManager][SetMonster][Group:0][Value:4][Class:463][Map:37][X:227][Y:140]
+18:25:00 [InvasionManager][SetMonster][Group:0][Value:4][Class:463][Map:37][X:140][Y:127]
+18:25:00 [InvasionManager][SetMonster][Group:0][Value:4][Class:463][Map:37][X:212][Y:156]
+18:25:00 [InvasionManager][SetMonster][Group:0][Value:4][Class:463][Map:37][X:227][Y:85]
+18:25:00 [InvasionManager][SetMonster][Group:0][Value:4][Class:463][Map:37][X:88][Y:130]
+18:25:00 [InvasionManager][SetMonster][Group:0][Value:4][Class:463][Map:37][X:155][Y:207]
+18:30:01 [Bot Hide][6] (BotHideRF) SetState CLEAN
+18:31:01 [Bot Hide][6] (BotHideRF) Sync Start Time. [1408] min remain
+18:31:01 [Bot Hide][6] (BotHideRF) SetState EMPTY
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:55][Map:0][X:131][Y:200]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:56][Map:0][X:125][Y:199]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:56][Map:0][X:129][Y:194]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:56][Map:0][X:131][Y:191]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:56][Map:0][X:133][Y:193]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:56][Map:0][X:133][Y:194]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:42][Map:2][X:144][Y:174]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:365][Map:7][X:151][Y:164]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:365][Map:7][X:104][Y:188]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:365][Map:7][X:110][Y:174]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:365][Map:7][X:228][Y:145]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:365][Map:7][X:214][Y:74]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:365][Map:7][X:83][Y:186]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:365][Map:7][X:65][Y:56]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:365][Map:7][X:26][Y:74]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:365][Map:7][X:228][Y:76]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:365][Map:7][X:216][Y:93]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:413][Map:7][X:26][Y:206]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:413][Map:7][X:88][Y:134]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:413][Map:7][X:146][Y:167]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:413][Map:7][X:106][Y:177]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:413][Map:7][X:68][Y:171]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:413][Map:7][X:209][Y:182]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:413][Map:7][X:14][Y:102]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:413][Map:7][X:142][Y:135]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:413][Map:7][X:220][Y:109]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:413][Map:7][X:225][Y:131]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:466][Map:0][X:159][Y:51]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:466][Map:0][X:148][Y:62]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:466][Map:0][X:160][Y:59]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:466][Map:0][X:154][Y:51]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:466][Map:0][X:152][Y:60]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:466][Map:0][X:156][Y:55]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:466][Map:0][X:154][Y:62]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:466][Map:0][X:158][Y:63]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:466][Map:0][X:155][Y:54]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:466][Map:0][X:152][Y:54]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:0][Class:476][Map:0][X:148][Y:57]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:560][Map:56][X:180][Y:116]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:560][Map:56][X:178][Y:123]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:560][Map:56][X:179][Y:119]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:560][Map:56][X:182][Y:115]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:560][Map:56][X:180][Y:115]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:560][Map:56][X:181][Y:114]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:560][Map:56][X:182][Y:114]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:3][Class:561][Map:56][X:182][Y:123]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:652][Map:33][X:160][Y:172]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:652][Map:33][X:191][Y:89]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:652][Map:33][X:96][Y:39]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:652][Map:33][X:141][Y:28]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:652][Map:33][X:31][Y:53]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:652][Map:33][X:230][Y:67]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:652][Map:33][X:49][Y:56]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:652][Map:33][X:161][Y:213]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:652][Map:33][X:172][Y:44]
+18:32:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:652][Map:33][X:172][Y:138]
+18:32:00 [InvasionManager][SetMonster][Group:1][Value:2][Class:675][Map:28][X:115][Y:57]
+18:32:00 [InvasionManager][SetMonster][Group:1][Value:2][Class:675][Map:28][X:97][Y:102]
+18:32:00 [InvasionManager][SetMonster][Group:1][Value:2][Class:675][Map:28][X:23][Y:23]
+18:32:00 [InvasionManager][SetMonster][Group:1][Value:2][Class:675][Map:28][X:45][Y:78]
+18:32:00 [InvasionManager][SetMonster][Group:1][Value:2][Class:675][Map:28][X:59][Y:75]
+18:32:00 [InvasionManager][SetMonster][Group:1][Value:2][Class:675][Map:28][X:33][Y:110]
+18:32:00 [InvasionManager][SetMonster][Group:1][Value:2][Class:675][Map:28][X:121][Y:78]
+18:32:00 [InvasionManager][SetMonster][Group:1][Value:2][Class:675][Map:28][X:116][Y:31]
+18:32:00 [InvasionManager][SetMonster][Group:1][Value:2][Class:675][Map:28][X:44][Y:109]
+18:32:00 [InvasionManager][SetMonster][Group:1][Value:2][Class:675][Map:28][X:36][Y:14]
+18:32:00 [InvasionManager][SetMonster][Group:2][Value:1][Class:676][Map:37][X:172][Y:196]
+18:32:00 [InvasionManager][SetMonster][Group:2][Value:1][Class:676][Map:37][X:39][Y:98]
+18:32:00 [InvasionManager][SetMonster][Group:2][Value:1][Class:676][Map:37][X:97][Y:117]
+18:32:00 [InvasionManager][SetMonster][Group:2][Value:1][Class:676][Map:37][X:94][Y:117]
+18:32:00 [InvasionManager][SetMonster][Group:2][Value:1][Class:676][Map:37][X:177][Y:20]
+18:32:00 [InvasionManager][SetMonster][Group:2][Value:1][Class:676][Map:37][X:165][Y:194]
+18:32:00 [InvasionManager][SetMonster][Group:2][Value:1][Class:676][Map:37][X:113][Y:99]
+18:32:00 [InvasionManager][SetMonster][Group:2][Value:1][Class:676][Map:37][X:156][Y:16]
+18:32:00 [InvasionManager][SetMonster][Group:2][Value:1][Class:676][Map:37][X:45][Y:146]
+18:32:00 [InvasionManager][SetMonster][Group:2][Value:1][Class:676][Map:37][X:61][Y:48]
+18:41:36 [ KANTURU ][ BattleStanby ] State(1) -> NOTIFY
+18:42:36 [ KANTURU ][ BattleStanby ] State(2) -> END
+18:42:36 [ KANTURU ][ BattleStanby ] State(3) -> NONE
+18:42:36 [ KANTURU ][ Map Attr Change ] Map(0) State(1) DetailState(0)
+18:42:36 [ KANTURU ] State(1) -> BATTLE_OF_MAYA
+18:42:36 [ KANTURU ][ BattleOfMaya ] State(0) -> STANBY1
+18:44:35 [ KANTURU ][ BattleOfMaya ] State(1) -> NOTIFY1
+18:44:35 [ KANTURU ][ BattleOfMaya ] Fail!! All Battle User Die - DetailState:2
+18:44:35 [ KANTURU ][ BattleOfMaya ] State(2) -> END
+18:44:35 [ KANTURU ][ BattleOfMaya ] Success Value[0]
+18:44:37 [ KANTURU ][ BattleOfMaya ] State(17) -> ENDCYCLE
+18:44:37 [ KANTURU ][ BattleOfMaya ] State(18) -> NONE
+18:44:37 [ KANTURU ][ Map Attr Change ] Map(0) State(2) DetailState(0)
+18:44:37 [ KANTURU ] State(2) -> END
+18:44:37 [ KANTURU ][ Map Attr Change ] Map(0) State(5) DetailState(0)
+18:44:37 [ KANTURU ] State(5) -> NONE
+18:44:37 [ KANTURU ][ Map Attr Change ] Map(0) State(0) DetailState(0)
+18:44:37 [ KANTURU ] State(0) -> STANDBY
+18:44:37 [ KANTURU ][ BattleStanby ] State(0) -> START
+18:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:466][Map:2][X:161][Y:22]
+18:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:466][Map:2][X:161][Y:21]
+18:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:466][Map:2][X:161][Y:12]
+18:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:466][Map:2][X:164][Y:17]
+18:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:466][Map:2][X:160][Y:22]
+18:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:466][Map:2][X:164][Y:22]
+18:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:466][Map:2][X:164][Y:18]
+18:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:466][Map:2][X:166][Y:16]
+18:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:466][Map:2][X:160][Y:19]
+18:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:466][Map:2][X:161][Y:21]
+18:50:00 [InvasionManager][SetMonster][Group:0][Value:1][Class:476][Map:2][X:158][Y:22]
+19:00:00 [Bot Hide][7] (BotHideGL) SetState STAND
+19:00:01 [Bot Hide] [BotHideGL] [Map:57] [X:223] [Y:156]
+19:00:01 [Bot Hide][7] (BotHideGL) SetState START
+19:15:55 [ObjectManager][20100] DelCharacterInfo (Alchteste)
+19:15:55 [ObjectManager][20100] DelAccountInfo (admin2)
+19:15:55 [ObjectManager][20100] DelClient (10.20.30.102) [fName:CSocketManager::ServerWorkerThread,line:1197]
+19:16:04 [OK] Disconnected from DataServer

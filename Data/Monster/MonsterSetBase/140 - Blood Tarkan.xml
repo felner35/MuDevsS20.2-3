@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    =     MUDevs Emulator Season 20.2-3 FREE                       =
+    =     www.mudevs.com                                           =
+    =                                                              =
+    =     Released: January 1, 2026                                =
+    =     Free for the MU Online community                         =
+    ================================================================
+-->
+<!--
+// ============================================================
+// == MuDevs Ex1821
+// == www.mudevs.com
+// == (C) 2023 MuDevs (R)
+// ============================================================
+	Elements: 1 = Fire / 2 = Water / 3 = Earth / 4 = Wind / 5 = Darkness / 6 = Randon 
+ 
+S18.2-1
+926		"Bloody Mutant"
+927		"Bloody Wolf"
+928		"Bloody Beam Knight"
+929		"Bloody Tantalos"
+
+S18.2-2
+930		"Bloody Wolf (Elite)"
+931		"Bloody Beam Knight (Elite)"
+932		"Bloody Tantalos (Elite)"
+ -->
+<MonsterSetBase>
+	<NPC>
+		<Config Class="253" Range="0" PositionX="128" PositionY="039" Direction="2" Element="0" /> <!-- "Potion Girl Amy" -->
+		<Config Class="240" Range="0" PositionX="130" PositionY="045" Direction="2" Element="0" /> <!-- "Safety Guardian" -->
+		<Config Class="925" Range="0" PositionX="050" PositionY="042" Direction="2" Element="0" />  <!-- "Elite Zone Flag Fire " -->
+		<Config Class="925" Range="0" PositionX="214" PositionY="218" Direction="2" Element="0" />  <!-- "Elite Zone Flag Water " -->
+		<Config Class="925" Range="0" PositionX="092" PositionY="113" Direction="3" Element="0" />  <!-- "Elite Zone Flag Earth " -->
+		<Config Class="925" Range="0" PositionX="050" PositionY="215" Direction="2" Element="0" />  <!-- "Elite Zone Flag Wind " -->
+		<Config Class="925" Range="0" PositionX="225" PositionY="029" Direction="1" Element="0" />  <!-- "Elite Zone Flag Dark " -->
+	</NPC>
+	<SPOT>		
+	</SPOT>
+	<MONSTER>
+	</MONSTER>
+	<EVENT>
+	</EVENT>
+</MonsterSetBase>

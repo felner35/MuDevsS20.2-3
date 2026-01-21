@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    =     MUDevs Emulator Season 20.2-3 FREE                       =
+    =     www.mudevs.com                                           =
+    =                                                              =
+    =     Released: January 1, 2026                                =
+    =     Free for the MU Online community                         =
+    ================================================================
+-->
+<QuestInstanceManager>
+	<QuestInstance QuestType="0" Enabled="1" Name="4thQuest">
+		<EntranceInfo MinEnterLevel="750" PartyMode="1" MinMemberLevel="750" MaxMemberLevel="-1" GateInstanceZone="537" GateQuestZone="540" />
+		<NPCInfo NPCIndex="766" NPCPosX="146" NPCPosY="30" />
+		<Quest Index="7" MemberMulDmg="20" MemberLevelGapDmg="-1" MembersLevelDivDamage="2" Name="4th Class Upgrade - Eligibility Test">
+			<Condition Type="1" SubType="763" Value="1" SubValue="0" />
+			<MonsterSpawn>
+				<Spawn Index="0" Class="763" StartX="147" StartY="29" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+			</MonsterSpawn>
+		</Quest>
+		<Quest Index="8" MemberMulDmg="20" MemberLevelGapDmg="-1" MembersLevelDivDamage="2" Name="4th Class Upgrade - New Battle">
+			<Condition Type="2" SubType="0" Value="300000" SubValue="-1" />
+			<MonsterSpawn>
+				<Spawn Index="0" Class="767" StartX="148" StartY="28" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+				<Spawn Index="1" Class="767" StartX="147" StartY="28" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+				<Spawn Index="2" Class="770" StartX="146" StartY="29" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+				<Spawn Index="3" Class="770" StartX="145" StartY="30" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+				<Spawn Index="4" Class="771" StartX="146" StartY="31" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+				<Spawn Index="5" Class="771" StartX="148" StartY="39" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+			</MonsterSpawn>
+		</Quest>
+		<Quest Index="9" MemberMulDmg="20" MemberLevelGapDmg="-1" MembersLevelDivDamage="2" Name="4th Class Upgrade - New Battle (2)">
+			<Condition Type="1" SubType="763" Value="1" SubValue="1" />
+			<MonsterSpawn>
+				<Spawn Index="0" Class="763" StartX="147" StartY="29" DamageMin="1.3" DamageMax="1.3" Defense="1.3" />
+				<Spawn Index="1" Class="767" StartX="148" StartY="28" DamageMin="1.2" DamageMax="1.2" Defense="1.2" />
+				<Spawn Index="2" Class="770" StartX="146" StartY="28" DamageMin="1.2" DamageMax="1.2" Defense="1.2" />
+				<Spawn Index="3" Class="771" StartX="147" StartY="31" DamageMin="1.2" DamageMax="1.2" Defense="1.2" />
+			</MonsterSpawn>
+		</Quest>
+	</QuestInstance>
+	<QuestInstance QuestType="1" Enabled="1" Name="5thQuest - ">
+		<EntranceInfo  MinEnterLevel="1200" PartyMode="1" MinMemberLevel="750" MaxMemberLevel="-1" GateInstanceZone="691" GateQuestZone="692" />
+		<NPCInfo NPCIndex="941" NPCPosX="103" NPCPosY="29" />
+		<Quest Index="10" MemberMulDmg="1" MemberLevelGapDmg="-1" MembersLevelDivDamage="2" Name="5th Class Up - New Power Nuke">
+			<Condition Type="3" SubType="937" Value="1" Time="60000" SubValue="-1" />
+			<MonsterSpawn>
+				<Spawn Index="0" Class="937" StartX="103" StartY="29" DamageMin="1.0" DamageMax="1.0" Defense="1.0"/>
+				<Spawn Index="1" Class="895" StartX="104" StartY="28" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+				<Spawn Index="2" Class="895" StartX="103" StartY="28" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+				<Spawn Index="3" Class="896" StartX="102" StartY="29" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+				<Spawn Index="4" Class="896" StartX="101" StartY="30" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+				<Spawn Index="5" Class="897" StartX="102" StartY="31" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+				<Spawn Index="6" Class="897" StartX="104" StartY="39" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+			</MonsterSpawn>
+		</Quest>
+		<Quest Index="11" MemberMulDmg="1" MemberLevelGapDmg="-1" MembersLevelDivDamage="2" Name="5th Class Up - New Power Bolt">
+			<Condition Type="3" SubType="937" Value="1" Time="60000" SubValue="-1" />
+			<MonsterSpawn>
+				<Spawn Index="0" Class="937" StartX="103" StartY="29" DamageMin="1.0" DamageMax="1.0" Defense="1.0"/>
+				<Spawn Index="1" Class="895" StartX="104" StartY="28" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+				<Spawn Index="2" Class="895" StartX="103" StartY="28" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+				<Spawn Index="3" Class="896" StartX="102" StartY="29" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+				<Spawn Index="4" Class="896" StartX="101" StartY="30" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+				<Spawn Index="5" Class="897" StartX="102" StartY="31" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+				<Spawn Index="6" Class="897" StartX="104" StartY="39" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+			</MonsterSpawn>
+		</Quest>
+		<Quest Index="12" MemberMulDmg="1" MemberLevelGapDmg="-1" MembersLevelDivDamage="2" Name="5th Class Up - New Power AoE">
+			<Condition Type="3" SubType="937" Value="1" Time="60000" SubValue="-1" />
+			<MonsterSpawn>
+				<Spawn Index="0" Class="937" StartX="103" StartY="29" DamageMin="1.0" DamageMax="1.0" Defense="1.0"/>
+				<Spawn Index="1" Class="895" StartX="104" StartY="28" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+				<Spawn Index="2" Class="895" StartX="103" StartY="28" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+				<Spawn Index="3" Class="896" StartX="102" StartY="29" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+				<Spawn Index="4" Class="896" StartX="101" StartY="30" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+				<Spawn Index="5" Class="897" StartX="102" StartY="31" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+				<Spawn Index="6" Class="897" StartX="104" StartY="39" DamageMin="1.0" DamageMax="1.0" Defense="1.0" />
+			</MonsterSpawn>
+		</Quest>
+		<Quest Index="14" MemberMulDmg="1" MemberLevelGapDmg="-1" MembersLevelDivDamage="2" Name="5th Class Up - Giant Mount (2)">
+				<Condition Type="3" SubType="938" Value="1" Time="60000" SubValue="-1" />
+				<MonsterSpawn>
+					<Spawn Index="0" Class="938" StartX="103" StartY="29" DamageMin="1.0" DamageMax="1.0" Defense="1.0"/>
+				</MonsterSpawn>
+		</Quest>
+	</QuestInstance>
+</QuestInstanceManager>

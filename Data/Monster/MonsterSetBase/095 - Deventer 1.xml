@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC/>
+	<SPOT/>
+	<MONSTER>
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="234" PositionY="81"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="236" PositionY="84"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="236" PositionY="81"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="238" PositionY="83"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="239" PositionY="80"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="235" PositionY="79"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="610" Range="5" Element="6" Direction="0" Quantity="1" PositionX="240" PositionY="83"/> <!-- "Debenter Elemental Knight" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="238" PositionY="43"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="239" PositionY="45"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="240" PositionY="43"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="241" PositionY="45"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="242" PositionY="43"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="238" PositionY="41"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="610" Range="5" Element="6" Direction="0" Quantity="1" PositionX="241" PositionY="40"/> <!-- "Debenter Elemental Knight" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="214" PositionY="88"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="221" PositionY="58"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="231" PositionY="57"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="224" PositionY="94"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="205" PositionY="78"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="188" PositionY="70"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="208" PositionY="67"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="207" PositionY="51"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="176" PositionY="83"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="219" PositionY="29"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="221" PositionY="31"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="222" PositionY="29"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="221" PositionY="26"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="225" PositionY="31"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="223" PositionY="27"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="610" Range="5" Element="6" Direction="0" Quantity="1" PositionX="218" PositionY="26"/> <!-- "Debenter Elemental Knight" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="204" PositionY="14"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="205" PositionY="10"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="207" PositionY="14"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="177" PositionY="16"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="181" PositionY="21"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="184" PositionY="16"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="177" PositionY="21"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="180" PositionY="16"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="175" PositionY="18"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="183" PositionY="19"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="610" Range="5" Element="6" Direction="0" Quantity="1" PositionX="176" PositionY="13"/> <!-- "Debenter Elemental Knight" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="183" PositionY="47"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="183" PositionY="43"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="177" PositionY="45"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="186" PositionY="45"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="182" PositionY="39"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="189" PositionY="99"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="192" PositionY="102"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="194" PositionY="97"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="195" PositionY="101"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="189" PositionY="95"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="170" PositionY="102"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="172" PositionY="97"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="610" Range="5" Element="6" Direction="0" Quantity="1" PositionX="173" PositionY="101"/> <!-- "Debenter Elemental Knight" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="168" PositionY="99"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="166" PositionY="102"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="117" PositionY="10"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="119" PositionY="14"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="120" PositionY="10"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="115" PositionY="13"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="134" PositionY="22"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="149" PositionY="17"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="161" PositionY="47"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="145" PositionY="48"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="149" PositionY="66"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="171" PositionY="67"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="172" PositionY="50"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="126" PositionY="70"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="115" PositionY="60"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="90" PositionY="59"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="133" PositionY="87"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="148" PositionY="97"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="161" PositionY="83"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="94" PositionY="63"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="95" PositionY="57"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="89" PositionY="62"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="87" PositionY="32"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="86" PositionY="28"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="82" PositionY="33"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="80" PositionY="29"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="89" PositionY="28"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="82" PositionY="26"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="610" Range="5" Element="6" Direction="0" Quantity="1" PositionX="83" PositionY="30"/> <!-- "Debenter Elemental Knight" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="61" PositionY="12"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="61" PositionY="18"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="60" PositionY="15"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="32" PositionY="24"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="36" PositionY="27"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="38" PositionY="23"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="42" PositionY="25"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="63" PositionY="17"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="63" PositionY="14"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="33" PositionY="21"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="40" PositionY="20"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="609" Range="5" Element="6" Direction="0" Quantity="1" PositionX="35" PositionY="59"/> <!-- "Deventer Elemental Beast" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="35" PositionY="63"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="31" PositionY="58"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="36" PositionY="53"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="39" PositionY="59"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="79" PositionY="98"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="81" PositionY="94"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="84" PositionY="97"/> <!-- "Debenter Devilfairy" -->
+		<Config Class="608" Range="5" Element="6" Direction="0" Quantity="1" PositionX="84" PositionY="91"/> <!-- "Debenter Devilfairy" -->
+	</MONSTER>
+	<EVENT/>
+</MonsterSetBase>

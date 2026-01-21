@@ -1,0 +1,129 @@
+08:17:08 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:17:08 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:17:09 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:17:09 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:17:10 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:17:10 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:17:10 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:17:10 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:17:10 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:17:10 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:17:11 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:17:11 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:17:12 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:17:12 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:17:12 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:17:12 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:17:12 Client network created successfully ( Port : 55960 )
+08:17:13 [BattlePass][InitBattlePass] [BattlePassID:1][StartDate:2026-01-01 AM12:00][EndDate:2026-01-30 PM11:59]
+08:17:14 [MainProc][2][Expire Mission Info][Restore] 2026-01-15 AM09:30
+08:17:14 [ImperialGuardianRenewal][MainProc][Play Info][Restore] [2026-01-15 AM09:30][MainAttr:2]
+08:17:37 [ServerManager][0] AddServer (127.0.0.1)
+08:17:37 [OK] Refresh connection successfully [IP:127.0.0.1][uID:19] [ServerIndex:0]
+08:17:37 [ServerManager][0] ServerInfo (MuDevs) (55901) (20) (0)
+08:21:04 [DSF][RenewDSFPartyRank]2
+08:21:04 [DSF][RenewDSFPartyRank]3
+08:21:04 [DSF][RenewDSFPartyRank]4
+08:32:05 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:32:05 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:32:05 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:32:05 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:32:05 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:32:05 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:32:05 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:32:05 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:32:05 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:32:05 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:32:05 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:32:05 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:32:05 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:32:05 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:32:05 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:32:05 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:32:05 Client network created successfully ( Port : 55960 )
+08:32:05 [BattlePass][InitBattlePass] [BattlePassID:1][StartDate:2026-01-01 AM12:00][EndDate:2026-01-30 PM11:59]
+08:32:14 [MainProc][2][Expire Mission Info][Restore] 2026-01-15 AM09:30
+08:32:14 [ImperialGuardianRenewal][MainProc][Play Info][Restore] [2026-01-15 AM09:30][MainAttr:2]
+08:32:23 [ServerManager][0] AddServer (127.0.0.1)
+08:32:23 [OK] Refresh connection successfully [IP:127.0.0.1][uID:19] [ServerIndex:0]
+08:32:23 [ServerManager][0] ServerInfo (MuDevs) (55901) (20) (0)
+08:32:36 [DSF][RenewDSFPartyRank]2
+08:32:36 [DSF][RenewDSFPartyRank]3
+08:32:36 [DSF][RenewDSFPartyRank]4
+08:35:58 [ServerManager][0] DelServer (127.0.0.1)
+08:36:18 [ServerManager][1] AddServer (127.0.0.1)
+08:36:18 [OK] Refresh connection successfully [IP:127.0.0.1][uID:18] [ServerIndex:1]
+08:36:18 [ServerManager][1] ServerInfo (MuDevs) (55901) (20) (0)
+08:36:25 [DSF][RenewDSFPartyRank]2
+08:36:25 [DSF][RenewDSFPartyRank]3
+08:36:25 [DSF][RenewDSFPartyRank]4
+08:39:56 [ServerManager][1] DelServer (127.0.0.1)
+08:40:06 [ServerManager][2] AddServer (127.0.0.1)
+08:40:06 [OK] Refresh connection successfully [IP:127.0.0.1][uID:17] [ServerIndex:2]
+08:40:06 [ServerManager][2] ServerInfo (MuDevs) (55901) (20) (0)
+08:40:11 [DSF][RenewDSFPartyRank]2
+08:40:11 [DSF][RenewDSFPartyRank]3
+08:40:11 [DSF][RenewDSFPartyRank]4
+09:30:01 [MonsterSoulConverter][GenerateMissionInfo] Add Mission [Level:0][Count:1][Index:2]
+09:30:01 [MonsterSoulConverter][GenerateMissionInfo] Add Mission [Level:1][Count:2][Index:0]
+09:30:01 [MonsterSoulConverter][GenerateMissionInfo] Add Mission [Level:1][Count:2][Index:4]
+09:30:01 [MonsterSoulConverter][GenerateMissionInfo] Add Mission [Level:2][Count:1][Index:3]
+09:30:01 [MonsterSoulConverter][GenerateMissionInfo] Add Mission [Level:3][Count:2][Index:2]
+09:30:01 [MonsterSoulConverter][GenerateMissionInfo] Add Mission [Level:3][Count:2][Index:4]
+09:30:01 [MonsterSoulConverter][GenerateMissionInfo] Add Mission [Level:4][Count:1][Index:0]
+09:30:01 [MainProc] MissionInfo [Level:0][MissionInx1:2][MissionInx2:-1][MissionInx3:-1][MissionInx4:-1]
+09:30:01 [MainProc] MissionInfo [Level:1][MissionInx1:0][MissionInx2:4][MissionInx3:-1][MissionInx4:-1]
+09:30:01 [MainProc] MissionInfo [Level:2][MissionInx1:3][MissionInx2:-1][MissionInx3:-1][MissionInx4:-1]
+09:30:01 [MainProc] MissionInfo [Level:3][MissionInx1:2][MissionInx2:4][MissionInx3:-1][MissionInx4:-1]
+09:30:01 [MainProc] MissionInfo [Level:4][MissionInx1:0][MissionInx2:-1][MissionInx3:-1][MissionInx4:-1]
+09:30:01 [MainProc][3][Expire Mission Info][ReInfo] 2026-01-22 AM09:30
+09:30:05 [ImperialGuardianRenewal][MainProc][Play Info][New Day Info] [2026-01-22 AM09:30][MainAttr:2]
+10:06:18 [ServerManager][2] DelServer (127.0.0.1)
+10:06:36 [ServerManager][3] AddServer (127.0.0.1)
+10:06:36 [OK] Refresh connection successfully [IP:127.0.0.1][uID:16] [ServerIndex:3]
+10:06:36 [ServerManager][3] ServerInfo (MuDevs) (55901) (20) (0)
+10:06:45 [DSF][RenewDSFPartyRank]2
+10:06:45 [DSF][RenewDSFPartyRank]3
+10:06:45 [DSF][RenewDSFPartyRank]4
+13:30:13 [ServerManager][3] DelServer (127.0.0.1)
+13:31:47 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+13:31:47 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+13:31:47 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+13:31:47 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+13:31:47 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+13:31:47 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+13:31:47 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+13:31:47 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+13:31:47 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+13:31:47 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+13:31:47 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+13:31:47 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+13:31:47 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+13:31:47 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+13:31:47 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+13:31:47 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+13:31:47 Client network created successfully ( Port : 55960 )
+13:31:47 [BattlePass][InitBattlePass] [BattlePassID:1][StartDate:2026-01-01 AM12:00][EndDate:2026-01-30 PM11:59]
+13:31:56 [MainProc][2][Expire Mission Info][Restore] 2026-01-22 AM09:30
+13:31:56 [MonsterSoulConverter][GenerateMissionInfo] Add Mission [Level:0][Count:1][Index:2]
+13:31:56 [MonsterSoulConverter][GenerateMissionInfo] Add Mission [Level:1][Count:2][Index:0]
+13:31:56 [MonsterSoulConverter][GenerateMissionInfo] Add Mission [Level:1][Count:2][Index:4]
+13:31:56 [MonsterSoulConverter][GenerateMissionInfo] Add Mission [Level:2][Count:1][Index:3]
+13:31:56 [MonsterSoulConverter][GenerateMissionInfo] Add Mission [Level:3][Count:2][Index:2]
+13:31:56 [MonsterSoulConverter][GenerateMissionInfo] Add Mission [Level:3][Count:2][Index:4]
+13:31:56 [MonsterSoulConverter][GenerateMissionInfo] Add Mission [Level:4][Count:1][Index:0]
+13:31:56 [MainProc] MissionInfo [Level:0][MissionInx1:2][MissionInx2:-1][MissionInx3:-1][MissionInx4:-1]
+13:31:56 [MainProc] MissionInfo [Level:1][MissionInx1:0][MissionInx2:4][MissionInx3:-1][MissionInx4:-1]
+13:31:56 [MainProc] MissionInfo [Level:2][MissionInx1:3][MissionInx2:-1][MissionInx3:-1][MissionInx4:-1]
+13:31:56 [MainProc] MissionInfo [Level:3][MissionInx1:2][MissionInx2:4][MissionInx3:-1][MissionInx4:-1]
+13:31:56 [MainProc] MissionInfo [Level:4][MissionInx1:0][MissionInx2:-1][MissionInx3:-1][MissionInx4:-1]
+13:31:56 [MainProc][3][Expire Mission Info][ReInfo] 2026-01-22 AM09:30
+13:31:56 [ImperialGuardianRenewal][MainProc][Play Info][Restore] [2026-01-22 AM09:30][MainAttr:2]
+13:31:56 [ImperialGuardianRenewal][MainProc][Play Info][New Day Info] [2026-01-22 AM09:30][MainAttr:2]
+13:32:11 [ServerManager][0] AddServer (127.0.0.1)
+13:32:11 [OK] Refresh connection successfully [IP:127.0.0.1][uID:19] [ServerIndex:0]
+13:32:11 [ServerManager][0] ServerInfo (MuDevs) (55901) (20) (0)
+13:32:15 [DSF][RenewDSFPartyRank]2
+13:32:15 [DSF][RenewDSFPartyRank]3
+13:32:15 [DSF][RenewDSFPartyRank]4
+19:31:27 [ServerManager][0] DelServer (127.0.0.1)

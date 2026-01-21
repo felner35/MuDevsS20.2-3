@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    =     MUDevs Emulator Season 20.2-3 FREE                       =
+    =     www.mudevs.com                                           =
+    =                                                              =
+    =     Released: January 1, 2026                                =
+    =     Free for the MU Online community                         =
+    ================================================================
+-->
+<!--
+//==============================================================================================================================================//
+//	MuDevs.com                                                                                                                                  
+//	Season: S20.2-1                                                                                                                             
+//	Update: Apr/22/2025                                                                                                                         
+//	Editor: OMEGA
+//==============================================================================================================================================//
+-->
+<LegendaryItem>
+		<LegendaryItemSetType> 
+			<Set OptionID="326"	Section0="0" Type0="128" Section1="0" Type1="128" Section2="-1" Type2="-1" Section3="-1" Type3="-1" />
+			<Set OptionID="327"	Section0="5" Type0="151" Section1="-1" Type1="-1" Section2="-1" Type2="-1" Section3="-1" Type3="-1" />
+			<Set OptionID="328"	Section0="4" Type0="70" Section1="4" Type1="71" Section2="-1" Type2="-1" Section3="-1" Type3="-1" />
+			<Set OptionID="329"	Section0="5" Type0="152" Section1="5" Type1="153" Section2="-1" Type2="-1" Section3="-1" Type3="-1" />
+			<Set OptionID="330"	Section0="0" Type0="129" Section1="0" Type1="129" Section2="0" Type2="132" Section3="-1" Type3="-1" />
+			<Set OptionID="331"	Section0="2" Type0="52" Section1="6" Type1="86" Section2="-1" Type2="-1" Section3="-1" Type3="-1" />
+			<Set OptionID="332"	Section0="0" Type0="130" Section1="0" Type1="130" Section2="-1" Type2="-1" Section3="-1" Type3="-1" />
+			<Set OptionID="333"	Section0="3" Type0="35" Section1="6" Type1="85" Section2="-1" Type2="-1" Section3="-1" Type3="-1" />
+			<Set OptionID="334"	Section0="6" Type0="84" Section1="-1" Type1="-1" Section2="-1" Type2="-1" Section3="-1" Type3="-1" />
+			<Set OptionID="335"	Section0="5" Type0="156" Section1="5" Type1="156" Section2="-1" Type2="-1" Section3="-1" Type3="-1" />
+			<Set OptionID="336"	Section0="2" Type0="53" Section1="6" Type1="97" Section2="-1" Type2="-1" Section3="-1" Type3="-1" />
+			<Set OptionID="337"	Section0="0" Type0="131" Section1="0" Type1="131" Section2="-1" Type2="-1" Section3="-1" Type3="-1" />
+			<Set OptionID="338"	Section0="0" Type0="134" Section1="6" Type1="83" Section2="-1" Type2="-1" Section3="-1" Type3="-1" />
+			<Set OptionID="339"	Section0="4" Type0="69" Section1="4" Type1="69" Section2="-1" Type2="-1" Section3="-1" Type3="-1" />
+			<Set OptionID="340"	Section0="5" Type0="157" Section1="5" Type1="154" Section2="-1" Type2="-1" Section3="-1" Type3="-1" />
+			<Set OptionID="341"	Section0="5" Type0="155" Section1="-1" Type1="-1" Section2="-1" Type2="-1" Section3="-1" Type3="-1" />
+			<Set OptionID="342"	Section0="0" Type0="133" Section1="-1" Type1="-1" Section2="-1" Type2="-1" Section3="-1" Type3="-1" />
+			<Set OptionID="343"	Section0="5" Type0="158" Section1="5" Type1="159" Section2="-1" Type2="-1" Section3="-1" Type3="-1" />
+		</LegendaryItemSetType>
+		<LegendaryWeaponOptionList> 
+			<Group Name="Weapon" ItemGroup="0">
+				<Option ID="255" Name="Increases Excellent Damage chance by %d%%" FormulaID="11" OptionType="0" Val2="0" />
+				<Option ID="0" Name="Increase Attack (Wizardry) Speed by %d" FormulaID="12" OptionType="0" Val2="0" />
+				<Option ID="1" Name="Obtains (Life/8) when monster is killed" FormulaID="13" OptionType="3" Val2="0" />
+				<Option ID="2" Name="Obtains (Mana/8) when monster is killed" FormulaID="14" OptionType="3" Val2="0" />
+				<Option ID="3" Name="%s increases by %.1f every 20Lv" FormulaID="15" OptionType="2" Val2="1" />
+				<Option ID="4" Name="Increase %s by %d" FormulaID="16" OptionType="1" Val2="1" />
+			</Group>
+			<Group Name="Shield , Lord Shield?" ItemGroup="1">
+				<Option ID="255" Name="%s increases by %.1f every 20Lv" FormulaID="17" OptionType="2" Val2="2" />
+				<Option ID="0" Name="Reflects %d%% of Damage" FormulaID="18" OptionType="0" Val2="0" />
+				<Option ID="1" Name="Increases Defense Success Rate by %d%%" FormulaID="19" OptionType="0" Val2="3" />
+				<Option ID="2" Name="Increases Maximum Life by %d" FormulaID="20" OptionType="0" Val2="0" />
+				<Option ID="3" Name="Increases Maximum Mana by %d" FormulaID="21" OptionType="0" Val2="0" />
+				<Option ID="4" Name="Decreases Damage by %d%%" FormulaID="22" OptionType="0" Val2="0" />
+			</Group>
+			<Group Name="Fairy Shield" ItemGroup="2">
+				<Option ID="255" Name="Elemental Defense increased by %d%%" FormulaID="23" OptionType="0" Val2="0" />
+				<Option ID="0" Name="Reflects %d%% of Damage" FormulaID="18" OptionType="0" Val2="0" />
+				<Option ID="1" Name="Increases Defense Success Rate by %d%%" FormulaID="19" OptionType="0" Val2="3" />
+				<Option ID="2" Name="Increases Maximum Life by %d" FormulaID="20" OptionType="0" Val2="0" />
+				<Option ID="3" Name="Increases Maximum Mana by %d" FormulaID="21" OptionType="0" Val2="0" />	
+				<Option ID="4" Name="Decreases Damage by %d%%" FormulaID="22" OptionType="0" Val2="0" />
+			</Group>
+			<Group Name="Grow Lancer Shield" ItemGroup="3">
+				<Option ID="255" Name="%s increases by %.1f every 20Lv" FormulaID="17" OptionType="2" Val2="2" />
+				<Option ID="0" Name="Reflects %d%% of Damage" FormulaID="18" OptionType="0" Val2="0" />
+				<Option ID="1" Name="Increases Defense Success Rate by %d%%" FormulaID="19" OptionType="0" Val2="3" />
+				<Option ID="2" Name="Increases Maximum Life by %d" FormulaID="20" OptionType="0" Val2="0" />
+				<Option ID="3" Name="Increases Maximum Mana by %d" FormulaID="21" OptionType="0" Val2="0" />
+				<Option ID="4" Name="Increases Obsidian effect by %d" FormulaID="24" OptionType="0" Val2="0" />
+			</Group>
+		</LegendaryWeaponOptionList>
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->	
+		<LegendaryItemBonusOption> 
+			<BonusOptionList>
+				<Option ID="1" Name="Increase Defense by +%d" RelativeID="1" />
+				<Option ID="2" Name="Increase Extra Defense by +%d" RelativeID="2" />
+				<Option ID="3" Name="Increase All Stats by +%d" RelativeID="3" />
+				<Option ID="4" Name="Nuke (+%d)" RelativeID="4" />
+				<Option ID="5" Name=", Bolt (+%d)" RelativeID="4" />
+				<Option ID="6" Name=", AoE (+%d) Attack Power" RelativeID="4" />
+			</BonusOptionList>
+			<OptionArmorList>
+				<Option Level="1" Option0="1" OptionValue0="33" Option1="2" OptionValue1="34" Option2="-1" OptionValue2="-1" Option3="-1" OptionValue3="-1" />
+				<Option Level="2" Option0="1" OptionValue0="39" Option1="2" OptionValue1="40" Option2="-1" OptionValue2="-1" Option3="-1" OptionValue3="-1" />
+				<Option Level="3" Option0="1" OptionValue0="45" Option1="2" OptionValue1="46" Option2="-1" OptionValue2="-1" Option3="-1" OptionValue3="-1" />
+			</OptionArmorList>
+			<OptionWeaponList>
+				<Option Level="1" Option0="3" OptionValue0="35" Option1="4" OptionValue1="36" Option2="5" OptionValue2="37" Option3="6" OptionValue3="38" />
+				<Option Level="2" Option0="3" OptionValue0="41" Option1="4" OptionValue1="42" Option2="5" OptionValue2="43" Option3="6" OptionValue3="44" />
+				<Option Level="3" Option0="3" OptionValue0="47" Option1="4" OptionValue1="48" Option2="5" OptionValue2="49" Option3="6" OptionValue3="50" />
+			</OptionWeaponList>
+		</LegendaryItemBonusOption>
+		
+		<LegendaryCreateOptionMix>
+			<BonusOptionArmor>
+				<Option Level="255" Rate="595000" Name="None" /> <!-- 255 is used for option for option that always appears ? -->
+				<Option Level="1" Rate="127500" Name="Bonus lvl 1" />
+				<Option Level="2" Rate="85000" Name="Bonus lvl 2" />
+				<Option Level="3" Rate="42500" Name="Bonus lvl 3" />
+			</BonusOptionArmor>
+			<BonusOptionWeapon>
+				<Option Level="255" Rate="49000" Name="None" /><!-- 255 is used for option for option that always appears ? -->
+				<Option Level="1" Rate="10500" Name="Bonus lvl 1" />
+				<Option Level="2" Rate="7000" Name="Bonus lvl 2" />
+				<Option Level="3" Rate="3500" Name="Bonus lvl 3" />
+			</BonusOptionWeapon>
+		</LegendaryCreateOptionMix>
+		
+		<LegendaryOptionRate> <!-- Mysterious Stone -->
+			<ArmorList>
+				<Option SetOption="1" Luck="0" BonusLevel="255" OptionRate="595000" UnkRate="0" />
+				<Option SetOption="1" Luck="0" BonusLevel="1" OptionRate="127500" UnkRate="0" />
+				<Option SetOption="1" Luck="0" BonusLevel="2" OptionRate="85000" UnkRate="0" />
+				<Option SetOption="1" Luck="0" BonusLevel="3" OptionRate="42500" UnkRate="0" />
+				<Option SetOption="2" Luck="0" BonusLevel="255" OptionRate="49000" UnkRate="0" />
+				<Option SetOption="2" Luck="0" BonusLevel="1" OptionRate="10500" UnkRate="0" />
+				<Option SetOption="2" Luck="0" BonusLevel="2" OptionRate="7000" UnkRate="0" />
+				<Option SetOption="2" Luck="0" BonusLevel="3" OptionRate="3500" UnkRate="0" />
+				<Option SetOption="1" Luck="1" BonusLevel="255" OptionRate="42000" UnkRate="0" />
+				<Option SetOption="1" Luck="1" BonusLevel="1" OptionRate="9000" UnkRate="0" />
+				<Option SetOption="1" Luck="1" BonusLevel="2" OptionRate="6000" UnkRate="0" />
+				<Option SetOption="1" Luck="1" BonusLevel="3" OptionRate="3000" UnkRate="0" />
+				<Option SetOption="2" Luck="1" BonusLevel="255" OptionRate="14000" UnkRate="650000" />
+				<Option SetOption="2" Luck="1" BonusLevel="1" OptionRate="3000" UnkRate="200000" />
+				<Option SetOption="2" Luck="1" BonusLevel="2" OptionRate="2000" UnkRate="100000" />
+				<Option SetOption="2" Luck="1" BonusLevel="3" OptionRate="1000" UnkRate="50000" />
+			</ArmorList>
+			<SwordList>	<!-- debemos ver bien que onda esto del bonus level-->
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="255" OptionRate="77000" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="0" OptionRate="5500" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="1" OptionRate="3666" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="2" OptionRate="1834" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="3" OptionRate="5500" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="4" OptionRate="3666" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="5" OptionRate="1834" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="6" OptionRate="5500" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="7" OptionRate="3666" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="8" OptionRate="1834" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="255" OptionRate="34650" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="0" OptionRate="2476" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="1" OptionRate="1650" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="2" OptionRate="826" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="3" OptionRate="2476" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="4" OptionRate="1650" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="5" OptionRate="826" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="6" OptionRate="2476" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="7" OptionRate="1650" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="8" OptionRate="826" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="0" BonusLevel="255" OptionRate="184100" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="0" BonusLevel="0" OptionRate="13150" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="0" BonusLevel="1" OptionRate="8766" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="0" BonusLevel="2" OptionRate="4384" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="0" BonusLevel="3" OptionRate="13150" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="0" BonusLevel="4" OptionRate="8766" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="0" BonusLevel="5" OptionRate="4384" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="0" BonusLevel="6" OptionRate="13150" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="0" BonusLevel="7" OptionRate="8766" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="0" BonusLevel="8" OptionRate="4384" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="255" OptionRate="186200" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="0" OptionRate="13300" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="1" OptionRate="8866" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="2" OptionRate="4434" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="3" OptionRate="13300" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="4" OptionRate="8866" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="5" OptionRate="4434" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="6" OptionRate="13300" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="7" OptionRate="8866" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="8" OptionRate="4434" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="255" OptionRate="186200" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="0" OptionRate="13300" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="1" OptionRate="8866" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="2" OptionRate="4434" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="3" OptionRate="13300" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="4" OptionRate="8866" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="5" OptionRate="4434" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="6" OptionRate="13300" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="7" OptionRate="8866" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="8" OptionRate="4434" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="3" Luck="0" BonusLevel="255" OptionRate="700" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="3" Luck="0" BonusLevel="0" OptionRate="50" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="3" Luck="0" BonusLevel="1" OptionRate="34" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="3" Luck="0" BonusLevel="2" OptionRate="16" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="3" Luck="0" BonusLevel="3" OptionRate="50" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="3" Luck="0" BonusLevel="4" OptionRate="34" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="3" Luck="0" BonusLevel="5" OptionRate="16" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="3" Luck="0" BonusLevel="6" OptionRate="50" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="3" Luck="0" BonusLevel="7" OptionRate="34" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="3" Luck="0" BonusLevel="8" OptionRate="16" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="255" OptionRate="3500" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="0" OptionRate="250" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="1" OptionRate="166" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="2" OptionRate="84" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="3" OptionRate="250" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="4" OptionRate="166" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="5" OptionRate="84" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="6" OptionRate="250" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="7" OptionRate="166" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="8" OptionRate="84" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="255" OptionRate="1400" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="0" OptionRate="100" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="1" OptionRate="66" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="2" OptionRate="34" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="3" OptionRate="100" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="4" OptionRate="66" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="5" OptionRate="34" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="6" OptionRate="100" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="7" OptionRate="66" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="8" OptionRate="34" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="1" BonusLevel="255" OptionRate="7700" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="1" BonusLevel="0" OptionRate="550" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="1" BonusLevel="1" OptionRate="366" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="1" BonusLevel="2" OptionRate="184" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="1" BonusLevel="3" OptionRate="550" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="1" BonusLevel="4" OptionRate="366" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="1" BonusLevel="5" OptionRate="184" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="1" BonusLevel="6" OptionRate="550" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="1" BonusLevel="7" OptionRate="366" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="1" BonusLevel="8" OptionRate="184" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="255" OptionRate="9100" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="0" OptionRate="650" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="1" OptionRate="434" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="2" OptionRate="216" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="3" OptionRate="650" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="4" OptionRate="434" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="5" OptionRate="216" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="6" OptionRate="650" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="7" OptionRate="434" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="8" OptionRate="216" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="255" OptionRate="9100" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="0" OptionRate="650" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="1" OptionRate="433" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="2" OptionRate="216" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="3" OptionRate="650" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="4" OptionRate="433" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="5" OptionRate="216" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="6" OptionRate="650" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="7" OptionRate="433" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="8" OptionRate="216" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="3" Luck="1" BonusLevel="255" OptionRate="350" UnkRate="700000" />
+				<Option Excellent0="0" Excellent1="3" Luck="1" BonusLevel="0" OptionRate="25" UnkRate="58340" />
+				<Option Excellent0="0" Excellent1="3" Luck="1" BonusLevel="1" OptionRate="16" UnkRate="33340" />
+				<Option Excellent0="0" Excellent1="3" Luck="1" BonusLevel="2" OptionRate="8" UnkRate="8340" />
+				<Option Excellent0="0" Excellent1="3" Luck="1" BonusLevel="3" OptionRate="25" UnkRate="58330" />
+				<Option Excellent0="0" Excellent1="3" Luck="1" BonusLevel="4" OptionRate="16" UnkRate="33330" />
+				<Option Excellent0="0" Excellent1="3" Luck="1" BonusLevel="5" OptionRate="8" UnkRate="8330" />
+				<Option Excellent0="0" Excellent1="3" Luck="1" BonusLevel="6" OptionRate="25" UnkRate="58330" />
+				<Option Excellent0="0" Excellent1="3" Luck="1" BonusLevel="7" OptionRate="16" UnkRate="33330" />
+				<Option Excellent0="0" Excellent1="3" Luck="1" BonusLevel="8" OptionRate="8" UnkRate="8330" />
+			</SwordList>
+			<ShieldList>
+				<Option Excellent0="4" Excellent1="-1" Luck="0" BonusLevel="255" OptionRate="76000" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="0" BonusLevel="0" OptionRate="16000" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="0" BonusLevel="1" OptionRate="10000" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="0" BonusLevel="2" OptionRate="5100" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="255" OptionRate="34000" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="0" OptionRate="7100" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="1" OptionRate="4700" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="2" OptionRate="2300" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="255" OptionRate="180000" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="0" OptionRate="38000" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="1" OptionRate="25000" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="2" OptionRate="12500" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="255" OptionRate="180000" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="0" OptionRate="39000" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="1" OptionRate="26000" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="2" OptionRate="13000" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="255" OptionRate="185000" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="0" OptionRate="38300" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="1" OptionRate="25000" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="2" OptionRate="13000" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="2" Luck="0" BonusLevel="255" OptionRate="1400" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="2" Luck="0" BonusLevel="0" OptionRate="300" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="2" Luck="0" BonusLevel="1" OptionRate="200" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="2" Luck="0" BonusLevel="2" OptionRate="100" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="1" BonusLevel="255" OptionRate="5250" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="1" BonusLevel="0" OptionRate="1125" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="1" BonusLevel="1" OptionRate="750" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="1" BonusLevel="2" OptionRate="375" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="255" OptionRate="2100" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="0" OptionRate="450" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="1" OptionRate="300" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="2" OptionRate="150" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="255" OptionRate="11550" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="0" OptionRate="2475" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="1" OptionRate="1650" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="2" OptionRate="825" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="255" OptionRate="13650" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="0" OptionRate="2925" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="1" OptionRate="1950" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="2" OptionRate="975" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="255" OptionRate="13650" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="0" OptionRate="2925" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="1" OptionRate="1950" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="2" OptionRate="975" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="2" Luck="1" BonusLevel="255" OptionRate="1400" UnkRate="700000" />
+				<Option Excellent0="4" Excellent1="2" Luck="1" BonusLevel="0" OptionRate="300" UnkRate="175000" />
+				<Option Excellent0="4" Excellent1="2" Luck="1" BonusLevel="1" OptionRate="200" UnkRate="100000" />
+				<Option Excellent0="4" Excellent1="2" Luck="1" BonusLevel="2" OptionRate="100" UnkRate="25000" />
+			</ShieldList>
+			<FaryShieldList>
+				<Option Excellent0="4" Excellent1="-1" Luck="0" BonusLevel="255" OptionRate="76000" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="0" BonusLevel="0" OptionRate="16000" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="0" BonusLevel="1" OptionRate="10000" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="0" BonusLevel="2" OptionRate="5100" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="255" OptionRate="34000" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="0" OptionRate="7100" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="1" OptionRate="4700" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="2" OptionRate="2300" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="255" OptionRate="180000" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="0" OptionRate="38000" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="1" OptionRate="25000" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="2" OptionRate="12500" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="255" OptionRate="180000" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="0" OptionRate="39000" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="1" OptionRate="26000" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="2" OptionRate="13000" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="255" OptionRate="185000" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="0" OptionRate="38300" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="1" OptionRate="25000" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="2" OptionRate="13000" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="2" Luck="0" BonusLevel="255" OptionRate="1400" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="2" Luck="0" BonusLevel="0" OptionRate="300" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="2" Luck="0" BonusLevel="1" OptionRate="200" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="2" Luck="0" BonusLevel="2" OptionRate="100" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="1" BonusLevel="255" OptionRate="5250" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="1" BonusLevel="0" OptionRate="1125" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="1" BonusLevel="1" OptionRate="750" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="-1" Luck="1" BonusLevel="2" OptionRate="375" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="255" OptionRate="2100" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="0" OptionRate="450" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="1" OptionRate="300" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="2" OptionRate="150" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="255" OptionRate="11550" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="0" OptionRate="2475" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="1" OptionRate="1650" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="2" OptionRate="825" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="255" OptionRate="13650" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="0" OptionRate="2925" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="1" OptionRate="1950" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="2" OptionRate="975" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="255" OptionRate="13650" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="0" OptionRate="2925" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="1" OptionRate="1950" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="2" OptionRate="975" UnkRate="0" />
+				<Option Excellent0="4" Excellent1="2" Luck="1" BonusLevel="255" OptionRate="1400" UnkRate="700000" />
+				<Option Excellent0="4" Excellent1="2" Luck="1" BonusLevel="0" OptionRate="300" UnkRate="175000" />
+				<Option Excellent0="4" Excellent1="2" Luck="1" BonusLevel="1" OptionRate="200" UnkRate="100000" />
+				<Option Excellent0="4" Excellent1="2" Luck="1" BonusLevel="2" OptionRate="100" UnkRate="25000" />
+			</FaryShieldList>
+			<LancerShieldList>
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="255" OptionRate="76000" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="0" OptionRate="16000" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="1" OptionRate="10000" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="2" OptionRate="5100" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="255" OptionRate="34000" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="0" OptionRate="7100" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="1" OptionRate="4700" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="0" BonusLevel="2" OptionRate="2300" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="255" OptionRate="180000" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="0" OptionRate="38000" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="1" OptionRate="25000" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="0" BonusLevel="2" OptionRate="12500" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="255" OptionRate="180000" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="0" OptionRate="39000" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="1" OptionRate="26000" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="0" BonusLevel="2" OptionRate="13000" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="255" OptionRate="185000" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="0" OptionRate="38300" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="1" OptionRate="25000" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="0" BonusLevel="2" OptionRate="13000" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="2" Luck="0" BonusLevel="255" OptionRate="1400" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="2" Luck="0" BonusLevel="0" OptionRate="300" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="2" Luck="0" BonusLevel="1" OptionRate="200" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="2" Luck="0" BonusLevel="2" OptionRate="100" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="255" OptionRate="5250" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="0" OptionRate="1125" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="1" OptionRate="750" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="2" OptionRate="375" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="255" OptionRate="2100" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="0" OptionRate="450" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="1" OptionRate="300" UnkRate="0" />
+				<Option Excellent0="2" Excellent1="-1" Luck="1" BonusLevel="2" OptionRate="150" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="255" OptionRate="11550" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="0" OptionRate="2475" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="1" OptionRate="1650" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="-1" Luck="1" BonusLevel="2" OptionRate="825" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="255" OptionRate="13650" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="0" OptionRate="2925" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="1" OptionRate="1950" UnkRate="0" />
+				<Option Excellent0="1" Excellent1="-1" Luck="1" BonusLevel="2" OptionRate="975" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="255" OptionRate="13650" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="0" OptionRate="2925" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="1" OptionRate="1950" UnkRate="0" />
+				<Option Excellent0="3" Excellent1="-1" Luck="1" BonusLevel="2" OptionRate="975" UnkRate="0" />
+				<Option Excellent0="0" Excellent1="2" Luck="1" BonusLevel="255" OptionRate="1400" UnkRate="700000" />
+				<Option Excellent0="0" Excellent1="2" Luck="1" BonusLevel="0" OptionRate="300" UnkRate="175000" />
+				<Option Excellent0="0" Excellent1="2" Luck="1" BonusLevel="1" OptionRate="200" UnkRate="100000" />
+				<Option Excellent0="0" Excellent1="2" Luck="1" BonusLevel="2" OptionRate="100" UnkRate="25000" />
+			</LancerShieldList>
+		</LegendaryOptionRate>
+</LegendaryItem>

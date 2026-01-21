@@ -1,0 +1,5 @@
+13:08:37 [LuckyItemCreateMix][Success][admin2][Tetetete] - (ChaosSuccessRate: 0, ChaosMoney: 0)
+13:08:38 [LuckyItemCreateMix][Success][admin2][Tetetete] - (ChaosSuccessRate: 0, ChaosMoney: 0)
+13:08:39 [LuckyItemCreateMix][Success][admin2][Tetetete] - (ChaosSuccessRate: 0, ChaosMoney: 0)
+13:08:39 [LuckyItemCreateMix][Success][admin2][Tetetete] - (ChaosSuccessRate: 0, ChaosMoney: 0)
+13:08:39 [LuckyItemCreateMix][Success][admin2][Tetetete] - (ChaosSuccessRate: 0, ChaosMoney: 0)

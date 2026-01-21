@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC/>
+	<SPOT>
+		<Config Class="45" Range="5" Element="0" Direction="0" BeginPosX="45" BeginPosY="22" EndPosX="51" EndPosY="16" Quantity="3" PositionX="45" PositionY="22"/> <!-- "Bahamut" -->
+		<Config Class="45" Range="5" Element="0" Direction="0" BeginPosX="42" BeginPosY="72" EndPosX="51" EndPosY="62" Quantity="4" PositionX="42" PositionY="72"/> <!-- "Bahamut" -->
+		<Config Class="45" Range="5" Element="0" Direction="0" BeginPosX="64" BeginPosY="58" EndPosX="71" EndPosY="48" Quantity="3" PositionX="64" PositionY="58"/> <!-- "Bahamut" -->
+		<Config Class="45" Range="5" Element="0" Direction="0" BeginPosX="75" BeginPosY="21" EndPosX="86" EndPosY="14" Quantity="1" PositionX="75" PositionY="21"/> <!-- "Bahamut" -->
+		<Config Class="45" Range="5" Element="0" Direction="0" BeginPosX="60" BeginPosY="19" EndPosX="67" EndPosY="10" Quantity="3" PositionX="60" PositionY="19"/> <!-- "Bahamut" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" BeginPosX="23" BeginPosY="121" EndPosX="30" EndPosY="110" Quantity="4" PositionX="23" PositionY="121"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" BeginPosX="65" BeginPosY="89" EndPosX="72" EndPosY="81" Quantity="4" PositionX="65" PositionY="89"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" BeginPosX="92" BeginPosY="63" EndPosX="99" EndPosY="55" Quantity="4" PositionX="92" PositionY="63"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" BeginPosX="109" BeginPosY="44" EndPosX="116" EndPosY="37" Quantity="4" PositionX="109" PositionY="44"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" BeginPosX="116" BeginPosY="25" EndPosX="122" EndPosY="18" Quantity="4" PositionX="116" PositionY="25"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" BeginPosX="151" BeginPosY="19" EndPosX="157" EndPosY="12" Quantity="4" PositionX="151" PositionY="19"/> <!-- "Vepar" -->
+		<Config Class="51" Range="5" Element="0" Direction="0" BeginPosX="233" BeginPosY="22" EndPosX="243" EndPosY="13" Quantity="5" PositionX="233" PositionY="22"/> <!-- "Great Bahamut" -->
+		<Config Class="51" Range="5" Element="0" Direction="0" BeginPosX="225" BeginPosY="52" EndPosX="235" EndPosY="43" Quantity="5" PositionX="225" PositionY="52"/> <!-- "Great Bahamut" -->
+		<Config Class="51" Range="5" Element="0" Direction="0" BeginPosX="223" BeginPosY="82" EndPosX="233" EndPosY="73" Quantity="5" PositionX="223" PositionY="82"/> <!-- "Great Bahamut" -->
+		<Config Class="51" Range="5" Element="0" Direction="0" BeginPosX="130" BeginPosY="71" EndPosX="140" EndPosY="62" Quantity="5" PositionX="130" PositionY="71"/> <!-- "Great Bahamut" -->
+		<Config Class="51" Range="5" Element="0" Direction="0" BeginPosX="171" BeginPosY="63" EndPosX="181" EndPosY="54" Quantity="5" PositionX="171" PositionY="63"/> <!-- "Great Bahamut" -->
+		<Config Class="51" Range="5" Element="0" Direction="0" BeginPosX="179" BeginPosY="103" EndPosX="189" EndPosY="94" Quantity="5" PositionX="179" PositionY="103"/> <!-- "Great Bahamut" -->
+		<Config Class="48" Range="5" Element="0" Direction="0" BeginPosX="222" BeginPosY="139" EndPosX="231" EndPosY="125" Quantity="5" PositionX="222" PositionY="139"/> <!-- "Lizard King" -->
+		<Config Class="48" Range="5" Element="0" Direction="0" BeginPosX="222" BeginPosY="170" EndPosX="231" EndPosY="156" Quantity="3" PositionX="222" PositionY="170"/> <!-- "Lizard King" -->
+		<Config Class="48" Range="5" Element="0" Direction="0" BeginPosX="225" BeginPosY="210" EndPosX="234" EndPosY="196" Quantity="3" PositionX="225" PositionY="210"/> <!-- "Lizard King" -->
+		<Config Class="48" Range="5" Element="0" Direction="0" BeginPosX="225" BeginPosY="188" EndPosX="233" EndPosY="178" Quantity="3" PositionX="225" PositionY="188"/> <!-- "Lizard King" -->
+		<Config Class="51" Range="5" Element="0" Direction="0" BeginPosX="75" BeginPosY="147" EndPosX="85" EndPosY="138" Quantity="5" PositionX="75" PositionY="147"/> <!-- "Great Bahamut" -->
+		<Config Class="51" Range="5" Element="0" Direction="0" BeginPosX="89" BeginPosY="120" EndPosX="99" EndPosY="111" Quantity="5" PositionX="89" PositionY="120"/> <!-- "Great Bahamut" -->
+		<Config Class="51" Range="5" Element="0" Direction="0" BeginPosX="71" BeginPosY="184" EndPosX="86" EndPosY="176" Quantity="5" PositionX="71" PositionY="184"/> <!-- "Great Bahamut" -->
+		<Config Class="51" Range="5" Element="0" Direction="0" BeginPosX="127" BeginPosY="173" EndPosX="142" EndPosY="165" Quantity="5" PositionX="127" PositionY="173"/> <!-- "Great Bahamut" -->
+		<Config Class="51" Range="5" Element="0" Direction="0" BeginPosX="164" BeginPosY="148" EndPosX="179" EndPosY="140" Quantity="5" PositionX="164" PositionY="148"/> <!-- "Great Bahamut" -->
+		<Config Class="48" Range="5" Element="0" Direction="0" BeginPosX="44" BeginPosY="222" EndPosX="50" EndPosY="212" Quantity="5" PositionX="44" PositionY="222"/> <!-- "Lizard King" -->
+		<Config Class="48" Range="5" Element="0" Direction="0" BeginPosX="32" BeginPosY="210" EndPosX="38" EndPosY="200" Quantity="5" PositionX="32" PositionY="210"/> <!-- "Lizard King" -->
+		<Config Class="48" Range="5" Element="0" Direction="0" BeginPosX="25" BeginPosY="233" EndPosX="31" EndPosY="223" Quantity="5" PositionX="25" PositionY="233"/> <!-- "Lizard King" -->
+	</SPOT>
+	<MONSTER>
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="51" PositionY="12"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="41" PositionY="18"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="27" PositionY="53"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="31" PositionY="49"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="65" PositionY="15"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="65" PositionY="19"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="83" PositionY="18"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="77" PositionY="15"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="67" PositionY="57"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="65" PositionY="55"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="58" PositionY="38"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="42" PositionY="38"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="73" PositionY="38"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="48" PositionY="70"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="50" PositionY="66"/> <!-- "Vepar" -->
+		<Config Class="45" Range="5" Element="0" Direction="0" Quantity="1" PositionX="25" PositionY="47"/> <!-- "Bahamut" -->
+		<Config Class="45" Range="5" Element="0" Direction="0" Quantity="1" PositionX="46" PositionY="40"/> <!-- "Bahamut" -->
+		<Config Class="45" Range="5" Element="0" Direction="0" Quantity="1" PositionX="58" PositionY="32"/> <!-- "Bahamut" -->
+		<Config Class="45" Range="5" Element="0" Direction="0" Quantity="1" PositionX="79" PositionY="43"/> <!-- "Bahamut" -->
+		<Config Class="45" Range="5" Element="0" Direction="0" Quantity="1" PositionX="73" PositionY="30"/> <!-- "Bahamut" -->
+		<Config Class="45" Range="5" Element="0" Direction="0" Quantity="1" PositionX="24" PositionY="60"/> <!-- "Bahamut" -->
+		<Config Class="45" Range="5" Element="0" Direction="0" Quantity="1" PositionX="27" PositionY="71"/> <!-- "Bahamut" -->
+		<Config Class="45" Range="5" Element="0" Direction="0" Quantity="1" PositionX="34" PositionY="62"/> <!-- "Bahamut" -->
+		<Config Class="45" Range="5" Element="0" Direction="0" Quantity="1" PositionX="32" PositionY="33"/> <!-- "Bahamut" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="20" PositionY="117"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="32" PositionY="120"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="68" PositionY="87"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="70" PositionY="85"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="64" PositionY="86"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="71" PositionY="80"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="91" PositionY="60"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="100" PositionY="58"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="111" PositionY="36"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="116" PositionY="42"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="116" PositionY="17"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="122" PositionY="26"/> <!-- "Valkyrie" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="23" PositionY="88"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="13" PositionY="129"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="49" PositionY="96"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="18" PositionY="79"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="103" PositionY="11"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="79" PositionY="68"/> <!-- "Vepar" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="150" PositionY="21"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="158" PositionY="13"/> <!-- "Valkyrie" -->
+		<Config Class="51" Range="5" Element="0" Direction="0" Quantity="1" PositionX="185" PositionY="20"/> <!-- "Great Bahamut" -->
+		<Config Class="51" Range="5" Element="0" Direction="0" Quantity="1" PositionX="195" PositionY="26"/> <!-- "Great Bahamut" -->
+		<Config Class="51" Range="5" Element="0" Direction="0" Quantity="1" PositionX="202" PositionY="13"/> <!-- "Great Bahamut" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="241" PositionY="23"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="240" PositionY="11"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="216" PositionY="18"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="236" PositionY="52"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="227" PositionY="41"/> <!-- "Valkyrie" -->
+		<Config Class="48" Range="5" Element="0" Direction="0" Quantity="1" PositionX="227" PositionY="53"/> <!-- "Lizard King" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="234" PositionY="81"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="220" PositionY="73"/> <!-- "Valkyrie" -->
+		<Config Class="51" Range="5" Element="0" Direction="0" Quantity="1" PositionX="213" PositionY="59"/> <!-- "Great Bahamut" -->
+		<Config Class="51" Range="5" Element="0" Direction="0" Quantity="1" PositionX="236" PositionY="67"/> <!-- "Great Bahamut" -->
+		<Config Class="51" Range="5" Element="0" Direction="0" Quantity="1" PositionX="222" PositionY="93"/> <!-- "Great Bahamut" -->
+		<Config Class="51" Range="5" Element="0" Direction="0" Quantity="1" PositionX="235" PositionY="105"/> <!-- "Great Bahamut" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="142" PositionY="68"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="132" PositionY="59"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="185" PositionY="57"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="169" PositionY="61"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="127" PositionY="89"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="102" PositionY="103"/> <!-- "Valkyrie" -->
+		<Config Class="47" Range="5" Element="0" Direction="0" Quantity="1" PositionX="114" PositionY="81"/> <!-- "Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="192" PositionY="99"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="182" PositionY="91"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="164" PositionY="111"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="151" PositionY="124"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="92" PositionY="118"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="219" PositionY="131"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="233" PositionY="128"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="220" PositionY="168"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="232" PositionY="182"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="226" PositionY="183"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="232" PositionY="206"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="226" PositionY="205"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="80" PositionY="150"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="88" PositionY="143"/> <!-- "Silver Valkyrie" -->
+		<Config Class="48" Range="5" Element="0" Direction="0" Quantity="1" PositionX="176" PositionY="176"/> <!-- "Lizard King" -->
+		<Config Class="48" Range="5" Element="0" Direction="0" Quantity="1" PositionX="174" PositionY="184"/> <!-- "Lizard King" -->
+		<Config Class="48" Range="5" Element="0" Direction="0" Quantity="1" PositionX="172" PositionY="180"/> <!-- "Lizard King" -->
+		<Config Class="48" Range="5" Element="0" Direction="0" Quantity="1" PositionX="93" PositionY="211"/> <!-- "Lizard King" -->
+		<Config Class="48" Range="5" Element="0" Direction="0" Quantity="1" PositionX="95" PositionY="209"/> <!-- "Lizard King" -->
+		<Config Class="48" Range="5" Element="0" Direction="0" Quantity="1" PositionX="97" PositionY="212"/> <!-- "Lizard King" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="38" PositionY="166"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="69" PositionY="184"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="89" PositionY="181"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="125" PositionY="170"/> <!-- "Silver Valkyrie" -->
+		<Config Class="48" Range="5" Element="0" Direction="0" Quantity="1" PositionX="162" PositionY="144"/> <!-- "Lizard King" -->
+		<Config Class="48" Range="5" Element="0" Direction="0" Quantity="1" PositionX="168" PositionY="150"/> <!-- "Lizard King" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="176" PositionY="181"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="146" PositionY="204"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="98" PositionY="211"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="42" PositionY="220"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="51" PositionY="220"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="23" PositionY="227"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="32" PositionY="232"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="28" PositionY="201"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="27" PositionY="211"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="45" PositionY="206"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="73" PositionY="216"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="25" PositionY="90"/> <!-- "Silver Valkyrie" -->
+		<Config Class="45" Range="5" Element="0" Direction="0" Quantity="1" PositionX="21" PositionY="51"/> <!-- "Bahamut" -->
+		<Config Class="45" Range="5" Element="0" Direction="0" Quantity="1" PositionX="18" PositionY="45"/> <!-- "Bahamut" -->
+		<Config Class="45" Range="5" Element="0" Direction="0" Quantity="1" PositionX="28" PositionY="45"/> <!-- "Bahamut" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="29" PositionY="72"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="31" PositionY="70"/> <!-- "Vepar" -->
+		<Config Class="46" Range="5" Element="0" Direction="0" Quantity="1" PositionX="33" PositionY="73"/> <!-- "Vepar" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="41" PositionY="168"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="41" PositionY="163"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="36" PositionY="168"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="54" PositionY="182"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="58" PositionY="145"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="16" PositionY="159"/> <!-- "Silver Valkyrie" -->
+		<Config Class="52" Range="5" Element="0" Direction="0" Quantity="1" PositionX="42" PositionY="181"/> <!-- "Silver Valkyrie" -->
+		<Config Class="49" Range="5" Element="0" Direction="0" Quantity="1" PositionX="237" PositionY="49"/> <!-- "Hydra" -->
+	</MONSTER>
+	<EVENT/>
+</MonsterSetBase>

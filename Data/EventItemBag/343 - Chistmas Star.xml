@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    =     MUDevs Emulator Season 20.2-3 FREE                       =
+    =     www.mudevs.com                                           =
+    =                                                              =
+    =     Released: January 1, 2026                                =
+    =     Free for the MU Online community                         =
+    ================================================================
+-->
+<!--
+// ============================================================
+// == MuDevs
+// == www.mudevs.com
+// == (C) 2020 MuDevs (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == By OMEGA
+// ============================================================
+//
+//~~ 
+-->
+<ItemBag>
+	<BagConfig Name="Christmas Star" DropZen="0" ItemDropRate="10000" ItemDropCount="0" SetItemDropRate="0" ItemDropType="0" Fireworks="1"/>
+	<BagItems>
+		
+	</BagItems>
+</ItemBag>

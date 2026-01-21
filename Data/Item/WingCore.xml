@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    =     MUDevs Emulator Season 20.2-3 FREE                       =
+    =     www.mudevs.com                                           =
+    =                                                              =
+    =     Released: January 1, 2026                                =
+    =     Free for the MU Online community                         =
+    ================================================================
+-->
+<WingCore>
+	<MixOptionCount>
+		<Info OptionCount="0" Rate="360000" />
+		<Info OptionCount="1" Rate="340000" />
+		<Info OptionCount="2" Rate="300000" />
+		<Info OptionCount="3" Rate="0" />
+		<Info OptionCount="4" Rate="0" />
+		<Info OptionCount="5" Rate="0" />
+	</MixOptionCount>
+	<MixLevelUP>
+		<ItemInfo ItemKindA="107">
+			<Info Level="0" Money="1000000" RequiereStoneCnt="1" SuccessRate="100" />
+			<Info Level="1" Money="1500000" RequiereStoneCnt="2" SuccessRate="100" />
+			<Info Level="2" Money="2000000" RequiereStoneCnt="2" SuccessRate="100" />
+			<Info Level="3" Money="2500000" RequiereStoneCnt="2" SuccessRate="100" />
+			<Info Level="4" Money="3000000" RequiereStoneCnt="3" SuccessRate="100" />
+			<Info Level="5" Money="3500000" RequiereStoneCnt="3" SuccessRate="100" />
+			<Info Level="6" Money="4000000" RequiereStoneCnt="4" SuccessRate="100" />
+			<Info Level="7" Money="4500000" RequiereStoneCnt="4" SuccessRate="100" />
+			<Info Level="8" Money="5000000" RequiereStoneCnt="4" SuccessRate="100" />
+			<Info Level="9" Money="5500000" RequiereStoneCnt="5" SuccessRate="100" />
+			<Info Level="10" Money="6000000" RequiereStoneCnt="5" SuccessRate="100" />
+			<Info Level="11" Money="6500000" RequiereStoneCnt="5" SuccessRate="100" />
+			<Info Level="12" Money="7000000" RequiereStoneCnt="5" SuccessRate="100" />
+			<Info Level="13" Money="7500000" RequiereStoneCnt="5" SuccessRate="100" />
+			<Info Level="14" Money="8000000" RequiereStoneCnt="5" SuccessRate="100" />
+		</ItemInfo>
+		<ItemInfo ItemKindA="108">
+			<Info Level="0" Money="1000000" RequiereStoneCnt="1" SuccessRate="90" />
+			<Info Level="1" Money="1500000" RequiereStoneCnt="2" SuccessRate="90" />
+			<Info Level="2" Money="2000000" RequiereStoneCnt="2" SuccessRate="90" />
+			<Info Level="3" Money="2500000" RequiereStoneCnt="2" SuccessRate="90" />
+			<Info Level="4" Money="3000000" RequiereStoneCnt="3" SuccessRate="90" />
+			<Info Level="5" Money="3500000" RequiereStoneCnt="3" SuccessRate="90" />
+			<Info Level="6" Money="4000000" RequiereStoneCnt="4" SuccessRate="90" />
+			<Info Level="7" Money="4500000" RequiereStoneCnt="4" SuccessRate="80" />
+			<Info Level="8" Money="5000000" RequiereStoneCnt="4" SuccessRate="80" />
+			<Info Level="9" Money="5500000" RequiereStoneCnt="5" SuccessRate="75" />
+			<Info Level="10" Money="6000000" RequiereStoneCnt="5" SuccessRate="75" />
+			<Info Level="11" Money="6500000" RequiereStoneCnt="5" SuccessRate="70" />
+			<Info Level="12" Money="7000000" RequiereStoneCnt="5" SuccessRate="70" />
+			<Info Level="13" Money="7500000" RequiereStoneCnt="5" SuccessRate="65" />
+			<Info Level="14" Money="8000000" RequiereStoneCnt="5" SuccessRate="65" />
+		</ItemInfo>
+	</MixLevelUP>
+	<ItemCoreList>
+		<ItemCore ItemKindA="107">
+			<Item Index="0" CoreType="1" ISection="13" IType="182" OptionIndex="23" FormulaID="14" FormulaSub="2" TextID="1386" Rate="100000" />
+			<Item Index="1" CoreType="1" ISection="13" IType="183" OptionIndex="23" FormulaID="14" FormulaSub="2" TextID="1386" Rate="100000" />
+			<Item Index="2" CoreType="1" ISection="13" IType="184" OptionIndex="23" FormulaID="14" FormulaSub="2" TextID="1386" Rate="100000" />
+			<Item Index="3" CoreType="1" ISection="13" IType="185" OptionIndex="23" FormulaID="14" FormulaSub="2" TextID="1386" Rate="100000" />
+			<Item Index="4" CoreType="1" ISection="13" IType="186" OptionIndex="23" FormulaID="14" FormulaSub="2" TextID="1386" Rate="100000" />
+			<Item Index="5" CoreType="1" ISection="13" IType="187" OptionIndex="23" FormulaID="14" FormulaSub="2" TextID="1386" Rate="100000" />
+			<Item Index="6" CoreType="1" ISection="13" IType="188" OptionIndex="23" FormulaID="14" FormulaSub="2" TextID="1386" Rate="100000" />
+			<Item Index="7" CoreType="1" ISection="13" IType="189" OptionIndex="23" FormulaID="14" FormulaSub="2" TextID="1386" Rate="100000" />
+			<Item Index="8" CoreType="1" ISection="13" IType="190" OptionIndex="23" FormulaID="14" FormulaSub="2" TextID="1386" Rate="100000" />
+		</ItemCore>
+	</ItemCoreList>
+	<OptionList>
+		<ItemOption ItemKindA="107">
+			<Option CoreType="1" OptionIndex="11" OptionValue="170" TextID="1390" Rate="100000" Name="Elemental Damage Increase" />
+			<Option CoreType="1" OptionIndex="12" OptionValue="100" TextID="1391" Rate="50000" Name="Elemental Defense Increase" />
+			<Option CoreType="1" OptionIndex="13" OptionValue="125" TextID="1392" Rate="240000" Name="Elemental Damage Success Rate" />
+			<Option CoreType="1" OptionIndex="14" OptionValue="125" TextID="1393" Rate="200000" Name="Elemental Defense Success Rate" />
+			<Option CoreType="1" OptionIndex="15" OptionValue="240" TextID="1394" Rate="50000" Name="Elemental Damage(II) Increase" />
+			<Option CoreType="1" OptionIndex="16" OptionValue="210" TextID="1395" Rate="30000" Name="Elemental Defense(II) Increase" />
+			<Option CoreType="1" OptionIndex="17" OptionValue="200" TextID="1396" Rate="120000" Name="Elemental Damage Success(II) Rate" />
+			<Option CoreType="1" OptionIndex="18" OptionValue="200" TextID="1397" Rate="100000" Name="Elemental Defense Success(II) Rate" />
+			<Option CoreType="1" OptionIndex="19" OptionValue="120" TextID="1398" Rate="40000" Name="Extra Nuke damage increased" />
+			<Option CoreType="1" OptionIndex="20" OptionValue="80" TextID="1399" Rate="30000" Name="Extra Bolt Damage Increase" />
+			<Option CoreType="1" OptionIndex="21" OptionValue="40" TextID="1400" Rate="20000" Name="Extra Wide area damage increase" />
+			<Option CoreType="1" OptionIndex="22" OptionValue="50" TextID="1401" Rate="20000" Name="Extra Damage reduction" />
+		</ItemOption>
+	</OptionList>
+</WingCore>

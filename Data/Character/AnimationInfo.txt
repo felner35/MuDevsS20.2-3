@@ -1,0 +1,152 @@
+//==============================================================================================================================================//
+//	MuDevs.com
+//	Version: S20.1-1
+//	Update: Sep/26/2024
+//	Editor: OMEGA
+//==============================================================================================================================================//
+//	ANIMATION_FRAME_TYPE_NONE = 0,
+//	ANIMATION_FRAME_TYPE_ATTACK_SPEED = 1,
+//	ANIMATION_FRAME_TYPE_MAGIC_SPEED = 2,
+//	ANIMATION_FRAME_TYPE_CURSE_SPEED = 3,
+//	ANIMATION_FRAME_TYPE_ATTACK_SPEED_RF = 4,
+//	ANIMATION_FRAME_TYPE_ATTACK_SPEED_GL = 5,
+//	ANIMATION_FRAME_TYPE_ATTACK_SPEED_SL = 6,
+//	ANIMATION_FRAME_TYPE_ATTACK_SPEED_GC_1 = 7,
+//	ANIMATION_FRAME_TYPE_ATTACK_SPEED_GC_2 = 8,
+//	ANIMATION_FRAME_TYPE_ATTACK_SPEED_GC_3 = 9,
+//	ANIMATION_FRAME_TYPE_STUCK = 10,
+//	ANIMATION_FRAME_TYPE_WALK = 11,
+//	ANIMATION_FRAME_TYPE_ATTACK_SPEED_MG_1 = 12,
+//	ANIMATION_FRAME_TYPE_ATTACK_SPEED_MG_2 = 13,
+//	ANIMATION_FRAME_TYPE_ATTACK_SPEED_IK = 14,
+
+//===================================================================================================//
+//	AntimationID -> id de animacion
+//	AnimationFrameCount -> cantidad de frames (no tocar)
+//	AnimationFrameTime -> tiempo de frame(modificar para que sea mas lento o rapido)
+//	AttackType -> toma el calculo de speed segun la clase y el skill no es recomendable tocar
+//	Description -> descripcion del skill
+//	basicamente solo toca AnimationFrameTime
+//===================================================================================================//
+0
+//AntimationID		AnimationFrameCount	AnimationFrameTime	AttackType	Description
+0			7			0.6f			1		//Punch
+1			7			0.3f			1		//Triple Shot
+2			8			0.3f			1		//Falling Slash
+3			7			0.3f			1		//Lunge
+4			7			0.27f			1		//Uppercut
+5			7			0.3f			1		//Cyclone
+6			7			0.24f			1		//Slash
+7			13			0.24f			1		//Twisting Slash
+8			11			0.38f			0		//Rageful Blow
+9			11			0.34f			0		//Greater Life
+10			7			0.3f			1		//Fire Breath
+11			9			0.3f			1		//Impale
+12			7			0.25f			1		//Death Stab
+13			5			0.5f			3		//Nova
+14			6			0.2f			1		//Force
+15			*			*				*		//Summon Party
+16			*			*				*		//EARTHQUAKE
+18			7			0.25f			1		//Power Slash
+19			6			0.29f			3		//Stretch Hands
+20			6			0.25f			2		//Heal
+21			7			0.3f			3		//Teleport
+22			13			0.4f			3		//Aqua Bean
+23			13			0.6f			3		//Inferno
+24			18			0.5f			3		//Hell Fire
+25			6			0.25f			2		//Damage Reflect
+26			5			0.25f			3		//Chaing Lighting
+27			6			0.25f			3		//Drain Life
+28			8			0.2f			2		//Sahmutt
+29			7			0.3f			0		//Frocen Stab
+30			5			0.2f			0		//Magic Circle
+31			13			0.55f			2		//Magic Storm
+32			14			0.69f			3		//Sword Slash
+33			11			0.35f			3		//Red Storm
+34			6			0.32f			0		//Defence
+35			13			0.32f			0		//Infinity Arrow
+36			7			0.33f			0		//Shield Recover
+37			12			0.4f			4		//Large Ring Blower
+38			10			0.4f			4		//Upper Beast
+39			15			0.4f			4		//Chain Driver
+40			13			0.3f			4		//Dark Side
+41			10			0.4f			4		//Dragon Slayer
+42			10			0.3f			4		//Dragon Lore
+43			10			0.74f			0		//Phoenix Shot
+44			12			0.35f			0		//Greater Ignore Defense Rate
+45			6			0.16f			5		//Spin Step
+46			12			0.5f			0		//Circle Shield
+47			10			0.35f			0		//Obsidian
+48			12			0.16f			5		//Magic Ping
+49			7			0.13f			5		//Hash Strike
+50			7			0.2f			5		//Shiningpeak
+51			11			0.35f			0		//Wrath
+52			7			0.3f			5		//Breche
+53			11			0.3f			3		//Magic Arrow
+54			6			0.29f			3		//Plasma Ball
+55			12			0.3f			3		//Shock Blast
+56			10			0.43f			6		//Sword Inertia
+57			7			0.4f			6		//Bat Flock
+58			7			0.4f			6		//Pierce Attack
+59			9			0.1f			6		//Detecttion
+60			7			0.4f			10		//Stuck
+61			7			0.33f			11		//Walk
+62			11			0.3f			0		//Eath Prison & illusion
+63			11			0.28f			0		//Archangel Will
+64			6			0.25f			2		//Fire Beast
+65			8			0.231f			3		//Death Scythe
+66			6			0.25f			7		//Dark Plasma
+67			10			0.25f			8		//Ice Break
+68			10			0.25f			8		//Ice Blast
+69			3			0.15f			9		//Fire Death
+70			6			0.262f			8		//Busting Flare
+71			3			0.15f			8		//Death Ice
+72			6			0.34f			0		//Fixed Fire
+73			12			0.8f			0		//Blood Storm
+74			5			0.7f			0		//Rush
+75			5			0.45f			0		//Shadow Step
+76			7			0.08f			12		//Ice Blood
+77			12			0.15f			13		//Chaos Blade
+78			7			0.04f			2		//Harvok Spear
+79			12			0.6f			4		//Spirit Hook
+80			11			0.35f			0		//Burst
+81			9			0.1f			6		//Demolish
+82			6			0.25f			2		//Magical Shot
+83			6			0.25f			2		//Marble Marvel
+84			8			0.29f			3		//Unleash Marvel
+85			6			0.01f			2		//Ultimate Force
+86			6			0.29f			3		//Shining Brid
+87			6			0.29f			3		//Dragon Violent
+88			6			0.29f			3		//SpearStorm
+89			4			0.4f			14		//ChargeSlash
+90			6			0.4f			14		//Windglaive
+91			9			0.1f			8		//BladeStorm
+92			6			0.5f			0		//Illusion Avatar
+93			6			0.5f			0		//Illusion Blade
+94			6			0.25f			2		//Raining Arrow
+95			4			0.25f			0		//Dex Booster
+96			6			0.2f			3		//Angel Homunculus, Confusion Stone
+97			6			0.25f			3		//Ignition Bomber,Countess Weapon
+98			6			0.18f			8		//Spirit Blast
+99			5			0.25f			3		//Rune Sphere
+100			5			0.4f			3		//Rune Price
+end
+
+1
+//MaxSpeed
+284		//DW
+288		//DK
+275		//FE
+351		//MG
+290		//DL
+188		//SU
+441		//RF
+273		//GL
+274		//RW
+384		//SL
+280		//GC
+304		//KM 
+290		//LM
+350		//IK
+329		//AL
+end

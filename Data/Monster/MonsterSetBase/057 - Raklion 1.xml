@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC>
+		<Config Class="605" Range="3" Element="0" Direction="-1" PositionX="211" PositionY="208"/> <!-- "Mining Area (Small)" -->
+		<Config Class="605" Range="3" Element="0" Direction="-1" PositionX="220" PositionY="203"/> <!-- "Mining Area (Small)" -->
+		<Config Class="605" Range="3" Element="0" Direction="-1" PositionX="222" PositionY="208"/> <!-- "Mining Area (Small)" -->
+		<Config Class="606" Range="3" Element="0" Direction="-1" PositionX="223" PositionY="203"/> <!-- "Mining Area (Medium)" -->
+		<Config Class="606" Range="3" Element="0" Direction="-1" PositionX="217" PositionY="208"/> <!-- "Mining Area (Medium)" -->
+		<Config Class="607" Range="3" Element="0" Direction="-1" PositionX="215" PositionY="203"/> <!-- "Mining Area (Large)" -->
+	</NPC>
+	<SPOT>
+		<Config Class="456" Range="5" Element="0" Direction="0" BeginPosX="171" BeginPosY="210" EndPosX="182" EndPosY="199" Quantity="4" PositionX="171" PositionY="210"/> <!-- "Ice Giant" -->
+		<Config Class="457" Range="5" Element="0" Direction="0" BeginPosX="206" BeginPosY="39" EndPosX="216" EndPosY="25" Quantity="3" PositionX="206" PositionY="39"/> <!-- "Coolutin" -->
+		<Config Class="562" Range="5" Element="0" Direction="0" BeginPosX="84" BeginPosY="118" EndPosX="98" EndPosY="113" Quantity="4" PositionX="84" PositionY="118"/> <!-- "Dark Mammoth" -->
+	</SPOT>
+	<MONSTER>
+		<Config Class="455" Range="5" Element="0" Direction="0" Quantity="1" PositionX="176" PositionY="206"/> <!-- "Giant Mammoth" -->
+		<Config Class="455" Range="5" Element="0" Direction="0" Quantity="1" PositionX="106" PositionY="219"/> <!-- "Giant Mammoth" -->
+		<Config Class="455" Range="5" Element="0" Direction="0" Quantity="1" PositionX="92" PositionY="197"/> <!-- "Giant Mammoth" -->
+		<Config Class="455" Range="5" Element="0" Direction="0" Quantity="1" PositionX="110" PositionY="180"/> <!-- "Giant Mammoth" -->
+		<Config Class="455" Range="5" Element="0" Direction="0" Quantity="1" PositionX="157" PositionY="176"/> <!-- "Giant Mammoth" -->
+		<Config Class="455" Range="5" Element="0" Direction="0" Quantity="1" PositionX="146" PositionY="222"/> <!-- "Giant Mammoth" -->
+		<Config Class="455" Range="5" Element="0" Direction="0" Quantity="1" PositionX="143" PositionY="204"/> <!-- "Giant Mammoth" -->
+		<Config Class="456" Range="5" Element="0" Direction="0" Quantity="1" PositionX="90" PositionY="215"/> <!-- "Ice Giant" -->
+		<Config Class="456" Range="5" Element="0" Direction="0" Quantity="1" PositionX="89" PositionY="193"/> <!-- "Ice Giant" -->
+		<Config Class="456" Range="5" Element="0" Direction="0" Quantity="1" PositionX="105" PositionY="178"/> <!-- "Ice Giant" -->
+		<Config Class="456" Range="5" Element="0" Direction="0" Quantity="1" PositionX="153" PositionY="179"/> <!-- "Ice Giant" -->
+		<Config Class="456" Range="5" Element="0" Direction="0" Quantity="1" PositionX="131" PositionY="186"/> <!-- "Ice Giant" -->
+		<Config Class="456" Range="5" Element="0" Direction="0" Quantity="1" PositionX="154" PositionY="195"/> <!-- "Ice Giant" -->
+		<Config Class="456" Range="5" Element="0" Direction="0" Quantity="1" PositionX="152" PositionY="221"/> <!-- "Ice Giant" -->
+		<Config Class="456" Range="5" Element="0" Direction="0" Quantity="1" PositionX="123" PositionY="212"/> <!-- "Ice Giant" -->
+		<Config Class="456" Range="5" Element="0" Direction="0" Quantity="1" PositionX="172" PositionY="182"/> <!-- "Ice Giant" -->
+		<Config Class="456" Range="5" Element="0" Direction="0" Quantity="1" PositionX="117" PositionY="159"/> <!-- "Ice Giant" -->
+		<Config Class="456" Range="5" Element="0" Direction="0" Quantity="1" PositionX="115" PositionY="138"/> <!-- "Ice Giant" -->
+		<Config Class="456" Range="5" Element="0" Direction="0" Quantity="1" PositionX="133" PositionY="129"/> <!-- "Ice Giant" -->
+		<Config Class="456" Range="5" Element="0" Direction="0" Quantity="1" PositionX="159" PositionY="131"/> <!-- "Ice Giant" -->
+		<Config Class="456" Range="5" Element="0" Direction="0" Quantity="1" PositionX="149" PositionY="143"/> <!-- "Ice Giant" -->
+		<Config Class="455" Range="5" Element="0" Direction="0" Quantity="1" PositionX="127" PositionY="148"/> <!-- "Giant Mammoth" -->
+		<Config Class="455" Range="5" Element="0" Direction="0" Quantity="1" PositionX="113" PositionY="141"/> <!-- "Giant Mammoth" -->
+		<Config Class="455" Range="5" Element="0" Direction="0" Quantity="1" PositionX="155" PositionY="131"/> <!-- "Giant Mammoth" -->
+		<Config Class="455" Range="5" Element="0" Direction="0" Quantity="1" PositionX="143" PositionY="114"/> <!-- "Giant Mammoth" -->
+		<Config Class="455" Range="5" Element="0" Direction="0" Quantity="1" PositionX="131" PositionY="97"/> <!-- "Giant Mammoth" -->
+		<Config Class="458" Range="5" Element="0" Direction="0" Quantity="1" PositionX="209" PositionY="34"/> <!-- "Iron Knight" -->
+		<Config Class="458" Range="5" Element="0" Direction="0" Quantity="1" PositionX="216" PositionY="35"/> <!-- "Iron Knight" -->
+		<Config Class="458" Range="5" Element="0" Direction="0" Quantity="1" PositionX="219" PositionY="63"/> <!-- "Iron Knight" -->
+		<Config Class="458" Range="5" Element="0" Direction="0" Quantity="1" PositionX="225" PositionY="88"/> <!-- "Iron Knight" -->
+		<Config Class="458" Range="5" Element="0" Direction="0" Quantity="1" PositionX="210" PositionY="110"/> <!-- "Iron Knight" -->
+		<Config Class="458" Range="5" Element="0" Direction="0" Quantity="1" PositionX="190" PositionY="104"/> <!-- "Iron Knight" -->
+		<Config Class="458" Range="5" Element="0" Direction="0" Quantity="1" PositionX="193" PositionY="138"/> <!-- "Iron Knight" -->
+		<Config Class="458" Range="5" Element="0" Direction="0" Quantity="1" PositionX="207" PositionY="155"/> <!-- "Iron Knight" -->
+		<Config Class="458" Range="5" Element="0" Direction="0" Quantity="1" PositionX="225" PositionY="148"/> <!-- "Iron Knight" -->
+		<Config Class="458" Range="5" Element="0" Direction="0" Quantity="1" PositionX="234" PositionY="125"/> <!-- "Iron Knight" -->
+		<Config Class="458" Range="5" Element="0" Direction="0" Quantity="1" PositionX="230" PositionY="110"/> <!-- "Iron Knight" -->
+		<Config Class="458" Range="5" Element="0" Direction="0" Quantity="1" PositionX="208" PositionY="93"/> <!-- "Iron Knight" -->
+		<Config Class="458" Range="5" Element="0" Direction="0" Quantity="1" PositionX="171" PositionY="68"/> <!-- "Iron Knight" -->
+		<Config Class="458" Range="5" Element="0" Direction="0" Quantity="1" PositionX="186" PositionY="58"/> <!-- "Iron Knight" -->
+		<Config Class="457" Range="5" Element="0" Direction="0" Quantity="1" PositionX="198" PositionY="56"/> <!-- "Coolutin" -->
+		<Config Class="457" Range="5" Element="0" Direction="0" Quantity="1" PositionX="218" PositionY="52"/> <!-- "Coolutin" -->
+		<Config Class="457" Range="5" Element="0" Direction="0" Quantity="1" PositionX="196" PositionY="23"/> <!-- "Coolutin" -->
+		<Config Class="563" Range="5" Element="0" Direction="0" Quantity="1" PositionX="67" PositionY="96"/> <!-- "Dark Giant" -->
+		<Config Class="563" Range="5" Element="0" Direction="0" Quantity="1" PositionX="70" PositionY="94"/> <!-- "Dark Giant" -->
+		<Config Class="564" Range="5" Element="0" Direction="0" Quantity="1" PositionX="65" PositionY="92"/> <!-- "Dark Coolutin" -->
+		<Config Class="565" Range="5" Element="0" Direction="0" Quantity="1" PositionX="72" PositionY="90"/> <!-- "Dark Iron Knight" -->
+		<Config Class="565" Range="5" Element="0" Direction="0" Quantity="1" PositionX="72" PositionY="93"/> <!-- "Dark Iron Knight" -->
+		<Config Class="565" Range="5" Element="0" Direction="0" Quantity="1" PositionX="32" PositionY="117"/> <!-- "Dark Iron Knight" -->
+		<Config Class="565" Range="5" Element="0" Direction="0" Quantity="1" PositionX="35" PositionY="121"/> <!-- "Dark Iron Knight" -->
+		<Config Class="564" Range="5" Element="0" Direction="0" Quantity="1" PositionX="35" PositionY="117"/> <!-- "Dark Coolutin" -->
+		<Config Class="564" Range="5" Element="0" Direction="0" Quantity="1" PositionX="34" PositionY="113"/> <!-- "Dark Coolutin" -->
+		<Config Class="564" Range="5" Element="0" Direction="0" Quantity="1" PositionX="31" PositionY="119"/> <!-- "Dark Coolutin" -->
+		<Config Class="563" Range="5" Element="0" Direction="0" Quantity="1" PositionX="64" PositionY="134"/> <!-- "Dark Giant" -->
+		<Config Class="563" Range="5" Element="0" Direction="0" Quantity="1" PositionX="67" PositionY="131"/> <!-- "Dark Giant" -->
+		<Config Class="565" Range="5" Element="0" Direction="0" Quantity="1" PositionX="67" PositionY="135"/> <!-- "Dark Iron Knight" -->
+		<Config Class="565" Range="5" Element="0" Direction="0" Quantity="1" PositionX="70" PositionY="134"/> <!-- "Dark Iron Knight" -->
+		<Config Class="565" Range="5" Element="0" Direction="0" Quantity="1" PositionX="65" PositionY="133"/> <!-- "Dark Iron Knight" -->
+		<Config Class="565" Range="5" Element="0" Direction="0" Quantity="1" PositionX="40" PositionY="159"/> <!-- "Dark Iron Knight" -->
+		<Config Class="565" Range="5" Element="0" Direction="0" Quantity="1" PositionX="58" PositionY="170"/> <!-- "Dark Iron Knight" -->
+		<Config Class="565" Range="5" Element="0" Direction="0" Quantity="1" PositionX="25" PositionY="214"/> <!-- "Dark Iron Knight" -->
+		<Config Class="565" Range="5" Element="0" Direction="0" Quantity="1" PositionX="29" PositionY="211"/> <!-- "Dark Iron Knight" -->
+		<Config Class="564" Range="5" Element="0" Direction="0" Quantity="1" PositionX="25" PositionY="211"/> <!-- "Dark Coolutin" -->
+		<Config Class="565" Range="5" Element="0" Direction="0" Quantity="1" PositionX="27" PositionY="209"/> <!-- "Dark Iron Knight" -->
+		<Config Class="565" Range="5" Element="0" Direction="0" Quantity="1" PositionX="28" PositionY="214"/> <!-- "Dark Iron Knight" -->
+		<Config Class="565" Range="5" Element="0" Direction="0" Quantity="1" PositionX="41" PositionY="226"/> <!-- "Dark Iron Knight" -->
+		<Config Class="565" Range="5" Element="0" Direction="0" Quantity="1" PositionX="38" PositionY="226"/> <!-- "Dark Iron Knight" -->
+		<Config Class="564" Range="5" Element="0" Direction="0" Quantity="1" PositionX="39" PositionY="224"/> <!-- "Dark Coolutin" -->
+		<Config Class="564" Range="5" Element="0" Direction="0" Quantity="1" PositionX="42" PositionY="222"/> <!-- "Dark Coolutin" -->
+		<Config Class="563" Range="5" Element="0" Direction="0" Quantity="1" PositionX="42" PositionY="224"/> <!-- "Dark Giant" -->
+		<Config Class="563" Range="5" Element="0" Direction="0" Quantity="1" PositionX="35" PositionY="77"/> <!-- "Dark Giant" -->
+		<Config Class="563" Range="5" Element="0" Direction="0" Quantity="1" PositionX="32" PositionY="53"/> <!-- "Dark Giant" -->
+		<Config Class="563" Range="5" Element="0" Direction="0" Quantity="1" PositionX="54" PositionY="41"/> <!-- "Dark Giant" -->
+		<Config Class="563" Range="5" Element="0" Direction="0" Quantity="1" PositionX="56" PositionY="38"/> <!-- "Dark Giant" -->
+		<Config Class="563" Range="5" Element="0" Direction="0" Quantity="1" PositionX="57" PositionY="42"/> <!-- "Dark Giant" -->
+		<Config Class="563" Range="5" Element="0" Direction="0" Quantity="1" PositionX="96" PositionY="27"/> <!-- "Dark Giant" -->
+		<Config Class="563" Range="5" Element="0" Direction="0" Quantity="1" PositionX="94" PositionY="31"/> <!-- "Dark Giant" -->
+		<Config Class="563" Range="5" Element="0" Direction="0" Quantity="1" PositionX="89" PositionY="28"/> <!-- "Dark Giant" -->
+		<Config Class="563" Range="5" Element="0" Direction="0" Quantity="1" PositionX="91" PositionY="28"/> <!-- "Dark Giant" -->
+		<Config Class="563" Range="5" Element="0" Direction="0" Quantity="1" PositionX="99" PositionY="30"/> <!-- "Dark Giant" -->
+		<Config Class="563" Range="5" Element="0" Direction="0" Quantity="1" PositionX="126" PositionY="46"/> <!-- "Dark Giant" -->
+		<Config Class="563" Range="5" Element="0" Direction="0" Quantity="1" PositionX="130" PositionY="44"/> <!-- "Dark Giant" -->
+		<Config Class="563" Range="5" Element="0" Direction="0" Quantity="1" PositionX="135" PositionY="26"/> <!-- "Dark Giant" -->
+		<Config Class="563" Range="5" Element="0" Direction="0" Quantity="1" PositionX="134" PositionY="21"/> <!-- "Dark Giant" -->
+		<Config Class="563" Range="5" Element="0" Direction="0" Quantity="1" PositionX="138" PositionY="25"/> <!-- "Dark Giant" -->
+		<Config Class="454" Range="5" Element="0" Direction="0" Quantity="1" PositionX="115" PositionY="98"/> <!-- "Ice Walker" -->
+		<Config Class="454" Range="5" Element="0" Direction="0" Quantity="1" PositionX="60" PositionY="157"/> <!-- "Ice Walker" -->
+		<Config Class="454" Range="5" Element="0" Direction="0" Quantity="1" PositionX="34" PositionY="83"/> <!-- "Ice Walker" -->
+		<Config Class="454" Range="5" Element="0" Direction="0" Quantity="1" PositionX="167" PositionY="107"/> <!-- "Ice Walker" -->
+		<Config Class="454" Range="5" Element="0" Direction="0" Quantity="1" PositionX="175" PositionY="137"/> <!-- "Ice Walker" -->
+		<Config Class="454" Range="5" Element="0" Direction="0" Quantity="1" PositionX="210" PositionY="151"/> <!-- "Ice Walker" -->
+	</MONSTER>
+	<EVENT/>
+</MonsterSetBase>

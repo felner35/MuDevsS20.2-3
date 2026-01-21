@@ -1,0 +1,76 @@
+08:31:19 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:31:19 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:31:19 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:31:19 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:31:19 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:31:19 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:31:19 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:31:19 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:31:19 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:31:19 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:31:19 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:31:19 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:31:19 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:31:19 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:31:19 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:31:19 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:31:19 Client network created successfully ( Port : 55960 )
+08:31:19 [BattlePass][InitBattlePass] [BattlePassID:1][StartDate:2026-01-01 AM12:00][EndDate:2026-01-30 PM11:59]
+08:31:28 [MainProc][2][Expire Mission Info][Restore] 2026-01-08 AM09:30
+08:31:28 [ImperialGuardianRenewal][MainProc][Play Info][Restore] [2026-01-08 AM09:30][MainAttr:2]
+08:31:28 [ItemDropLimit] all limits of 10 were reset [DayOfWeek:2]
+08:31:33 [ServerManager][0] AddServer (127.0.0.1)
+08:31:33 [OK] Refresh connection successfully [IP:127.0.0.1][uID:19] [ServerIndex:0]
+08:31:34 [ServerManager][0] ServerInfo (MuDevs) (55901) (20) (0)
+08:31:39 [ServerManager][1] AddServer (127.0.0.1)
+08:31:39 [OK] Refresh connection successfully [IP:127.0.0.1][uID:18] [ServerIndex:1]
+08:31:39 [ServerManager][1] ServerInfo (GameServerCS) (55919) (19) (0)
+08:31:54 [ITL][RenewITLGuildRank]1
+08:31:55 [DSF][RenewDSFPartyRank]2
+08:31:55 [DSF][RenewDSFPartyRank]3
+08:31:55 [DSF][RenewDSFPartyRank]4
+08:31:57 [DSF][RenewDSFPartyRank]2
+08:31:57 [DSF][RenewDSFPartyRank]3
+08:31:57 [DSF][RenewDSFPartyRank]4
+08:31:58 [ServerManager][1] DelServer (127.0.0.1)
+15:51:03 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+15:51:03 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+15:51:03 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+15:51:03 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+15:51:03 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+15:51:03 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+15:51:03 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+15:51:03 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+15:51:03 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+15:51:03 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+15:51:03 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+15:51:03 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+15:51:03 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+15:51:03 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+15:51:03 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+15:51:03 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+15:51:03 Client network created successfully ( Port : 55960 )
+15:51:03 [BattlePass][InitBattlePass] [BattlePassID:1][StartDate:2026-01-01 AM12:00][EndDate:2026-01-30 PM11:59]
+15:51:12 [MainProc][2][Expire Mission Info][Restore] 2026-01-08 AM09:30
+15:51:12 [ImperialGuardianRenewal][MainProc][Play Info][Restore] [2026-01-08 AM09:30][MainAttr:2]
+15:51:12 [ItemDropLimit] all limits of 10 were reset [DayOfWeek:2]
+15:51:16 [ServerManager][0] AddServer (127.0.0.1)
+15:51:16 [OK] Refresh connection successfully [IP:127.0.0.1][uID:19] [ServerIndex:0]
+15:51:16 [ServerManager][0] ServerInfo (MuDevs) (55901) (20) (0)
+15:51:22 [ServerManager][1] AddServer (127.0.0.1)
+15:51:22 [OK] Refresh connection successfully [IP:127.0.0.1][uID:18] [ServerIndex:1]
+15:51:22 [ServerManager][1] ServerInfo (GameServerCS) (55919) (19) (0)
+15:51:36 [ITL][RenewITLGuildRank]1
+15:51:36 [DSF][RenewDSFPartyRank]2
+15:51:36 [DSF][RenewDSFPartyRank]3
+15:51:36 [DSF][RenewDSFPartyRank]4
+15:51:38 [DSF][RenewDSFPartyRank]2
+15:51:38 [DSF][RenewDSFPartyRank]3
+15:51:38 [DSF][RenewDSFPartyRank]4
+16:01:36 [ITL][RenewITLGuildRank]1
+17:01:36 [ITL][RenewITLGuildRank]1
+17:38:17 EXEC GremoryCaseCheckUseItem 6, 43432738
+17:38:17 [QueryManager] State (42000), Diagnostic: [Microsoft][ODBC SQL Server Driver][SQL Server]Procedure or function 'GremoryCaseCheckUseItem' expects parameter '@AuthCode', which was not supplied.
+17:38:18 EXEC GremoryCaseCheckUseItem 6, 1521269486
+17:38:18 [QueryManager] State (42000), Diagnostic: [Microsoft][ODBC SQL Server Driver][SQL Server]Procedure or function 'GremoryCaseCheckUseItem' expects parameter '@AuthCode', which was not supplied.
+17:51:10 [ServerManager][1] DelServer (127.0.0.1)

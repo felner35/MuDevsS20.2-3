@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    =     MUDevs Emulator Season 20.2-3 FREE                       =
+    =     www.mudevs.com                                           =
+    =                                                              =
+    =     Released: January 1, 2026                                =
+    =     Free for the MU Online community                         =
+    ================================================================
+-->
+<MonsterSetBase>
+<!-- ================================================================================================================================================================================================================================================================================= -->
+	<NPC>
+		<Config Class="605" Range="2" PositionX="235" PositionY="94" Direction="-1" Element="0" /> <!-- "Mining Area (Small)" -->
+		<Config Class="605" Range="2" PositionX="237" PositionY="101" Direction="-1" Element="0" /> <!-- "Mining Area (Small)" -->
+		<Config Class="605" Range="2" PositionX="229" PositionY="85" Direction="-1" Element="0" /> <!-- "Mining Area (Small)" -->
+		<Config Class="605" Range="2" PositionX="223" PositionY="117" Direction="-1" Element="0" /> <!-- "Mining Area (Small)" -->
+		<Config Class="606" Range="2" PositionX="222" PositionY="108" Direction="-1" Element="0" /> <!-- "Mining Area (Medium)" -->
+		<Config Class="606" Range="2" PositionX="234" PositionY="121" Direction="-1" Element="0" /> <!-- "Mining Area (Medium)" -->
+		<Config Class="606" Range="2" PositionX="228" PositionY="123" Direction="-1" Element="0" /> <!-- "Mining Area (Medium)" -->
+		<Config Class="607" Range="3" PositionX="240" PositionY="125" Direction="-1" Element="0" /> <!-- "Mining Area (Large)" -->
+		<Config Class="607" Range="2" PositionX="216" PositionY="105" Direction="-1" Element="0" /> <!-- "Mining Area (Large)" -->
+	</NPC>
+	<SPOT>
+	</SPOT>
+	<MONSTER>
+
+</MONSTER>
+	<EVENT>
+	</EVENT>
+</MonsterSetBase>

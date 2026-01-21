@@ -1,0 +1,34 @@
+08:35:44 [SocketManager] Server started at port [44405]
+08:35:44 [ServerList] ServerList loaded successfully
+08:36:11 [ServerList] JoinServer online
+08:36:26 [ServerList] GameServer online (GameServer) (20)
+08:42:13 [SocketManager] Server started at port [44405]
+08:42:13 [ServerList] ServerList loaded successfully
+08:42:44 [ServerList] JoinServer online
+08:42:49 [ServerList] GameServer online (GameServerCS) (19)
+08:42:53 [ServerList] GameServer online (GameServer) (20)
+08:43:03 [ServerList] GameServer offline (GameServerCS) (19)
+08:50:09 [ServerList] GameServer online (GameServerCS) (19)
+09:12:09 [ServerList] GameServer offline (GameServerCS) (19)
+09:15:59 [ServerList] GameServer online (GameServerCS) (19)
+09:26:27 [ServerList] GameServer offline (GameServerCS) (19)
+10:12:54 [ServerList] GameServer online (GameServerCS) (19)
+10:36:00 [SocketManager] Server started at port [44405]
+10:36:00 [ServerList] ServerList loaded successfully
+10:36:26 [ServerList] GameServer online (GameServer) (20)
+10:36:27 [ServerList] JoinServer online
+10:36:27 [ServerList] GameServer online (GameServerCS) (19)
+15:55:22 [ServerList] GameServer offline (GameServer) (20)
+15:55:51 [ServerList] GameServer online (GameServer) (20)
+16:05:07 [ServerList] GameServer offline (GameServer) (20)
+16:05:22 [ServerList] GameServer online (GameServer) (20)
+16:10:36 [ServerList] GameServer offline (GameServer) (20)
+16:10:49 [ServerList] GameServer online (GameServer) (20)
+16:33:18 [ServerList] GameServer offline (GameServer) (20)
+16:33:18 [ServerList] GameServer online (GameServer) (20)
+16:35:01 [ServerList] GameServer offline (GameServer) (20)
+16:35:02 [ServerList] GameServer online (GameServer) (20)
+17:05:47 [ServerList] GameServer offline (GameServer) (20)
+17:06:24 [ServerList] GameServer online (GameServer) (20)
+17:10:15 [ServerList] GameServer offline (GameServer) (20)
+17:10:16 [ServerList] GameServer online (GameServer) (20)

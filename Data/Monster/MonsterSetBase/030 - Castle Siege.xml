@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC>
+		<Config Class="217" Range="0" Element="2" Direction="7" PositionX="158" PositionY="156"/> <!-- "Crown Switch2" -->
+		<Config Class="218" Range="0" Element="1" Direction="7" PositionX="184" PositionY="195"/> <!-- "Crown Switch1" -->
+		<Config Class="216" Range="0" Element="0" Direction="1" PositionX="171" PositionY="146"/> <!-- "Crown" -->
+		<Config Class="220" Range="0" Element="0" Direction="3" PositionX="129" PositionY="132"/> <!-- "Gatekeeper" -->
+		<Config Class="224" Range="0" Element="0" Direction="1" PositionX="86" PositionY="107"/> <!-- "Guardsman" -->
+		<Config Class="224" Range="0" Element="0" Direction="1" PositionX="97" PositionY="118"/> <!-- "Guardsman" -->
+		<Config Class="223" Range="0" Element="0" Direction="1" PositionX="170" PositionY="169"/> <!-- "Senior" -->
+		<Config Class="376" Range="0" Element="0" Direction="1" PositionX="89" PositionY="114"/> <!-- "Pamela the Supplier" -->
+		<Config Class="377" Range="0" Element="0" Direction="3" PositionX="85" PositionY="158"/> <!-- "Angela the Supplier" -->
+	</NPC>
+	<SPOT/>
+	<MONSTER/>
+	<EVENT/>
+</MonsterSetBase>

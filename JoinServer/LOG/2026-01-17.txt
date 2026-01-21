@@ -1,0 +1,11 @@
+08:15:33 [SocketManager] Server started at port [55970]
+08:15:33 [SocketManager] Server started at port [55557]
+08:15:36 [ServerManager][0] AddServer (127.0.0.1)
+08:15:36 [ServerManager][0] ServerInfo (ChatServer) (55906) (65533)
+08:15:39 [ServerManager][1] AddServer (127.0.0.1)
+08:16:07 [ServerManager][2] AddServer (127.0.0.1)
+08:16:07 [ServerManager][2] ServerInfo (MuDevs) (55901) (20)
+08:19:05 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+18:00:31 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+18:00:35 [ServerManager][2] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+18:00:38 [ServerManager][1] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)

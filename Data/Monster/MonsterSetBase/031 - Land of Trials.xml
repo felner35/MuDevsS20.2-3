@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC/>
+	<SPOT/>
+	<MONSTER>
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="228" PositionY="42"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="201" PositionY="18"/> <!-- "Ax Warrior" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="105" PositionY="190"/> <!-- "Fire Golem" -->
+		<Config Class="292" Range="30" Element="0" Direction="-1" PositionX="98" PositionY="175"/> <!-- "Queen Bee" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="198" PositionY="22"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="202" PositionY="12"/> <!-- "Ax Warrior" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="88" PositionY="183"/> <!-- "Fire Golem" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="202" PositionY="20"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="228" PositionY="31"/> <!-- "Ax Warrior" -->
+		<Config Class="290" Range="30" Element="0" Direction="-1" PositionX="233" PositionY="36"/> <!-- "Lizard Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="235" PositionY="45"/> <!-- "Ax Warrior" -->
+		<Config Class="292" Range="30" Element="0" Direction="-1" PositionX="224" PositionY="147"/> <!-- "Queen Bee" -->
+		<Config Class="293" Range="30" Element="0" Direction="-1" PositionX="224" PositionY="124"/> <!-- "Poison Golem" -->
+		<Config Class="293" Range="30" Element="0" Direction="-1" PositionX="222" PositionY="98"/> <!-- "Poison Golem" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="49" PositionY="232"/> <!-- "Fire Golem" -->
+		<Config Class="290" Range="30" Element="0" Direction="-1" PositionX="226" PositionY="70"/> <!-- "Lizard Warrior" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="31" PositionY="169"/> <!-- "Fire Golem" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="38" PositionY="172"/> <!-- "Fire Golem" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="38" PositionY="224"/> <!-- "Fire Golem" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="40" PositionY="231"/> <!-- "Fire Golem" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="52" PositionY="226"/> <!-- "Fire Golem" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="81" PositionY="221"/> <!-- "Fire Golem" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="80" PositionY="234"/> <!-- "Fire Golem" -->
+		<Config Class="290" Range="30" Element="0" Direction="-1" PositionX="223" PositionY="39"/> <!-- "Lizard Warrior" -->
+		<Config Class="290" Range="30" Element="0" Direction="-1" PositionX="193" PositionY="16"/> <!-- "Lizard Warrior" -->
+		<Config Class="292" Range="30" Element="0" Direction="-1" PositionX="47" PositionY="223"/> <!-- "Queen Bee" -->
+		<Config Class="292" Range="30" Element="0" Direction="-1" PositionX="75" PositionY="204"/> <!-- "Queen Bee" -->
+		<Config Class="292" Range="30" Element="0" Direction="-1" PositionX="27" PositionY="174"/> <!-- "Queen Bee" -->
+		<Config Class="292" Range="30" Element="0" Direction="-1" PositionX="35" PositionY="179"/> <!-- "Queen Bee" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="45" PositionY="177"/> <!-- "Fire Golem" -->
+		<Config Class="292" Range="30" Element="0" Direction="-1" PositionX="97" PositionY="200"/> <!-- "Queen Bee" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="57" PositionY="12"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="62" PositionY="11"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="58" PositionY="19"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="67" PositionY="17"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="38" PositionY="35"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="52" PositionY="43"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="72" PositionY="39"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="72" PositionY="50"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="93" PositionY="35"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="97" PositionY="39"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="103" PositionY="36"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="102" PositionY="28"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="43" PositionY="62"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="127" PositionY="36"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="130" PositionY="29"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="137" PositionY="29"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="163" PositionY="37"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="170" PositionY="45"/> <!-- "Ax Warrior" -->
+		<Config Class="294" Range="30" Element="0" Direction="-1" PositionX="59" PositionY="71"/> <!-- "Ax Warrior" -->
+		<Config Class="290" Range="30" Element="0" Direction="-1" PositionX="50" PositionY="60"/> <!-- "Lizard Warrior" -->
+		<Config Class="290" Range="30" Element="0" Direction="-1" PositionX="54" PositionY="65"/> <!-- "Lizard Warrior" -->
+		<Config Class="290" Range="30" Element="0" Direction="-1" PositionX="82" PositionY="74"/> <!-- "Lizard Warrior" -->
+		<Config Class="290" Range="30" Element="0" Direction="-1" PositionX="142" PositionY="66"/> <!-- "Lizard Warrior" -->
+		<Config Class="290" Range="30" Element="0" Direction="-1" PositionX="153" PositionY="59"/> <!-- "Lizard Warrior" -->
+		<Config Class="290" Range="30" Element="0" Direction="-1" PositionX="162" PositionY="61"/> <!-- "Lizard Warrior" -->
+		<Config Class="290" Range="30" Element="0" Direction="-1" PositionX="170" PositionY="74"/> <!-- "Lizard Warrior" -->
+		<Config Class="290" Range="30" Element="0" Direction="-1" PositionX="167" PositionY="82"/> <!-- "Lizard Warrior" -->
+		<Config Class="293" Range="30" Element="0" Direction="-1" PositionX="76" PositionY="140"/> <!-- "Poison Golem" -->
+		<Config Class="293" Range="30" Element="0" Direction="-1" PositionX="70" PositionY="149"/> <!-- "Poison Golem" -->
+		<Config Class="293" Range="30" Element="0" Direction="-1" PositionX="58" PositionY="124"/> <!-- "Poison Golem" -->
+		<Config Class="293" Range="30" Element="0" Direction="-1" PositionX="124" PositionY="88"/> <!-- "Poison Golem" -->
+		<Config Class="293" Range="30" Element="0" Direction="-1" PositionX="131" PositionY="79"/> <!-- "Poison Golem" -->
+		<Config Class="293" Range="30" Element="0" Direction="-1" PositionX="137" PositionY="83"/> <!-- "Poison Golem" -->
+		<Config Class="293" Range="30" Element="0" Direction="-1" PositionX="155" PositionY="79"/> <!-- "Poison Golem" -->
+		<Config Class="293" Range="30" Element="0" Direction="-1" PositionX="186" PositionY="92"/> <!-- "Poison Golem" -->
+		<Config Class="292" Range="30" Element="0" Direction="-1" PositionX="187" PositionY="159"/> <!-- "Queen Bee" -->
+		<Config Class="295" Range="30" Element="0" Direction="-1" PositionX="220" PositionY="211"/> <!-- "Erohim" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="222" PositionY="221"/> <!-- "Fire Golem" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="231" PositionY="211"/> <!-- "Fire Golem" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="208" PositionY="217"/> <!-- "Fire Golem" -->
+		<Config Class="292" Range="30" Element="0" Direction="-1" PositionX="229" PositionY="227"/> <!-- "Queen Bee" -->
+		<Config Class="292" Range="30" Element="0" Direction="-1" PositionX="182" PositionY="177"/> <!-- "Queen Bee" -->
+		<Config Class="292" Range="30" Element="0" Direction="-1" PositionX="191" PositionY="182"/> <!-- "Queen Bee" -->
+		<Config Class="292" Range="30" Element="0" Direction="-1" PositionX="196" PositionY="173"/> <!-- "Queen Bee" -->
+		<Config Class="293" Range="30" Element="0" Direction="-1" PositionX="182" PositionY="129"/> <!-- "Poison Golem" -->
+		<Config Class="293" Range="30" Element="0" Direction="-1" PositionX="191" PositionY="112"/> <!-- "Poison Golem" -->
+		<Config Class="293" Range="30" Element="0" Direction="-1" PositionX="166" PositionY="122"/> <!-- "Poison Golem" -->
+		<Config Class="292" Range="30" Element="0" Direction="-1" PositionX="146" PositionY="126"/> <!-- "Queen Bee" -->
+		<Config Class="290" Range="30" Element="0" Direction="-1" PositionX="69" PositionY="103"/> <!-- "Lizard Warrior" -->
+		<Config Class="290" Range="30" Element="0" Direction="-1" PositionX="69" PositionY="75"/> <!-- "Lizard Warrior" -->
+		<Config Class="292" Range="30" Element="0" Direction="-1" PositionX="133" PositionY="145"/> <!-- "Queen Bee" -->
+		<Config Class="292" Range="30" Element="0" Direction="-1" PositionX="95" PositionY="138"/> <!-- "Queen Bee" -->
+		<Config Class="293" Range="30" Element="0" Direction="-1" PositionX="117" PositionY="143"/> <!-- "Poison Golem" -->
+		<Config Class="292" Range="30" Element="0" Direction="-1" PositionX="133" PositionY="168"/> <!-- "Queen Bee" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="138" PositionY="173"/> <!-- "Fire Golem" -->
+		<Config Class="292" Range="30" Element="0" Direction="-1" PositionX="144" PositionY="169"/> <!-- "Queen Bee" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="134" PositionY="229"/> <!-- "Fire Golem" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="144" PositionY="198"/> <!-- "Fire Golem" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="131" PositionY="215"/> <!-- "Fire Golem" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="121" PositionY="223"/> <!-- "Fire Golem" -->
+		<Config Class="292" Range="30" Element="0" Direction="-1" PositionX="163" PositionY="225"/> <!-- "Queen Bee" -->
+		<Config Class="292" Range="30" Element="0" Direction="-1" PositionX="155" PositionY="218"/> <!-- "Queen Bee" -->
+		<Config Class="293" Range="30" Element="0" Direction="-1" PositionX="152" PositionY="98"/> <!-- "Poison Golem" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="209" PositionY="208"/> <!-- "Fire Golem" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="216" PositionY="183"/> <!-- "Fire Golem" -->
+		<Config Class="292" Range="30" Element="0" Direction="-1" PositionX="227" PositionY="180"/> <!-- "Queen Bee" -->
+		<Config Class="291" Range="30" Element="0" Direction="-1" PositionX="193" PositionY="167"/> <!-- "Fire Golem" -->
+		<Config Class="290" Range="30" Element="0" Direction="-1" PositionX="103" PositionY="91"/> <!-- "Lizard Warrior" -->
+	</MONSTER>
+	<EVENT/>
+</MonsterSetBase>

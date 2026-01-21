@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    =     MUDevs Emulator Season 20.2-3 FREE                       =
+    =     www.mudevs.com                                           =
+    =                                                              =
+    =     Released: January 1, 2026                                =
+    =     Free for the MU Online community                         =
+    ================================================================
+-->
+<!--
+//==============================================================================================================================================//
+//	MuDevs.com
+//	Version: S20.2-2
+//	Update: May/13/2025
+//	Editor: OMEGA
+//==============================================================================================================================================//
+-->
+<ConfusionStone	SynthesisRateMax="100">
+	<ConfusionStoneInfo SummonTime="14" SummonEnhancedTime="8" />
+	
+	<ConfusionStoneElement>
+		<Element MainElement="0" SummonElement="6" />	<!-- None -> Random -->
+		<Element MainElement="1" SummonElement="5" />	<!-- Fire -> Darkness -->
+		<Element MainElement="2" SummonElement="1" />	<!-- Darkness -> Wind -->
+		<Element MainElement="3" SummonElement="2" />	<!-- Earth -> Water -->
+		<Element MainElement="4" SummonElement="3" />	<!-- Wind -> Earth -->
+		<Element MainElement="5" SummonElement="4" />	<!-- Water -> Fire -->
+	</ConfusionStoneElement>
+	
+	<ConfusionStoneMonsterMap>
+		<MapInfo MapNumber="0" MonsterClass="7" />		<!-- Lorencia - Giant -->
+		<MapInfo MapNumber="1" MonsterClass="-1" />		<!-- Dungeon - se for -1  será configurado na sessão abaixo ConfusionStoneMonsterMapZone -->
+		<MapInfo MapNumber="2" MonsterClass="19" />		<!-- Devias - Yeti -->
+		<MapInfo MapNumber="3" MonsterClass="32" />		<!-- Noria - Stone Golem -->
+		<MapInfo MapNumber="4" MonsterClass="-1" />		<!-- LostTower - se for -1  será configurado na sessão abaixo ConfusionStoneMonsterMapZone -->
+		<MapInfo MapNumber="7" MonsterClass="45" />		<!-- Atlans - Bahamut -->
+		<MapInfo MapNumber="8" MonsterClass="57" />		<!-- Tarkan - Iron Wheel -->
+		<MapInfo MapNumber="10" MonsterClass="70" />	<!-- Icarus - Queen Rainier -->
+		<MapInfo MapNumber="24" MonsterClass="160" />   <!-- Kalima 1 - Schriker -->
+		<MapInfo MapNumber="25" MonsterClass="180" />   <!-- Kalima 2 - Schriker -->
+		<MapInfo MapNumber="26" MonsterClass="188" />   <!-- Kalima 3 - Schriker -->
+		<MapInfo MapNumber="27" MonsterClass="196" />   <!-- Kalima 4 - Schriker -->
+		<MapInfo MapNumber="28" MonsterClass="266" />   <!-- Kalima 5 - Schriker -->
+		<MapInfo MapNumber="29" MonsterClass="274" />   <!-- Kalima 6 - Schriker -->
+		<MapInfo MapNumber="36" MonsterClass="337" />   <!-- Kalima 7 - Schriker -->
+		<MapInfo MapNumber="31" MonsterClass="294" />   <!-- Land of Trials - Ax Warrior -->
+		<MapInfo MapNumber="33" MonsterClass="306" />   <!-- Aida - Death Rider -->
+		<MapInfo MapNumber="37" MonsterClass="350" />   <!-- Kanturu 1~3 - Berserker -->
+		<MapInfo MapNumber="38" MonsterClass="360" />   <!-- Kanturu Relics - Dreadfear -->
+		<MapInfo MapNumber="51" MonsterClass="425" />   <!-- Elbeland - Captain Grizzly -->
+		<MapInfo MapNumber="56" MonsterClass="449" />   <!-- Swamp of Calmness - Blaze Napin -->
+		<MapInfo MapNumber="57" MonsterClass="458" />   <!-- Raklion 1 - Iron Knight -->
+		<MapInfo MapNumber="63" MonsterClass="490" />   <!-- Vulcanus - Ruthless Lava Giant -->
+		<MapInfo MapNumber="80" MonsterClass="574" />   <!-- Karutan 1 - Crypos -->
+		<MapInfo MapNumber="81" MonsterClass="576" />   <!-- Karutan 2 - Narcondra -->
+		<MapInfo MapNumber="91" MonsterClass="586" />   <!-- Acheron - Devilfairy -->
+		<MapInfo MapNumber="95" MonsterClass="608" />   <!-- Deventer - Debenter Devilfairy -->
+		<MapInfo MapNumber="100" MonsterClass="670" />  <!-- Urk Mountain - Uruk Devil Fairy -->
+		<MapInfo MapNumber="110" MonsterClass="713" />  <!-- Nars - Nars Devil Fairy -->
+		<MapInfo MapNumber="112" MonsterClass="730" />  <!-- Ferea - Ferea Knight -->
+		<MapInfo MapNumber="113" MonsterClass="744" />  <!--  Nixies Lake - Vasuki -->
+		<MapInfo MapNumber="116" MonsterClass="767" />  <!-- Deep Dungeon 1 - Deep Dungeon Skeleton Warrior -->
+		<MapInfo MapNumber="117" MonsterClass="772" />  <!-- Deep Dungeon 2 - Deep Dungeon Ghost -->
+		<MapInfo MapNumber="118" MonsterClass="773" />  <!-- Deep Dungeon 3 - Deep Dungeon Hell Hound -->
+		<MapInfo MapNumber="119" MonsterClass="769" />  <!-- Deep Dungeon 4 - Deep Dungeon Elite Skeleton War -->
+		<MapInfo MapNumber="120" MonsterClass="777" />  <!-- Deep Dungeon 5 - Deep Dungeon Dark Knight" -->
+		<MapInfo MapNumber="122" MonsterClass="788" />  <!-- Swamp of Darkness - Swamp Wizard -->
+		<MapInfo MapNumber="123" MonsterClass="810" />  <!-- Kubera Mine 1 - Mine Digger -->
+		<MapInfo MapNumber="124" MonsterClass="810" />  <!-- Kubera Mine 2 - Mine Digger -->
+		<MapInfo MapNumber="125" MonsterClass="810" />  <!-- Kubera Mine 3 - Mine Digger -->
+		<MapInfo MapNumber="126" MonsterClass="810" />  <!-- Kubera Mine 4 - Mine Digger -->
+		<MapInfo MapNumber="127" MonsterClass="810" />  <!-- Kubera Mine 5 - Mine Digger -->
+		<MapInfo MapNumber="128" MonsterClass="832" />  <!-- Atlans Abyss 1 - Bahamut of Abyss -->
+		<MapInfo MapNumber="129" MonsterClass="834" />  <!-- Atlans Abyss 2 - Large Bahamut of Abyss -->
+		<MapInfo MapNumber="130" MonsterClass="836" />  <!-- Atlans Abyss 3 - Great Bahamut of Abyss -->
+		<MapInfo MapNumber="131" MonsterClass="846" />  <!-- Scorched Canyon - Scorched Assasin -->
+		<MapInfo MapNumber="132" MonsterClass="861" />  <!-- Crimson Icarus - Crimson Flame's Queen Rainer -->
+		<MapInfo MapNumber="133" MonsterClass="867" />  <!-- Arenil Temple - Temple Ogre -->
+		<MapInfo MapNumber="134" MonsterClass="875" />  <!-- Gray Aida - Gray Death Tree -->
+		<MapInfo MapNumber="135" MonsterClass="893" />  <!-- Old Kethotun - Old Crimson Minos -->
+		<MapInfo MapNumber="136" MonsterClass="896" />  <!-- Burning Kethotun - Crimson Minos -->
+		<MapInfo MapNumber="137" MonsterClass="905" />  <!-- Kanturu Underground - Under Persona -->
+		<MapInfo MapNumber="138" MonsterClass="911" />  <!-- Ignis Volcano - Magma Gladiator -->
+		<MapInfo MapNumber="140" MonsterClass="926" />  <!-- Gore Tarkan - Gore Mutant -->
+		<MapInfo MapNumber="141" MonsterClass="942" />  <!-- Tormenta Island  - Storm Guard -->
+		<MapInfo MapNumber="142" MonsterClass="955" />  <!-- Twister Karutan  - Twisted Crypta -->
+		<MapInfo MapNumber="143" MonsterClass="963" />  <!-- Kardamahal Underground Temple - Devil Sword -->
+		<MapInfo MapNumber="144" MonsterClass="969" />  <!-- Swamp of Destruction - Shadow Master of Destruction -->
+	</ConfusionStoneMonsterMap>
+	
+	<ConfusionStoneMonsterMapZone>
+		<!-- Dungeon -->
+		<MapInfo MapNumber="1" SX="0" SY="138" TX="253" TY="253" MonsterClass="11" />	<!-- Ghost -->
+		<MapInfo MapNumber="1" SX="61" SY="0" TX="255" TY="133" MonsterClass="13" />	<!-- Hell Spider -->
+		<MapInfo MapNumber="1" SX="0" SY="0" TX="61" TY="34" MonsterClass="13" />		<!-- Hell Spider -->
+		<MapInfo MapNumber="1" SX="0" SY="45" TX="49" TY="130" MonsterClass="8" />		<!-- Poison Bull Fighter -->
+		<!-- Lost Tower -->
+		<MapInfo MapNumber="4" SX="149" SY="0" TX="253" TY="144" MonsterClass="39" />	<!-- Poison Shadow -->
+		<MapInfo MapNumber="4" SX="161" SY="162" TX="253" TY="253" MonsterClass="34" />	<!-- Cursed Wizard -->
+		<MapInfo MapNumber="4" SX="77" SY="162" TX="139" TY="251" MonsterClass="41" />	<!-- Death Cow -->
+		<MapInfo MapNumber="4" SX="79" SY="82" TX="139" TY="143" MonsterClass="37" />	<!-- Devil -->
+		<MapInfo MapNumber="4" SX="80" SY="3" TX="139" TY="62" MonsterClass="40" />		<!-- Death Knight -->
+		<MapInfo MapNumber="4" SX="0" SY="0" TX="61" TY="251" MonsterClass="35" />		<!-- Death Gorgon -->
+	</ConfusionStoneMonsterMapZone>
+	
+</ConfusionStone>

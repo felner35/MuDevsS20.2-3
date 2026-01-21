@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    =     MUDevs Emulator Season 20.2-3 FREE                       =
+    =     www.mudevs.com                                           =
+    =                                                              =
+    =     Released: January 1, 2026                                =
+    =     Free for the MU Online community                         =
+    ================================================================
+-->
+<!--
+// ============================================================//
+// == www.mudevs.com
+// == Version: S19.2-3
+// == Update: Jun/04/2024
+// == Editor: OMEGA
+// ============================================================//
+//
+//	Elements: 1 = Fire / 2 = Water / 3 = Earth / 4 = Wind / 5 = Darkness / 6 = Randon 
+//	 
+//	955	"Twisted Crypta"
+//	956	"Twisted Gollok"
+//	957	"Twisted Kondra"
+//	958	"Twisted Crypta (Elite)"
+//	959	"Twisted Gollok (Elite)"
+//	960	"Twisted Kondra (Elite)"
+//
+//	Elite Zone	
+//	Fire 	226, 054
+//　	Wate 	224, 197
+//　	Earth	122, 023
+//　	Wind 	025, 116
+//　	Dark 	088, 231
+
+ -->
+<MonsterSetBase>
+	<NPC>
+		<Config Class="925" Range="0" PositionX="213" PositionY="58" Direction="3" Element="0" />   <!-- Fire - Elite Zone Flag --> 
+		<Config Class="925" Range="0" PositionX="213" PositionY="51" Direction="3" Element="0" />   <!-- Fire - Elite Zone Flag --> 
+		<Config Class="925" Range="0" PositionX="209" PositionY="200" Direction="3" Element="0" />  <!-- Wate - Elite Zone Flag --> 
+		<Config Class="925" Range="0" PositionX="208" PositionY="193" Direction="3" Element="0" />  <!-- Wate - Elite Zone Flag --> 
+		<Config Class="925" Range="0" PositionX="118" PositionY="40" Direction="1" Element="0" />   <!-- Earth - Elite Zone Flag --> 
+		<Config Class="925" Range="0" PositionX="124" PositionY="40" Direction="1" Element="0" />   <!-- Earth - Elite Zone Flag --> 
+		<Config Class="925" Range="0" PositionX="40" PositionY="114" Direction="3" Element="0" />   <!-- Wind - Elite Zone Flag --> 
+		<Config Class="925" Range="0" PositionX="40" PositionY="120" Direction="3" Element="0" />   <!-- Wind - Elite Zone Flag --> 
+		<Config Class="925" Range="0" PositionX="102" PositionY="229" Direction="3" Element="0" />  <!-- Dark - Elite Zone Flag --> 
+		<Config Class="925" Range="0" PositionX="102" PositionY="223" Direction="3" Element="0" />  <!-- Dark - Elite Zone Flag --> 
+	</NPC>
+	<SPOT>
+	</SPOT>
+
+	<MONSTER>
+	</MONSTER>
+	
+	<EVENT>
+	</EVENT>
+	
+</MonsterSetBase>

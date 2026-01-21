@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC>
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="10" PositionY="26"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="11" PositionY="26"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="27" PositionY="12"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="24" PositionY="5"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="24" PositionY="4"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="27" PositionY="11"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="23" PositionY="24"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="27" PositionY="21"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="19" PositionY="19"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="22" PositionY="24"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="23" PositionY="29"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="23" PositionY="28"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="33" PositionY="9"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="35" PositionY="9"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="39" PositionY="18"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="39" PositionY="17"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="39" PositionY="16"/> <!-- "Iron Stick" -->
+		<Config Class="102" Range="0" Element="0" Direction="3" PositionX="50" PositionY="224"/> <!-- "Fire" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="48" PositionY="193"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="49" PositionY="193"/> <!-- "Iron Stick" -->
+		<Config Class="102" Range="0" Element="0" Direction="3" PositionX="69" PositionY="71"/> <!-- "Fire" -->
+		<Config Class="102" Range="0" Element="0" Direction="1" PositionX="80" PositionY="57"/> <!-- "Fire" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="90" PositionY="164"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="92" PositionY="164"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="91" PositionY="164"/> <!-- "Iron Stick" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="126" PositionY="97"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="123" PositionY="97"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="120" PositionY="97"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="117" PositionY="97"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="136" PositionY="93"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="139" PositionY="93"/> <!-- "Lance" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="128" PositionY="212"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="130" PositionY="213"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="1" PositionX="143" PositionY="214"/> <!-- "Iron Stick" -->
+		<Config Class="101" Range="0" Element="0" Direction="5" PositionX="156" PositionY="230"/> <!-- "Iron Stick" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="172" PositionY="12"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="166" PositionY="12"/> <!-- "Lance" -->
+		<Config Class="102" Range="0" Element="0" Direction="1" PositionX="169" PositionY="12"/> <!-- "Fire" -->
+		<Config Class="102" Range="0" Element="0" Direction="1" PositionX="175" PositionY="12"/> <!-- "Fire" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="178" PositionY="12"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="177" PositionY="101"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="180" PositionY="101"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="183" PositionY="101"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="186" PositionY="101"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="189" PositionY="101"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="3" PositionX="188" PositionY="151"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="196" PositionY="33"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="193" PositionY="33"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="202" PositionY="91"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="205" PositionY="91"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="198" PositionY="128"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="202" PositionY="148"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="3" PositionX="235" PositionY="46"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="3" PositionX="232" PositionY="40"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="3" PositionX="232" PositionY="37"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="227" PositionY="57"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="229" PositionY="91"/> <!-- "Lance" -->
+		<Config Class="100" Range="0" Element="0" Direction="1" PositionX="232" PositionY="91"/> <!-- "Lance" -->
+	</NPC>
+	<SPOT>
+		<Config Class="14" Range="5" Element="0" Direction="0" BeginPosX="98" BeginPosY="222" EndPosX="102" EndPosY="217" Quantity="6" PositionX="98" PositionY="222"/> <!-- "Skeleton" -->
+		<Config Class="17" Range="5" Element="0" Direction="0" BeginPosX="48" BeginPosY="210" EndPosX="54" EndPosY="201" Quantity="4" PositionX="48" PositionY="210"/> <!-- "Cyclops" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" BeginPosX="188" BeginPosY="228" EndPosX="195" EndPosY="218" Quantity="5" PositionX="188" PositionY="228"/> <!-- "Larva" -->
+		<Config Class="17" Range="5" Element="0" Direction="0" BeginPosX="238" BeginPosY="176" EndPosX="246" EndPosY="167" Quantity="4" PositionX="238" PositionY="176"/> <!-- "Cyclops" -->
+		<Config Class="13" Range="5" Element="0" Direction="0" BeginPosX="110" BeginPosY="78" EndPosX="120" EndPosY="69" Quantity="5" PositionX="110" PositionY="78"/> <!-- "Hell Spider" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" BeginPosX="47" BeginPosY="15" EndPosX="60" EndPosY="6" Quantity="5" PositionX="47" PositionY="15"/> <!-- "Poison Bull Fighter" -->
+	</SPOT>
+	<MONSTER>
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="82" PositionY="234"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="83" PositionY="239"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="92" PositionY="247"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="98" PositionY="239"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="93" PositionY="236"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="98" PositionY="246"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="98" PositionY="233"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="83" PositionY="221"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="79" PositionY="208"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="82" PositionY="207"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="81" PositionY="210"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="107" PositionY="203"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="114" PositionY="232"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="96" PositionY="188"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="84" PositionY="197"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="69" PositionY="178"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="64" PositionY="217"/> <!-- "Skeleton" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="77" PositionY="187"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="93" PositionY="186"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="93" PositionY="190"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="61" PositionY="186"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="66" PositionY="199"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="68" PositionY="220"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="72" PositionY="242"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="44" PositionY="243"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="11" PositionY="244"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="5" PositionY="228"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="5" PositionY="210"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="48" PositionY="206"/> <!-- "Larva" -->
+		<Config Class="17" Range="5" Element="0" Direction="0" Quantity="1" PositionX="23" PositionY="224"/> <!-- "Cyclops" -->
+		<Config Class="17" Range="5" Element="0" Direction="0" Quantity="1" PositionX="25" PositionY="210"/> <!-- "Cyclops" -->
+		<Config Class="17" Range="5" Element="0" Direction="0" Quantity="1" PositionX="23" PositionY="235"/> <!-- "Cyclops" -->
+		<Config Class="17" Range="5" Element="0" Direction="0" Quantity="1" PositionX="51" PositionY="230"/> <!-- "Cyclops" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="76" PositionY="152"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="93" PositionY="144"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="112" PositionY="145"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="117" PositionY="166"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="99" PositionY="164"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="68" PositionY="167"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="77" PositionY="169"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="73" PositionY="166"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="109" PositionY="179"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="106" PositionY="144"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="110" PositionY="149"/> <!-- "Ghost" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="105" PositionY="147"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="102" PositionY="144"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="128" PositionY="180"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="128" PositionY="160"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="126" PositionY="203"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="115" PositionY="215"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="136" PositionY="232"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="126" PositionY="240"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="141" PositionY="195"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="160" PositionY="196"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="166" PositionY="217"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="156" PositionY="241"/> <!-- "Larva" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="182" PositionY="238"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="194" PositionY="238"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="203" PositionY="230"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="203" PositionY="226"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="204" PositionY="224"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="205" PositionY="229"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="219" PositionY="224"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="222" PositionY="228"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="217" PositionY="240"/> <!-- "Ghost" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="207" PositionY="240"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="231" PositionY="241"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="231" PositionY="236"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="241" PositionY="238"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="245" PositionY="241"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="242" PositionY="225"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="229" PositionY="225"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="184" PositionY="194"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="241" PositionY="193"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="247" PositionY="204"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="211" PositionY="172"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="214" PositionY="186"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="231" PositionY="187"/> <!-- "Larva" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="242" PositionY="174"/> <!-- "Skeleton Archer" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="227" PositionY="172"/> <!-- "Skeleton Archer" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="245" PositionY="159"/> <!-- "Skeleton Archer" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="215" PositionY="159"/> <!-- "Skeleton Archer" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="161" PositionY="147"/> <!-- "Skeleton Archer" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="167" PositionY="171"/> <!-- "Skeleton Archer" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="174" PositionY="185"/> <!-- "Skeleton Archer" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="208" PositionY="0"/> <!-- "Skeleton Archer" -->
+		<Config Class="5" Range="5" Element="0" Direction="0" Quantity="1" PositionX="177" PositionY="124"/> <!-- "Hell Hound" -->
+		<Config Class="5" Range="5" Element="0" Direction="0" Quantity="1" PositionX="182" PositionY="122"/> <!-- "Hell Hound" -->
+		<Config Class="5" Range="5" Element="0" Direction="0" Quantity="1" PositionX="170" PositionY="114"/> <!-- "Hell Hound" -->
+		<Config Class="5" Range="5" Element="0" Direction="0" Quantity="1" PositionX="156" PositionY="123"/> <!-- "Hell Hound" -->
+		<Config Class="5" Range="5" Element="0" Direction="0" Quantity="1" PositionX="163" PositionY="119"/> <!-- "Hell Hound" -->
+		<Config Class="17" Range="5" Element="0" Direction="0" Quantity="1" PositionX="229" PositionY="115"/> <!-- "Cyclops" -->
+		<Config Class="17" Range="5" Element="0" Direction="0" Quantity="1" PositionX="230" PositionY="111"/> <!-- "Cyclops" -->
+		<Config Class="17" Range="5" Element="0" Direction="0" Quantity="1" PositionX="223" PositionY="118"/> <!-- "Cyclops" -->
+		<Config Class="17" Range="5" Element="0" Direction="0" Quantity="1" PositionX="214" PositionY="115"/> <!-- "Cyclops" -->
+		<Config Class="17" Range="5" Element="0" Direction="0" Quantity="1" PositionX="214" PositionY="117"/> <!-- "Cyclops" -->
+		<Config Class="17" Range="5" Element="0" Direction="0" Quantity="1" PositionX="215" PositionY="115"/> <!-- "Cyclops" -->
+		<Config Class="17" Range="5" Element="0" Direction="0" Quantity="1" PositionX="205" PositionY="128"/> <!-- "Cyclops" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="201" PositionY="121"/> <!-- "Larva" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="169" PositionY="126"/> <!-- "Skeleton Archer" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="170" PositionY="119"/> <!-- "Skeleton Archer" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="156" PositionY="118"/> <!-- "Skeleton Archer" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="146" PositionY="118"/> <!-- "Skeleton Archer" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="152" PositionY="0"/> <!-- "Skeleton Archer" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="131" PositionY="121"/> <!-- "Skeleton Archer" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="97" PositionY="113"/> <!-- "Skeleton Archer" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="86" PositionY="117"/> <!-- "Skeleton Archer" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="66" PositionY="109"/> <!-- "Skeleton Archer" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="87" PositionY="103"/> <!-- "Skeleton Archer" -->
+		<Config Class="5" Range="5" Element="0" Direction="0" Quantity="1" PositionX="123" PositionY="118"/> <!-- "Hell Hound" -->
+		<Config Class="5" Range="5" Element="0" Direction="0" Quantity="1" PositionX="109" PositionY="114"/> <!-- "Hell Hound" -->
+		<Config Class="5" Range="5" Element="0" Direction="0" Quantity="1" PositionX="97" PositionY="96"/> <!-- "Hell Hound" -->
+		<Config Class="5" Range="5" Element="0" Direction="0" Quantity="1" PositionX="131" PositionY="116"/> <!-- "Hell Hound" -->
+		<Config Class="13" Range="5" Element="0" Direction="0" Quantity="1" PositionX="148" PositionY="92"/> <!-- "Hell Spider" -->
+		<Config Class="13" Range="5" Element="0" Direction="0" Quantity="1" PositionX="72" PositionY="54"/> <!-- "Hell Spider" -->
+		<Config Class="13" Range="5" Element="0" Direction="0" Quantity="1" PositionX="70" PositionY="82"/> <!-- "Hell Spider" -->
+		<Config Class="13" Range="5" Element="0" Direction="0" Quantity="1" PositionX="114" PositionY="93"/> <!-- "Hell Spider" -->
+		<Config Class="13" Range="5" Element="0" Direction="0" Quantity="1" PositionX="166" PositionY="96"/> <!-- "Hell Spider" -->
+		<Config Class="13" Range="5" Element="0" Direction="0" Quantity="1" PositionX="194" PositionY="97"/> <!-- "Hell Spider" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="216" PositionY="87"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="227" PositionY="88"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="198" PositionY="89"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="246" PositionY="76"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="245" PositionY="71"/> <!-- "Ghost" -->
+		<Config Class="9" Range="5" Element="0" Direction="0" Quantity="1" PositionX="241" PositionY="75"/> <!-- "Thunder Lich" -->
+		<Config Class="9" Range="5" Element="0" Direction="0" Quantity="1" PositionX="234" PositionY="65"/> <!-- "Thunder Lich" -->
+		<Config Class="9" Range="5" Element="0" Direction="0" Quantity="1" PositionX="236" PositionY="58"/> <!-- "Thunder Lich" -->
+		<Config Class="9" Range="5" Element="0" Direction="0" Quantity="1" PositionX="138" PositionY="13"/> <!-- "Thunder Lich" -->
+		<Config Class="9" Range="5" Element="0" Direction="0" Quantity="1" PositionX="241" PositionY="18"/> <!-- "Thunder Lich" -->
+		<Config Class="9" Range="5" Element="0" Direction="0" Quantity="1" PositionX="244" PositionY="22"/> <!-- "Thunder Lich" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="237" PositionY="13"/> <!-- "Ghost" -->
+		<Config Class="84" Range="5" Element="0" Direction="0" Quantity="1" PositionX="211" PositionY="13"/> <!-- "Chief Skeleton Warrior" -->
+		<Config Class="84" Range="5" Element="0" Direction="0" Quantity="1" PositionX="199" PositionY="26"/> <!-- "Chief Skeleton Warrior" -->
+		<Config Class="84" Range="5" Element="0" Direction="0" Quantity="1" PositionX="187" PositionY="13"/> <!-- "Chief Skeleton Warrior" -->
+		<Config Class="84" Range="5" Element="0" Direction="0" Quantity="1" PositionX="160" PositionY="25"/> <!-- "Chief Skeleton Warrior" -->
+		<Config Class="84" Range="5" Element="0" Direction="0" Quantity="1" PositionX="160" PositionY="38"/> <!-- "Chief Skeleton Warrior" -->
+		<Config Class="84" Range="5" Element="0" Direction="0" Quantity="1" PositionX="133" PositionY="35"/> <!-- "Chief Skeleton Warrior" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="77" PositionY="10"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="99" PositionY="10"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="119" PositionY="9"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="39" PositionY="24"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="55" PositionY="21"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="9" Range="5" Element="0" Direction="0" Quantity="1" PositionX="14" PositionY="116"/> <!-- "Thunder Lich" -->
+		<Config Class="9" Range="5" Element="0" Direction="0" Quantity="1" PositionX="17" PositionY="125"/> <!-- "Thunder Lich" -->
+		<Config Class="9" Range="5" Element="0" Direction="0" Quantity="1" PositionX="36" PositionY="123"/> <!-- "Thunder Lich" -->
+		<Config Class="9" Range="5" Element="0" Direction="0" Quantity="1" PositionX="44" PositionY="111"/> <!-- "Thunder Lich" -->
+		<Config Class="9" Range="5" Element="0" Direction="0" Quantity="1" PositionX="28" PositionY="96"/> <!-- "Thunder Lich" -->
+		<Config Class="9" Range="5" Element="0" Direction="0" Quantity="1" PositionX="11" PositionY="68"/> <!-- "Thunder Lich" -->
+		<Config Class="9" Range="5" Element="0" Direction="0" Quantity="1" PositionX="20" PositionY="61"/> <!-- "Thunder Lich" -->
+		<Config Class="9" Range="5" Element="0" Direction="0" Quantity="1" PositionX="40" PositionY="63"/> <!-- "Thunder Lich" -->
+		<Config Class="9" Range="5" Element="0" Direction="0" Quantity="1" PositionX="44" PositionY="70"/> <!-- "Thunder Lich" -->
+		<Config Class="9" Range="5" Element="0" Direction="0" Quantity="1" PositionX="43" PositionY="91"/> <!-- "Thunder Lich" -->
+		<Config Class="10" Range="5" Element="0" Direction="0" Quantity="1" PositionX="45" PositionY="117"/> <!-- "Dark Knight" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="25" PositionY="89"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="14" PositionY="100"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="40" PositionY="96"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="27" PositionY="81"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="41" PositionY="81"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="14" PositionY="81"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="88" PositionY="188"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="95" PositionY="186"/> <!-- "Larva" -->
+		<Config Class="12" Range="5" Element="0" Direction="0" Quantity="1" PositionX="93" PositionY="188"/> <!-- "Larva" -->
+		<Config Class="10" Range="5" Element="0" Direction="0" Quantity="1" PositionX="19" PositionY="119"/> <!-- "Dark Knight" -->
+		<Config Class="10" Range="5" Element="0" Direction="0" Quantity="1" PositionX="21" PositionY="94"/> <!-- "Dark Knight" -->
+		<Config Class="10" Range="5" Element="0" Direction="0" Quantity="1" PositionX="40" PositionY="100"/> <!-- "Dark Knight" -->
+		<Config Class="10" Range="5" Element="0" Direction="0" Quantity="1" PositionX="39" PositionY="118"/> <!-- "Dark Knight" -->
+		<Config Class="10" Range="5" Element="0" Direction="0" Quantity="1" PositionX="15" PositionY="120"/> <!-- "Dark Knight" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="37" PositionY="115"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="38" PositionY="113"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="41" PositionY="115"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="36" PositionY="119"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="16" PositionY="118"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="18" PositionY="122"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="14" PositionY="122"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="13" PositionY="119"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="42" PositionY="65"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="39" PositionY="67"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="41" PositionY="62"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="39" PositionY="66"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="16" PositionY="62"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="13" PositionY="60"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="13" PositionY="64"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="15" PositionY="60"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="11" PositionY="62"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="17" Range="5" Element="0" Direction="0" Quantity="1" PositionX="52" PositionY="233"/> <!-- "Cyclops" -->
+		<Config Class="17" Range="5" Element="0" Direction="0" Quantity="1" PositionX="48" PositionY="232"/> <!-- "Cyclops" -->
+		<Config Class="17" Range="5" Element="0" Direction="0" Quantity="1" PositionX="53" PositionY="228"/> <!-- "Cyclops" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="46" PositionY="153"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="44" PositionY="155"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="48" PositionY="156"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="49" PositionY="151"/> <!-- "Ghost" -->
+		<Config Class="11" Range="5" Element="0" Direction="0" Quantity="1" PositionX="44" PositionY="150"/> <!-- "Ghost" -->
+		<Config Class="16" Range="5" Element="0" Direction="0" Quantity="1" PositionX="237" PositionY="90"/> <!-- "Chief Skeleton Warrior" -->
+		<Config Class="16" Range="5" Element="0" Direction="0" Quantity="1" PositionX="247" PositionY="86"/> <!-- "Chief Skeleton Warrior" -->
+		<Config Class="16" Range="5" Element="0" Direction="0" Quantity="1" PositionX="239" PositionY="88"/> <!-- "Chief Skeleton Warrior" -->
+		<Config Class="16" Range="5" Element="0" Direction="0" Quantity="1" PositionX="233" PositionY="88"/> <!-- "Chief Skeleton Warrior" -->
+		<Config Class="16" Range="5" Element="0" Direction="0" Quantity="1" PositionX="237" PositionY="87"/> <!-- "Chief Skeleton Warrior" -->
+		<Config Class="16" Range="5" Element="0" Direction="0" Quantity="1" PositionX="242" PositionY="15"/> <!-- "Chief Skeleton Warrior" -->
+		<Config Class="16" Range="5" Element="0" Direction="0" Quantity="1" PositionX="243" PositionY="18"/> <!-- "Chief Skeleton Warrior" -->
+		<Config Class="16" Range="5" Element="0" Direction="0" Quantity="1" PositionX="244" PositionY="16"/> <!-- "Chief Skeleton Warrior" -->
+		<Config Class="16" Range="5" Element="0" Direction="0" Quantity="1" PositionX="244" PositionY="13"/> <!-- "Chief Skeleton Warrior" -->
+		<Config Class="16" Range="5" Element="0" Direction="0" Quantity="1" PositionX="236" PositionY="17"/> <!-- "Chief Skeleton Warrior" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="176" PositionY="122"/> <!-- "Skeleton Archer" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="178" PositionY="120"/> <!-- "Skeleton Archer" -->
+		<Config Class="15" Range="5" Element="0" Direction="0" Quantity="1" PositionX="180" PositionY="126"/> <!-- "Skeleton Archer" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="116" PositionY="31"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="116" PositionY="30"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="118" PositionY="30"/> <!-- "Poison Bull Fighter" -->
+		<Config Class="8" Range="5" Element="0" Direction="0" Quantity="1" PositionX="116" PositionY="29"/> <!-- "Poison Bull Fighter" -->
+	</MONSTER>
+	<EVENT/>
+</MonsterSetBase>

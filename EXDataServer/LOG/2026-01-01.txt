@@ -1,0 +1,124 @@
+13:18:27 [SocketManager] Server started at port [55981]
+13:18:29 [ServerManager][0] AddServer (127.0.0.1)
+13:18:29 [ServerManager][0] ServerInfo (ChatServer) (55906) (65533)(0)
+13:20:13 [ServerManager][1] AddServer (127.0.0.1)
+13:20:13 [ServerManager][1] ServerInfo (MuDevs) (55901) (20)(0)
+14:47:09 [ServerManager][2] AddServer (127.0.0.1)
+14:47:09 [ServerManager][2] ServerInfo (GameServerCS) (55919) (19)(0)
+14:59:45 [ServerManager][2] DelServer (127.0.0.1)
+19:13:25 [PMATCHING][CreateParty]Leader:FelnerDL TotalPartyCnt:1 - Success
+19:19:51 [ServerManager][2] AddServer (127.0.0.1)
+19:19:51 [ServerManager][2] ServerInfo (GameServerCS) (55919) (19)(0)
+19:20:00 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+19:20:01 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+19:20:28 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+19:20:31 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+19:20:41 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+19:20:52 [ServerManager][2] DelServer (127.0.0.1)
+19:21:35 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+19:22:01 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+19:25:32 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+19:37:41 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+19:41:21 [PMATCHING][CreateParty]Leader:DDLLTeste TotalPartyCnt:2 - Success
+19:42:24 [PMATCHING][AddPartyMember]Leader:DDLLTeste, Member:ASMTeste, MemberCnt:2
+19:47:18 [PMATCHING][AddPartyMember]Leader:DDLLTeste, Member:EETeste, MemberCnt:3
+19:47:41 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+19:48:02 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+19:49:30 [ServerManager][2] AddServer (127.0.0.1)
+19:49:30 [ServerManager][2] ServerInfo (GameServerCS) (55919) (19)(0)
+19:51:05 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+19:51:06 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+19:51:51 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+19:51:52 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+20:03:07 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+20:03:08 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+20:03:21 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:EETeste
+20:03:22 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:EETeste
+20:03:28 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+20:03:28 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+20:14:20 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+20:14:21 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+20:14:22 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:EETeste
+20:14:24 [ServerManager][0] DelServer (127.0.0.1)
+20:15:36 [SocketManager] Server started at port [55981]
+20:15:36 [PMATCHING][CreatePartyDirectly]Leader:FelnerDL TotalPartyCnt:1 - Success
+20:15:36 [PMATCHING][CreatePartyDirectly]Leader:DDLLTeste TotalPartyCnt:2 - Success
+20:15:36 [PMATCHING][AddPartyMemberDirectly]Leader:DDLLTeste, Member:ASMTeste, MemberCnt:2
+20:15:36 [PMATCHING][AddPartyMemberDirectly]Leader:DDLLTeste, Member:EETeste, MemberCnt:3
+20:15:40 [ServerManager][0] AddServer (127.0.0.1)
+20:15:40 [ServerManager][0] ServerInfo (ChatServer) (55906) (65533)(0)
+20:16:01 [ServerManager][1] AddServer (127.0.0.1)
+20:16:01 [ServerManager][1] ServerInfo (MuDevs) (55901) (20)(0)
+20:16:06 [ServerManager][2] AddServer (127.0.0.1)
+20:16:06 [ServerManager][2] ServerInfo (GameServerCS) (55919) (19)(0)
+20:17:54 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+20:22:18 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:EETeste
+20:22:19 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+20:48:22 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+20:48:23 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+20:48:34 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:EETeste
+20:48:34 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:EETeste
+20:48:54 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+20:48:55 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+20:49:08 [ServerManager][2] DelServer (127.0.0.1)
+20:49:26 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+20:53:55 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+20:54:20 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+20:55:10 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:EETeste
+20:55:12 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+20:56:15 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+20:57:39 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:EETeste
+20:57:59 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+20:58:11 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+20:58:14 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+20:58:54 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+20:58:57 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+21:00:23 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+21:01:34 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+21:01:44 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+21:01:49 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+21:02:16 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+21:02:19 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+21:02:54 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+21:03:18 [ServerManager][2] AddServer (127.0.0.1)
+21:03:18 [ServerManager][2] ServerInfo (GameServerCS) (55919) (19)(0)
+21:04:15 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+21:04:24 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+21:04:31 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+21:04:37 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+21:04:38 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+21:05:23 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:EETeste
+21:05:25 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+21:06:15 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+21:06:24 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:EETeste
+21:06:30 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:EETeste
+21:06:31 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:EETeste
+21:06:35 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+21:06:35 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+21:07:14 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+21:07:14 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:EETeste
+21:07:14 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+21:07:14 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+21:07:14 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:EETeste
+21:07:14 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+21:13:49 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+21:13:49 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+21:14:02 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:EETeste
+21:14:03 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:EETeste
+21:14:08 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+21:14:08 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+21:14:51 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:EETeste
+21:14:51 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:EETeste
+21:14:55 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+21:14:55 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+21:14:59 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+21:14:59 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+21:15:17 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+21:15:18 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+21:15:29 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+21:15:29 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+21:15:32 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:EETeste
+21:15:33 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:EETeste
+21:16:32 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+21:16:32 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:EETeste
+21:16:33 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:ASMTeste

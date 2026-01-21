@@ -1,0 +1,6 @@
+15:59:47 [LuckyItemCreateMix][Success][admin2][dasdas] - (ChaosSuccessRate: 0, ChaosMoney: 0)
+15:59:47 [LuckyItemCreateMix][Success][admin2][dasdas] - (ChaosSuccessRate: 0, ChaosMoney: 0)
+15:59:48 [LuckyItemCreateMix][Success][admin2][dasdas] - (ChaosSuccessRate: 0, ChaosMoney: 0)
+15:59:48 [LuckyItemCreateMix][Success][admin2][dasdas] - (ChaosSuccessRate: 0, ChaosMoney: 0)
+15:59:49 [LuckyItemCreateMix][Success][admin2][dasdas] - (ChaosSuccessRate: 0, ChaosMoney: 0)
+19:51:03 [MasteryItemMix][Success][admin2][ADMIN] - (ChaosSuccessRate: 100, ChaosMoney: 0)

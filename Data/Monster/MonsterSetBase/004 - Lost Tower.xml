@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC>
+		<Config Class="605" Range="3" Element="0" Direction="-1" PositionX="202" PositionY="75"/> <!-- "Mining Area (Small)" -->
+		<Config Class="605" Range="3" Element="0" Direction="-1" PositionX="206" PositionY="80"/> <!-- "Mining Area (Small)" -->
+		<Config Class="605" Range="3" Element="0" Direction="-1" PositionX="211" PositionY="80"/> <!-- "Mining Area (Small)" -->
+		<Config Class="606" Range="3" Element="0" Direction="-1" PositionX="212" PositionY="76"/> <!-- "Mining Area (Medium)" -->
+		<Config Class="606" Range="3" Element="0" Direction="-1" PositionX="208" PositionY="72"/> <!-- "Mining Area (Medium)" -->
+		<Config Class="607" Range="3" Element="0" Direction="-1" PositionX="207" PositionY="76"/> <!-- "Mining Area (Large)" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="5" PositionY="175"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="6" PositionY="175"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="4" PositionY="175"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="15" PositionY="172"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="15" PositionY="173"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="15" PositionY="174"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="14" PositionY="207"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="4" PositionY="194"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="5" PositionY="194"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="6" PositionY="194"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="14" PositionY="208"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="5" PositionY="237"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="6" PositionY="237"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="7" PositionY="237"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="26" PositionY="104"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="26" PositionY="103"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="26" PositionY="102"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="26" PositionY="101"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="30" PositionY="101"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="30" PositionY="100"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="30" PositionY="99"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="29" PositionY="125"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="28" PositionY="125"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="27" PositionY="125"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="26" PositionY="125"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="27" PositionY="128"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="27" PositionY="129"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="27" PositionY="130"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="21" PositionY="243"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="22" PositionY="243"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="23" PositionY="243"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="45" PositionY="110"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="45" PositionY="110"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="5" PositionX="45" PositionY="110"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="5" PositionX="45" PositionY="109"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="5" PositionX="45" PositionY="108"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="5" PositionX="38" PositionY="110"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="5" PositionX="38" PositionY="109"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="5" PositionX="38" PositionY="108"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="35" PositionY="125"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="34" PositionY="125"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="33" PositionY="125"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="36" PositionY="125"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="37" PositionY="119"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="37" PositionY="120"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="34" PositionY="128"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="34" PositionY="129"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="34" PositionY="130"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="47" PositionY="131"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="47" PositionY="132"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="41" PositionY="132"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="41" PositionY="133"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="36" PositionY="133"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="36" PositionY="134"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="46" PositionY="169"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="46" PositionY="170"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="46" PositionY="171"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="46" PositionY="172"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="42" PositionY="245"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="42" PositionY="246"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="52" PositionY="114"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="53" PositionY="114"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="54" PositionY="114"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="53" PositionY="178"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="54" PositionY="178"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="52" PositionY="178"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="51" PositionY="198"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="51" PositionY="199"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="51" PositionY="200"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="51" PositionY="201"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="85" PositionY="120"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="86" PositionY="120"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="84" PositionY="120"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="93" PositionY="131"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="93" PositionY="130"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="93" PositionY="132"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="82" PositionY="175"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="83" PositionY="175"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="84" PositionY="175"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="85" PositionY="175"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="82" PositionY="184"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="83" PositionY="184"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="84" PositionY="184"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="82" PositionY="201"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="83" PositionY="201"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="84" PositionY="201"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="93" PositionY="243"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="93" PositionY="244"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="93" PositionY="245"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="93" PositionY="246"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="100" PositionY="185"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="101" PositionY="185"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="102" PositionY="185"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="103" PositionY="185"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="98" PositionY="225"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="99" PositionY="225"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="100" PositionY="225"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="101" PositionY="225"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="111" PositionY="227"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="110" PositionY="227"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="107" PositionY="242"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="107" PositionY="243"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="107" PositionY="244"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="126" PositionY="104"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="126" PositionY="105"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="126" PositionY="106"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="126" PositionY="107"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="126" PositionY="115"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="127" PositionY="115"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="125" PositionY="115"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="124" PositionY="135"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="124" PositionY="134"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="124" PositionY="133"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="124" PositionY="132"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="121" PositionY="208"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="122" PositionY="208"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="120" PositionY="208"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="112" PositionY="227"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="113" PositionY="227"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="132" PositionY="126"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="133" PositionY="126"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="134" PositionY="126"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="132" PositionY="178"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="133" PositionY="178"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="128" PositionY="221"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="129" PositionY="221"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="130" PositionY="221"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="202" PositionY="45"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="202" PositionY="46"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="202" PositionY="47"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="196" PositionY="62"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="198" PositionY="62"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="197" PositionY="62"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="199" PositionY="62"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="196" PositionY="58"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="196" PositionY="57"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="196" PositionY="56"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="202" PositionY="48"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="219" PositionY="234"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="219" PositionY="235"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="219" PositionY="236"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="219" PositionY="237"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="226" PositionY="115"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="226" PositionY="116"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="3" PositionX="226" PositionY="117"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="226" PositionY="233"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="227" PositionY="233"/> <!-- "Meteorite" -->
+		<Config Class="103" Range="0" Element="0" Direction="1" PositionX="228" PositionY="233"/> <!-- "Meteorite" -->
+	</NPC>
+	<SPOT>
+		<Config Class="36" Range="5" Element="0" Direction="0" BeginPosX="193" BeginPosY="112" EndPosX="202" EndPosY="104" Quantity="6" PositionX="193" PositionY="112"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" BeginPosX="192" BeginPosY="135" EndPosX="201" EndPosY="127" Quantity="6" PositionX="192" PositionY="135"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" BeginPosX="190" BeginPosY="46" EndPosX="198" EndPosY="41" Quantity="5" PositionX="190" PositionY="46"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" BeginPosX="189" BeginPosY="28" EndPosX="197" EndPosY="23" Quantity="5" PositionX="189" PositionY="28"/> <!-- "Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" BeginPosX="188" BeginPosY="185" EndPosX="198" EndPosY="175" Quantity="5" PositionX="188" PositionY="185"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" BeginPosX="232" BeginPosY="217" EndPosX="242" EndPosY="207" Quantity="5" PositionX="232" PositionY="217"/> <!-- "Poison Shadow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" BeginPosX="107" BeginPosY="167" EndPosX="97" EndPosY="176" Quantity="4" PositionX="107" PositionY="167"/> <!-- "Death Cow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" BeginPosX="104" BeginPosY="182" EndPosX="96" EndPosY="190" Quantity="4" PositionX="104" PositionY="182"/> <!-- "Death Cow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" BeginPosX="105" BeginPosY="239" EndPosX="95" EndPosY="246" Quantity="4" PositionX="105" PositionY="239"/> <!-- "Death Cow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" BeginPosX="135" BeginPosY="165" EndPosX="127" EndPosY="171" Quantity="4" PositionX="135" PositionY="165"/> <!-- "Death Cow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" BeginPosX="131" BeginPosY="240" EndPosX="121" EndPosY="249" Quantity="4" PositionX="131" PositionY="240"/> <!-- "Death Cow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" BeginPosX="84" BeginPosY="119" EndPosX="92" EndPosY="112" Quantity="5" PositionX="84" PositionY="119"/> <!-- "Death Cow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" BeginPosX="94" BeginPosY="137" EndPosX="102" EndPosY="130" Quantity="5" PositionX="94" PositionY="137"/> <!-- "Death Cow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" BeginPosX="115" BeginPosY="136" EndPosX="123" EndPosY="129" Quantity="5" PositionX="115" PositionY="136"/> <!-- "Death Cow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" BeginPosX="127" BeginPosY="107" EndPosX="135" EndPosY="100" Quantity="5" PositionX="127" PositionY="107"/> <!-- "Death Cow" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" BeginPosX="43" BeginPosY="174" EndPosX="49" EndPosY="168" Quantity="4" PositionX="43" PositionY="174"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" BeginPosX="28" BeginPosY="174" EndPosX="33" EndPosY="168" Quantity="4" PositionX="28" PositionY="174"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" BeginPosX="7" BeginPosY="178" EndPosX="12" EndPosY="172" Quantity="4" PositionX="7" PositionY="178"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" BeginPosX="50" BeginPosY="196" EndPosX="55" EndPosY="190" Quantity="4" PositionX="50" PositionY="196"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" BeginPosX="50" BeginPosY="238" EndPosX="55" EndPosY="232" Quantity="4" PositionX="50" PositionY="238"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" BeginPosX="6" BeginPosY="238" EndPosX="11" EndPosY="232" Quantity="4" PositionX="6" PositionY="238"/> <!-- "Death Knight" -->
+	</SPOT>
+	<MONSTER>
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="203" PositionY="57"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="193" PositionY="40"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="189" PositionY="45"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="192" PositionY="20"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="197" PositionY="27"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="218" PositionY="33"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="218" PositionY="57"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="227" PositionY="80"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="227" PositionY="60"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="227" PositionY="34"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="219" PositionY="15"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="214" PositionY="22"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="207" PositionY="41"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="165" PositionY="101"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="164" PositionY="53"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="244" PositionY="111"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="226" PositionY="127"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="244" PositionY="66"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="245" PositionY="25"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="222" PositionY="8"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="235" PositionY="135"/> <!-- "Poison Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="210" PositionY="91"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="210" PositionY="110"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="210" PositionY="108"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="195" PositionY="93"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="211" PositionY="64"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="191" PositionY="63"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="218" PositionY="22"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="218" PositionY="37"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="219" PositionY="48"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="226" PositionY="31"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="215" PositionY="15"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="194" PositionY="14"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="219" PositionY="135"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="218" PositionY="126"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="164" PositionY="108"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="171" PositionY="127"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="165" PositionY="87"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="164" PositionY="39"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="164" PositionY="72"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="245" PositionY="97"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="245" PositionY="135"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="243" PositionY="12"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="245" PositionY="96"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="219" PositionY="109"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="226" PositionY="86"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="219" PositionY="79"/> <!-- "Shadow" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="200" PositionY="183"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="191" PositionY="174"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="186" PositionY="203"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="178" PositionY="231"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="171" PositionY="206"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="165" PositionY="245"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="208" PositionY="247"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="238" PositionY="241"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="238" PositionY="218"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="237" PositionY="206"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="246" PositionY="201"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="237" PositionY="174"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="219" PositionY="196"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="172" PositionY="178"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="203" PositionY="219"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="244" PositionY="167"/> <!-- "Cursed Wizard" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="207" PositionY="209"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="246" PositionY="247"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="213" PositionY="246"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="181" PositionY="227"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="168" PositionY="203"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="177" PositionY="189"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="229" PositionY="184"/> <!-- "Poison Shadow" -->
+		<Config Class="39" Range="5" Element="0" Direction="0" Quantity="1" PositionX="211" PositionY="165"/> <!-- "Poison Shadow" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="104" PositionY="190"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="108" PositionY="172"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="95" PositionY="167"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="87" PositionY="177"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="84" PositionY="206"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="89" PositionY="223"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="83" PositionY="237"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="105" PositionY="248"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="99" PositionY="248"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="132" PositionY="242"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="128" PositionY="240"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="112" PositionY="215"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="114" PositionY="195"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="125" PositionY="166"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="133" PositionY="173"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="124" PositionY="185"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="132" PositionY="216"/> <!-- "Cursed Wizard" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" Quantity="1" PositionX="84" PositionY="193"/> <!-- "Death Cow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" Quantity="1" PositionX="90" PositionY="207"/> <!-- "Death Cow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" Quantity="1" PositionX="81" PositionY="224"/> <!-- "Death Cow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" Quantity="1" PositionX="89" PositionY="236"/> <!-- "Death Cow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" Quantity="1" PositionX="120" PositionY="230"/> <!-- "Death Cow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" Quantity="1" PositionX="130" PositionY="228"/> <!-- "Death Cow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" Quantity="1" PositionX="134" PositionY="217"/> <!-- "Death Cow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" Quantity="1" PositionX="132" PositionY="200"/> <!-- "Death Cow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" Quantity="1" PositionX="112" PositionY="184"/> <!-- "Death Cow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" Quantity="1" PositionX="116" PositionY="196"/> <!-- "Death Cow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" Quantity="1" PositionX="126" PositionY="186"/> <!-- "Death Cow" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="95" PositionY="112"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="83" PositionY="115"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="90" PositionY="134"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="102" PositionY="138"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="125" PositionY="131"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="114" PositionY="134"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="124" PositionY="101"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="133" PositionY="109"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="115" PositionY="113"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="102" PositionY="88"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="133" PositionY="87"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="86" PositionY="103"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="106" PositionY="105"/> <!-- "Devil" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="164" PositionY="4"/> <!-- "Shadow" -->
+		<Config Class="36" Range="5" Element="0" Direction="0" Quantity="1" PositionX="165" PositionY="9"/> <!-- "Shadow" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="91" PositionY="27"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="97" PositionY="26"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="126" PositionY="22"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="132" PositionY="23"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="126" PositionY="7"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="111" PositionY="17"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="94" PositionY="54"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="101" PositionY="58"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="134" PositionY="51"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="117" PositionY="41"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="83" PositionY="41"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="83" PositionY="10"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="129" PositionY="38"/> <!-- "Devil" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="111" PositionY="33"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="98" PositionY="41"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="85" PositionY="55"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="124" PositionY="57"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="133" PositionY="50"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="129" PositionY="37"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="127" PositionY="7"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="111" PositionY="15"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="84" PositionY="8"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="83" PositionY="39"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="100" PositionY="7"/> <!-- "Death Knight" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="52" PositionY="18"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="47" PositionY="12"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="55" PositionY="38"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="54" PositionY="25"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="28" PositionY="13"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="29" PositionY="27"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="21" PositionY="55"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="26" PositionY="49"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="12" PositionY="8"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="8" PositionY="27"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="30" PositionY="39"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="46" PositionY="51"/> <!-- "Devil" -->
+		<Config Class="35" Range="5" Element="0" Direction="0" Quantity="1" PositionX="52" PositionY="16"/> <!-- "Death Gorgon" -->
+		<Config Class="35" Range="5" Element="0" Direction="0" Quantity="1" PositionX="30" PositionY="12"/> <!-- "Death Gorgon" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="37" PositionY="42"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="13" PositionY="50"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="8" PositionY="41"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="21" PositionY="33"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="10" PositionY="25"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="15" PositionY="12"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="38" PositionY="26"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="46" PositionY="47"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="53" PositionY="54"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="36" PositionY="58"/> <!-- "Death Knight" -->
+		<Config Class="35" Range="5" Element="0" Direction="0" Quantity="1" PositionX="54" PositionY="97"/> <!-- "Death Gorgon" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="35" PositionY="86"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="55" PositionY="89"/> <!-- "Devil" -->
+		<Config Class="35" Range="5" Element="0" Direction="0" Quantity="1" PositionX="29" PositionY="104"/> <!-- "Death Gorgon" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="33" PositionY="107"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="28" PositionY="102"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="9" PositionY="104"/> <!-- "Devil" -->
+		<Config Class="35" Range="5" Element="0" Direction="0" Quantity="1" PositionX="54" PositionY="120"/> <!-- "Death Gorgon" -->
+		<Config Class="35" Range="5" Element="0" Direction="0" Quantity="1" PositionX="13" PositionY="121"/> <!-- "Death Gorgon" -->
+		<Config Class="35" Range="5" Element="0" Direction="0" Quantity="1" PositionX="48" PositionY="137"/> <!-- "Death Gorgon" -->
+		<Config Class="35" Range="5" Element="0" Direction="0" Quantity="1" PositionX="49" PositionY="175"/> <!-- "Death Gorgon" -->
+		<Config Class="35" Range="5" Element="0" Direction="0" Quantity="1" PositionX="54" PositionY="199"/> <!-- "Death Gorgon" -->
+		<Config Class="35" Range="5" Element="0" Direction="0" Quantity="1" PositionX="25" PositionY="168"/> <!-- "Death Gorgon" -->
+		<Config Class="35" Range="5" Element="0" Direction="0" Quantity="1" PositionX="5" PositionY="178"/> <!-- "Death Gorgon" -->
+		<Config Class="35" Range="5" Element="0" Direction="0" Quantity="1" PositionX="12" PositionY="233"/> <!-- "Death Gorgon" -->
+		<Config Class="35" Range="5" Element="0" Direction="0" Quantity="1" PositionX="56" PositionY="237"/> <!-- "Death Gorgon" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="23" PositionY="199"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="37" PositionY="191"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="10" PositionY="190"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="39" PositionY="212"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="24" PositionY="224"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="34" PositionY="240"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="53" PositionY="209"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="9" PositionY="216"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="19" PositionY="248"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="44" PositionY="249"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="55" PositionY="27"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="53" PositionY="26"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="55" PositionY="26"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="56" PositionY="24"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="49" PositionY="16"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="50" PositionY="18"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="48" PositionY="18"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="29" PositionY="16"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="31" PositionY="14"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="33" PositionY="17"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="31" PositionY="17"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="21" PositionY="50"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="23" PositionY="52"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="24" PositionY="47"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="129" PositionY="23"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="130" PositionY="21"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="129" PositionY="26"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="98" PositionY="53"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="97" PositionY="57"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="100" PositionY="55"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="94" PositionY="28"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="92" PositionY="25"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="94" PositionY="29"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="54" PositionY="92"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="56" PositionY="94"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="56" PositionY="92"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="51" PositionY="117"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="54" PositionY="116"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="55" PositionY="118"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="53" PositionY="118"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="10" PositionY="108"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="5" PositionY="107"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="11" PositionY="105"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="17" PositionY="120"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="17" PositionY="125"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="21" PositionY="120"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="43" PositionY="138"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="44" PositionY="136"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="45" PositionY="141"/> <!-- "Death Knight" -->
+		<Config Class="40" Range="5" Element="0" Direction="0" Quantity="1" PositionX="45" PositionY="138"/> <!-- "Death Knight" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="209" PositionY="243"/> <!-- "Cursed Wizard" -->
+		<Config Class="34" Range="5" Element="0" Direction="0" Quantity="1" PositionX="212" PositionY="244"/> <!-- "Cursed Wizard" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" Quantity="1" PositionX="121" PositionY="234"/> <!-- "Death Cow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" Quantity="1" PositionX="122" PositionY="230"/> <!-- "Death Cow" -->
+		<Config Class="41" Range="5" Element="0" Direction="0" Quantity="1" PositionX="118" PositionY="232"/> <!-- "Death Cow" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="109" PositionY="108"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="118" PositionY="109"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="116" PositionY="107"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="107" PositionY="112"/> <!-- "Devil" -->
+		<Config Class="37" Range="5" Element="0" Direction="0" Quantity="1" PositionX="120" PositionY="106"/> <!-- "Devil" -->
+		<Config Class="35" Range="5" Element="0" Direction="0" Quantity="1" PositionX="38" PositionY="30"/> <!-- "Death Gorgon" -->
+		<Config Class="35" Range="5" Element="0" Direction="0" Quantity="1" PositionX="42" PositionY="25"/> <!-- "Death Gorgon" -->
+	</MONSTER>
+	<EVENT/>
+</MonsterSetBase>

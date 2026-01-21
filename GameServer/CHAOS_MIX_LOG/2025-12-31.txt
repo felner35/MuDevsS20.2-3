@@ -1,0 +1,5 @@
+21:40:56 [LuckyItemCreateMix][Success][admin][Testete] - (ChaosSuccessRate: 0, ChaosMoney: 0)
+21:40:58 [LuckyItemCreateMix][Success][admin][Testete] - (ChaosSuccessRate: 0, ChaosMoney: 0)
+21:41:00 [LuckyItemCreateMix][Success][admin][Testete] - (ChaosSuccessRate: 0, ChaosMoney: 0)
+21:41:02 [LuckyItemCreateMix][Success][admin][Testete] - (ChaosSuccessRate: 0, ChaosMoney: 0)
+21:41:04 [LuckyItemCreateMix][Success][admin][Testete] - (ChaosSuccessRate: 0, ChaosMoney: 0)

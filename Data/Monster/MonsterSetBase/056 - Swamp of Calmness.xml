@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC>
+		<Config Class="605" Range="5" Element="0" Direction="-1" PositionX="139" PositionY="113"/> <!-- "Mining Area (Small)" -->
+		<Config Class="605" Range="5" Element="0" Direction="-1" PositionX="145" PositionY="109"/> <!-- "Mining Area (Small)" -->
+		<Config Class="605" Range="5" Element="0" Direction="-1" PositionX="143" PositionY="99"/> <!-- "Mining Area (Small)" -->
+		<Config Class="605" Range="5" Element="0" Direction="-1" PositionX="135" PositionY="100"/> <!-- "Mining Area (Small)" -->
+		<Config Class="605" Range="5" Element="0" Direction="-1" PositionX="130" PositionY="111"/> <!-- "Mining Area (Small)" -->
+		<Config Class="606" Range="5" Element="0" Direction="-1" PositionX="134" PositionY="105"/> <!-- "Mining Area (Medium)" -->
+		<Config Class="606" Range="5" Element="0" Direction="-1" PositionX="142" PositionY="105"/> <!-- "Mining Area (Medium)" -->
+		<Config Class="606" Range="5" Element="0" Direction="-1" PositionX="138" PositionY="109"/> <!-- "Mining Area (Medium)" -->
+		<Config Class="606" Range="5" Element="0" Direction="-1" PositionX="137" PositionY="101"/> <!-- "Mining Area (Medium)" -->
+		<Config Class="607" Range="5" Element="0" Direction="-1" PositionX="141" PositionY="105"/> <!-- "Mining Area (Large)" -->
+		<Config Class="607" Range="5" Element="0" Direction="-1" PositionX="145" PositionY="119"/> <!-- "Mining Area (Large)" -->
+		<Config Class="607" Range="5" Element="0" Direction="-1" PositionX="142" PositionY="109"/> <!-- "Mining Area (Large)" -->
+	</NPC>
+	<SPOT/>
+	<MONSTER>
+		<Config Class="559" Range="5" Element="0" Direction="0" Quantity="1" PositionX="190" PositionY="109"/> <!-- "Shadow Master" -->
+		<Config Class="559" Range="5" Element="0" Direction="0" Quantity="1" PositionX="185" PositionY="123"/> <!-- "Shadow Master" -->
+		<Config Class="559" Range="5" Element="0" Direction="0" Quantity="1" PositionX="181" PositionY="123"/> <!-- "Shadow Master" -->
+		<Config Class="559" Range="5" Element="0" Direction="0" Quantity="1" PositionX="175" PositionY="142"/> <!-- "Shadow Master" -->
+		<Config Class="559" Range="5" Element="0" Direction="0" Quantity="1" PositionX="179" PositionY="142"/> <!-- "Shadow Master" -->
+		<Config Class="557" Range="5" Element="0" Direction="0" Quantity="1" PositionX="218" PositionY="142"/> <!-- "Sapi Queen" -->
+		<Config Class="557" Range="5" Element="0" Direction="0" Quantity="1" PositionX="220" PositionY="141"/> <!-- "Sapi Queen" -->
+		<Config Class="442" Range="5" Element="0" Direction="0" Quantity="1" PositionX="236" PositionY="198"/> <!-- "Sapi-Duo" -->
+		<Config Class="442" Range="5" Element="0" Direction="0" Quantity="1" PositionX="235" PositionY="201"/> <!-- "Sapi-Duo" -->
+		<Config Class="442" Range="5" Element="0" Direction="0" Quantity="1" PositionX="223" PositionY="216"/> <!-- "Sapi-Duo" -->
+		<Config Class="447" Range="5" Element="0" Direction="0" Quantity="1" PositionX="176" PositionY="218"/> <!-- "Thunder Napin" -->
+		<Config Class="447" Range="5" Element="0" Direction="0" Quantity="1" PositionX="175" PositionY="217"/> <!-- "Thunder Napin" -->
+		<Config Class="447" Range="5" Element="0" Direction="0" Quantity="1" PositionX="177" PositionY="220"/> <!-- "Thunder Napin" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="211" PositionY="234"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="195" PositionY="237"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="197" PositionY="222"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="189" PositionY="191"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="190" PositionY="190"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="216" PositionY="180"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="241" PositionY="188"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="226" PositionY="186"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="228" PositionY="171"/> <!-- "Sapi-Unus" -->
+		<Config Class="559" Range="5" Element="0" Direction="0" Quantity="1" PositionX="134" PositionY="32"/> <!-- "Shadow Master" -->
+		<Config Class="559" Range="5" Element="0" Direction="0" Quantity="1" PositionX="155" PositionY="16"/> <!-- "Shadow Master" -->
+		<Config Class="557" Range="5" Element="0" Direction="0" Quantity="1" PositionX="156" PositionY="15"/> <!-- "Sapi Queen" -->
+		<Config Class="557" Range="5" Element="0" Direction="0" Quantity="1" PositionX="168" PositionY="26"/> <!-- "Sapi Queen" -->
+		<Config Class="557" Range="5" Element="0" Direction="0" Quantity="1" PositionX="154" PositionY="41"/> <!-- "Sapi Queen" -->
+		<Config Class="559" Range="5" Element="0" Direction="0" Quantity="1" PositionX="153" PositionY="41"/> <!-- "Shadow Master" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="234" PositionY="13"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="236" PositionY="11"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="228" PositionY="25"/> <!-- "Shadow Knight" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="225" PositionY="25"/> <!-- "Shadow Pawn" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="205" PositionY="32"/> <!-- "Shadow Knight" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="205" PositionY="30"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="236" PositionY="65"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="240" PositionY="86"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="218" PositionY="85"/> <!-- "Shadow Pawn" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="235" PositionY="67"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="237" PositionY="87"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="222" PositionY="84"/> <!-- "Shadow Knight" -->
+		<Config Class="443" Range="5" Element="0" Direction="0" Quantity="1" PositionX="58" PositionY="16"/> <!-- "Sapi-Tres" -->
+		<Config Class="443" Range="5" Element="0" Direction="0" Quantity="1" PositionX="56" PositionY="18"/> <!-- "Sapi-Tres" -->
+		<Config Class="443" Range="5" Element="0" Direction="0" Quantity="1" PositionX="53" PositionY="16"/> <!-- "Sapi-Tres" -->
+		<Config Class="446" Range="5" Element="0" Direction="0" Quantity="1" PositionX="58" PositionY="20"/> <!-- "Shadow Look" -->
+		<Config Class="446" Range="5" Element="0" Direction="0" Quantity="1" PositionX="20" PositionY="11"/> <!-- "Shadow Look" -->
+		<Config Class="446" Range="5" Element="0" Direction="0" Quantity="1" PositionX="19" PositionY="10"/> <!-- "Shadow Look" -->
+		<Config Class="443" Range="5" Element="0" Direction="0" Quantity="1" PositionX="39" PositionY="46"/> <!-- "Sapi-Tres" -->
+		<Config Class="443" Range="5" Element="0" Direction="0" Quantity="1" PositionX="12" PositionY="47"/> <!-- "Sapi-Tres" -->
+		<Config Class="557" Range="5" Element="0" Direction="0" Quantity="1" PositionX="21" PositionY="126"/> <!-- "Sapi Queen" -->
+		<Config Class="557" Range="5" Element="0" Direction="0" Quantity="1" PositionX="41" PositionY="114"/> <!-- "Sapi Queen" -->
+		<Config Class="559" Range="5" Element="0" Direction="0" Quantity="1" PositionX="42" PositionY="116"/> <!-- "Shadow Master" -->
+		<Config Class="557" Range="5" Element="0" Direction="0" Quantity="1" PositionX="55" PositionY="105"/> <!-- "Sapi Queen" -->
+		<Config Class="557" Range="5" Element="0" Direction="0" Quantity="1" PositionX="57" PositionY="105"/> <!-- "Sapi Queen" -->
+		<Config Class="449" Range="5" Element="0" Direction="0" Quantity="1" PositionX="27" PositionY="182"/> <!-- "Blaze Napin" -->
+		<Config Class="449" Range="5" Element="0" Direction="0" Quantity="1" PositionX="33" PositionY="231"/> <!-- "Blaze Napin" -->
+		<Config Class="448" Range="5" Element="0" Direction="0" Quantity="1" PositionX="85" PositionY="221"/> <!-- "Ghost Napin" -->
+		<Config Class="448" Range="5" Element="0" Direction="0" Quantity="1" PositionX="86" PositionY="218"/> <!-- "Ghost Napin" -->
+		<Config Class="449" Range="5" Element="0" Direction="0" Quantity="1" PositionX="87" PositionY="220"/> <!-- "Blaze Napin" -->
+		<Config Class="449" Range="5" Element="0" Direction="0" Quantity="1" PositionX="84" PositionY="220"/> <!-- "Blaze Napin" -->
+		<Config Class="557" Range="5" Element="0" Direction="0" Quantity="1" PositionX="110" PositionY="229"/> <!-- "Sapi Queen" -->
+		<Config Class="449" Range="5" Element="0" Direction="0" Quantity="1" PositionX="103" PositionY="167"/> <!-- "Blaze Napin" -->
+		<Config Class="557" Range="5" Element="0" Direction="0" Quantity="1" PositionX="131" PositionY="171"/> <!-- "Sapi Queen" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="131" PositionY="163"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="134" PositionY="212"/> <!-- "Ice Napin" -->
+		<Config Class="557" Range="5" Element="0" Direction="0" Quantity="1" PositionX="132" PositionY="225"/> <!-- "Sapi Queen" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="54" PositionY="19"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="55" PositionY="20"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="55" PositionY="16"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="38" PositionY="49"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="40" PositionY="48"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="41" PositionY="47"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="41" PositionY="45"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="10" PositionY="45"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="12" PositionY="45"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="14" PositionY="46"/> <!-- "Shadow Knight" -->
+		<Config Class="443" Range="5" Element="0" Direction="0" Quantity="1" PositionX="18" PositionY="12"/> <!-- "Sapi-Tres" -->
+		<Config Class="443" Range="5" Element="0" Direction="0" Quantity="1" PositionX="16" PositionY="10"/> <!-- "Sapi-Tres" -->
+		<Config Class="443" Range="5" Element="0" Direction="0" Quantity="1" PositionX="22" PositionY="10"/> <!-- "Sapi-Tres" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="21" PositionY="125"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="22" PositionY="126"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="19" PositionY="126"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="21" PositionY="128"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="22" PositionY="127"/> <!-- "Ice Napin" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="40" PositionY="116"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="38" PositionY="114"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="40" PositionY="113"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="42" PositionY="114"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="43" PositionY="115"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="53" PositionY="105"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="54" PositionY="103"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="56" PositionY="103"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="58" PositionY="104"/> <!-- "Shadow Knight" -->
+		<Config Class="445" Range="5" Element="0" Direction="0" Quantity="1" PositionX="56" PositionY="107"/> <!-- "Shadow Knight" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="133" PositionY="31"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="135" PositionY="32"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="134" PositionY="30"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="136" PositionY="31"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="132" PositionY="33"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="156" PositionY="17"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="154" PositionY="14"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="156" PositionY="13"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="158" PositionY="15"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="153" PositionY="16"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="150" PositionY="41"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="152" PositionY="38"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="154" PositionY="39"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="156" PositionY="41"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="153" PositionY="43"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="168" PositionY="28"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="171" PositionY="27"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="169" PositionY="25"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="166" PositionY="25"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="166" PositionY="27"/> <!-- "Ice Napin" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="206" PositionY="31"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="207" PositionY="30"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="208" PositionY="31"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="206" PositionY="29"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="226" PositionY="27"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="229" PositionY="26"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="229" PositionY="24"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="236" PositionY="15"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="233" PositionY="10"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="235" PositionY="9"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="238" PositionY="12"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="232" PositionY="14"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="236" PositionY="69"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="232" PositionY="70"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="233" PositionY="67"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="239" PositionY="66"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="234" PositionY="89"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="235" PositionY="86"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="238" PositionY="85"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="239" PositionY="88"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="236" PositionY="90"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="220" PositionY="83"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="221" PositionY="86"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="216" PositionY="83"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="215" PositionY="86"/> <!-- "Shadow Pawn" -->
+		<Config Class="444" Range="5" Element="0" Direction="0" Quantity="1" PositionX="219" PositionY="89"/> <!-- "Shadow Pawn" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="195" PositionY="109"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="193" PositionY="111"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="192" PositionY="108"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="189" PositionY="111"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="195" PositionY="111"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="180" PositionY="125"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="177" PositionY="124"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="179" PositionY="121"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="182" PositionY="120"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="178" PositionY="144"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="182" PositionY="141"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="179" PositionY="139"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="174" PositionY="139"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="215" PositionY="141"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="217" PositionY="138"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="220" PositionY="139"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="219" PositionY="144"/> <!-- "Ice Napin" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="232" PositionY="203"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="235" PositionY="204"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="237" PositionY="201"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="232" PositionY="199"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="6" Element="0" Direction="0" Quantity="1" PositionX="229" PositionY="201"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="219" PositionY="214"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="222" PositionY="212"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="227" PositionY="215"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="223" PositionY="219"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="202" PositionY="201"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="204" PositionY="203"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="207" PositionY="202"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="208" PositionY="199"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="204" PositionY="197"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="174" PositionY="220"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="172" PositionY="218"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="174" PositionY="215"/> <!-- "Sapi-Unus" -->
+		<Config Class="441" Range="5" Element="0" Direction="0" Quantity="1" PositionX="178" PositionY="217"/> <!-- "Sapi-Unus" -->
+		<Config Class="447" Range="5" Element="0" Direction="0" Quantity="1" PositionX="235" PositionY="232"/> <!-- "Thunder Napin" -->
+		<Config Class="447" Range="5" Element="0" Direction="0" Quantity="1" PositionX="237" PositionY="236"/> <!-- "Thunder Napin" -->
+		<Config Class="447" Range="5" Element="0" Direction="0" Quantity="1" PositionX="239" PositionY="233"/> <!-- "Thunder Napin" -->
+		<Config Class="447" Range="5" Element="0" Direction="0" Quantity="1" PositionX="232" PositionY="234"/> <!-- "Thunder Napin" -->
+		<Config Class="447" Range="5" Element="0" Direction="0" Quantity="1" PositionX="234" PositionY="229"/> <!-- "Thunder Napin" -->
+		<Config Class="447" Range="5" Element="0" Direction="0" Quantity="1" PositionX="238" PositionY="230"/> <!-- "Thunder Napin" -->
+		<Config Class="559" Range="5" Element="0" Direction="0" Quantity="1" PositionX="131" PositionY="229"/> <!-- "Shadow Master" -->
+		<Config Class="559" Range="5" Element="0" Direction="0" Quantity="1" PositionX="135" PositionY="230"/> <!-- "Shadow Master" -->
+		<Config Class="559" Range="5" Element="0" Direction="0" Quantity="1" PositionX="138" PositionY="229"/> <!-- "Shadow Master" -->
+		<Config Class="559" Range="5" Element="0" Direction="0" Quantity="1" PositionX="137" PositionY="225"/> <!-- "Shadow Master" -->
+		<Config Class="559" Range="5" Element="0" Direction="0" Quantity="1" PositionX="135" PositionY="227"/> <!-- "Shadow Master" -->
+		<Config Class="559" Range="5" Element="0" Direction="0" Quantity="1" PositionX="134" PositionY="188"/> <!-- "Shadow Master" -->
+		<Config Class="559" Range="5" Element="0" Direction="0" Quantity="1" PositionX="136" PositionY="171"/> <!-- "Shadow Master" -->
+		<Config Class="559" Range="5" Element="0" Direction="0" Quantity="1" PositionX="136" PositionY="165"/> <!-- "Shadow Master" -->
+		<Config Class="559" Range="5" Element="0" Direction="0" Quantity="1" PositionX="129" PositionY="166"/> <!-- "Shadow Master" -->
+		<Config Class="559" Range="5" Element="0" Direction="0" Quantity="1" PositionX="134" PositionY="168"/> <!-- "Shadow Master" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="100" PositionY="168"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="102" PositionY="170"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="107" PositionY="168"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="103" PositionY="165"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="98" PositionY="163"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="103" PositionY="230"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="105" PositionY="225"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="109" PositionY="234"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="112" PositionY="226"/> <!-- "Ice Napin" -->
+		<Config Class="558" Range="5" Element="0" Direction="0" Quantity="1" PositionX="112" PositionY="231"/> <!-- "Ice Napin" -->
+		<Config Class="443" Range="5" Element="0" Direction="0" Quantity="1" PositionX="87" PositionY="223"/> <!-- "Sapi-Tres" -->
+		<Config Class="443" Range="5" Element="0" Direction="0" Quantity="1" PositionX="83" PositionY="217"/> <!-- "Sapi-Tres" -->
+		<Config Class="443" Range="5" Element="0" Direction="0" Quantity="1" PositionX="70" PositionY="173"/> <!-- "Sapi-Tres" -->
+		<Config Class="443" Range="5" Element="0" Direction="0" Quantity="1" PositionX="64" PositionY="177"/> <!-- "Sapi-Tres" -->
+		<Config Class="448" Range="5" Element="0" Direction="0" Quantity="1" PositionX="23" PositionY="182"/> <!-- "Ghost Napin" -->
+		<Config Class="448" Range="5" Element="0" Direction="0" Quantity="1" PositionX="27" PositionY="178"/> <!-- "Ghost Napin" -->
+		<Config Class="448" Range="5" Element="0" Direction="0" Quantity="1" PositionX="32" PositionY="181"/> <!-- "Ghost Napin" -->
+		<Config Class="448" Range="5" Element="0" Direction="0" Quantity="1" PositionX="27" PositionY="186"/> <!-- "Ghost Napin" -->
+		<Config Class="448" Range="5" Element="0" Direction="0" Quantity="1" PositionX="32" PositionY="185"/> <!-- "Ghost Napin" -->
+		<Config Class="448" Range="5" Element="0" Direction="0" Quantity="1" PositionX="28" PositionY="233"/> <!-- "Ghost Napin" -->
+		<Config Class="448" Range="5" Element="0" Direction="0" Quantity="1" PositionX="30" PositionY="228"/> <!-- "Ghost Napin" -->
+		<Config Class="448" Range="5" Element="0" Direction="0" Quantity="1" PositionX="37" PositionY="228"/> <!-- "Ghost Napin" -->
+		<Config Class="448" Range="5" Element="0" Direction="0" Quantity="1" PositionX="38" PositionY="234"/> <!-- "Ghost Napin" -->
+		<Config Class="448" Range="5" Element="0" Direction="0" Quantity="1" PositionX="33" PositionY="235"/> <!-- "Ghost Napin" -->
+		<Config Class="448" Range="5" Element="0" Direction="0" Quantity="1" PositionX="58" PositionY="238"/> <!-- "Ghost Napin" -->
+		<Config Class="448" Range="5" Element="0" Direction="0" Quantity="1" PositionX="66" PositionY="209"/> <!-- "Ghost Napin" -->
+		<Config Class="448" Range="5" Element="0" Direction="0" Quantity="1" PositionX="45" PositionY="209"/> <!-- "Ghost Napin" -->
+		<Config Class="448" Range="5" Element="0" Direction="0" Quantity="1" PositionX="10" PositionY="190"/> <!-- "Ghost Napin" -->
+		<Config Class="449" Range="5" Element="0" Direction="0" Quantity="1" PositionX="20" PositionY="208"/> <!-- "Blaze Napin" -->
+		<Config Class="449" Range="5" Element="0" Direction="0" Quantity="1" PositionX="23" PositionY="212"/> <!-- "Blaze Napin" -->
+		<Config Class="449" Range="5" Element="0" Direction="0" Quantity="1" PositionX="25" PositionY="207"/> <!-- "Blaze Napin" -->
+		<Config Class="449" Range="5" Element="0" Direction="0" Quantity="1" PositionX="21" PositionY="205"/> <!-- "Blaze Napin" -->
+		<Config Class="449" Range="5" Element="0" Direction="0" Quantity="1" PositionX="15" PositionY="208"/> <!-- "Blaze Napin" -->
+		<Config Class="449" Range="5" Element="0" Direction="0" Quantity="1" PositionX="18" PositionY="212"/> <!-- "Blaze Napin" -->
+	</MONSTER>
+	<EVENT/>
+</MonsterSetBase>

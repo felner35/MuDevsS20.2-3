@@ -1,0 +1,770 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    =     MUDevs Emulator Season 20.2-3 FREE                       =
+    =     www.mudevs.com                                           =
+    =                                                              =
+    =     Released: January 1, 2026                                =
+    =     Free for the MU Online community                         =
+    ================================================================
+-->
+<!--
+//==============================================================================================================================================//
+//	MuDevs.com                                                                                                                                  
+//	Season: S20.2-1                                                                                                                             
+//	Update: Apr/22/2025                                                                                                                         
+//	Editor: OMEGA    
+//==============================================================================================================================================//
+//	Info:
+//	OptionID 0  = Weapons
+//	OptionID 10 = Shield General
+//	OptionID 11 = Shield Elemental Elf
+//	OptionID 12 = Shield Elemental Grow Lancer
+//==============================================================================================================================================//
+//	OptionID 0: Increase Maximum Life by 4%
+//	OptionID 3: Reflect Damage by %d%%
+//	OptionID 4: Increase Defense Success Rate By 10%
+//	OptionID 5: Increase The Amount of Zen acquired for hunting Monster By 45%
+//	OptionID 6: Increase Maximum Life By 165
+//	OptionID 7: Increase Maximum Mana By 165
+//	OptionID 8: Damages Decrease by 45
+//	OptionID 10: %s increases by %.1f every 20Lv
+//	OptionID 11: Elemental Defense Enhancement Strengthening %d%%
+//	OptionID 12: Obsidian effect increases by %d
+-->
+<MasteryOptionRate>
+	<ItemInfo Section="0" Type="42" Name="Bloodangel Sword">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="0" Type="57" Name="Holyangel Sword">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="0" Type="44" Name="Bloodangel Magic Sword">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="0" Type="89" Name="Blood Angel Magic Two Hand Sword">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="0" Type="58" Name="Holyangel Magic Sword">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="0" Type="46" Name="Bloodangel Claws">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="0" Type="59" Name="Bloodangel Claws">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="0" Type="71" Name="Bloodangel Short Sword">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="0" Type="105" Name="Bloodangel Blade">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="2" Type="22" Name="Bloodangel Scepter">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="2" Type="32" Name="Bloodangel Runic Mace">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="3" Type="19" Name="Bloodangel Lance">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="3" Type="25" Name="Holyangel Lance">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="4" Type="28" Name="Bloodangel Bow">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="4" Type="34" Name="Bloodangel Quiver">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="4" Type="48" Name="Bloodangel Magic Gun">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="5" Type="41" Name="Bloodangel Staff">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="5" Type="43" Name="Bloodangel Stick">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="5" Type="57" Name="Book of Bloodangel">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="5" Type="73" Name="Blood Angel Magic Book">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="5" Type="86" Name="Blood Angel Orb">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="6" Type="44" Name="Bloodangel Shield">
+		<Option Option1="10" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="6" Type="34" Name="Bloodangel Elf Shield">
+		<Option Option1="10" Option2="11" Option3="3" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="3" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="3" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="3" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="7" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="7" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="7" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="7" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="4" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="4" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="4" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="4" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="5" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="5" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="5" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="5" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="3" Option4="6" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="3" Option4="6" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="3" Option4="6" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="11" Option3="3" Option4="6" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="6" Type="60" Name="Bloodangel Lancer Shield">
+		<Option Option1="10" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="12" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="12" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="12" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="12" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="6" Type="70" Name="Bloodangel Lord Shield">
+		<Option Option1="10" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<!-- S20.2-1 -->
+	<ItemInfo Section="6" Type="87" Name="Bloodangel Rune Wizard Shield">
+		<Option Option1="10" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="10" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<!-- S20.1-2 -->
+	<ItemInfo Section="5" Type="114" Name="BloodAngel Wand">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	<ItemInfo Section="5" Type="133" Name="BloodAngel Elixir">
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="6" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="7" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="4" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="5" Option3="-1" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="-1" OptionRate="80000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="1" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="2" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+		<Option Option1="0" Option2="3" Option3="6" Option4="-1" Option5="-1" Option6="-1" BonusOption="3" OptionRate="40000" LuckRate="500000" SkillRate="1000000" />
+	</ItemInfo>
+	
+</MasteryOptionRate>

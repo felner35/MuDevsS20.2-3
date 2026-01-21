@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC>
+		<Config Class="581" Range="0" Element="0" Direction="2" PositionX="29" PositionY="210"/> <!-- "Deruvish" -->
+		<Config Class="582" Range="0" Element="0" Direction="2" PositionX="38" PositionY="216"/> <!-- "Adniel" -->
+		<Config Class="583" Range="0" Element="0" Direction="2" PositionX="56" PositionY="202"/> <!-- "Jin" -->
+		<Config Class="240" Range="0" Element="0" Direction="3" PositionX="50" PositionY="184"/> <!-- "Safety Guardian" -->
+	</NPC>
+	<SPOT>
+		<Config Class="587" Range="8" Element="1" Direction="0" BeginPosX="124" BeginPosY="124" EndPosX="126" EndPosY="122" Quantity="1" PositionX="124" PositionY="124"/> <!-- "Elemental Beast" -->
+		<Config Class="587" Range="10" Element="0" Direction="0" BeginPosX="39" BeginPosY="113" EndPosX="39" EndPosY="113" Quantity="1" PositionX="39" PositionY="113"/> <!-- "Elemental Beast" -->
+		<Config Class="587" Range="8" Element="0" Direction="0" BeginPosX="39" BeginPosY="114" EndPosX="39" EndPosY="114" Quantity="1" PositionX="39" PositionY="114"/> <!-- "Elemental Beast" -->
+		<Config Class="587" Range="8" Element="0" Direction="0" BeginPosX="57" BeginPosY="136" EndPosX="57" EndPosY="136" Quantity="1" PositionX="57" PositionY="136"/> <!-- "Elemental Beast" -->
+	</SPOT>
+	<MONSTER>
+		<Config Class="586" Range="10" Element="1" Direction="0" Quantity="1" PositionX="127" PositionY="125"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="10" Element="1" Direction="0" Quantity="1" PositionX="123" PositionY="121"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="10" Element="1" Direction="0" Quantity="1" PositionX="125" PositionY="119"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="10" Element="1" Direction="0" Quantity="1" PositionX="128" PositionY="120"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="0" Element="1" Direction="0" Quantity="1" PositionX="123" PositionY="125"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="5" Element="3" Direction="0" Quantity="1" PositionX="157" PositionY="147"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="5" Element="5" Direction="0" Quantity="1" PositionX="158" PositionY="138"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="5" Element="2" Direction="0" Quantity="1" PositionX="160" PositionY="145"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="5" Element="2" Direction="0" Quantity="1" PositionX="158" PositionY="142"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="5" Element="1" Direction="0" Quantity="1" PositionX="154" PositionY="144"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="5" Element="1" Direction="0" Quantity="1" PositionX="160" PositionY="141"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="5" Element="4" Direction="0" Quantity="1" PositionX="155" PositionY="140"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="10" Element="1" Direction="0" Quantity="1" PositionX="127" PositionY="122"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="5" Element="1" Direction="0" Quantity="1" PositionX="57" PositionY="140"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="5" Element="2" Direction="0" Quantity="1" PositionX="53" PositionY="138"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="5" Element="3" Direction="0" Quantity="1" PositionX="61" PositionY="135"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="5" Element="5" Direction="0" Quantity="1" PositionX="53" PositionY="133"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="5" Element="4" Direction="0" Quantity="1" PositionX="60" PositionY="140"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="5" Element="1" Direction="0" Quantity="1" PositionX="59" PositionY="132"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="5" Element="1" Direction="0" Quantity="1" PositionX="57" PositionY="137"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="8" Element="3" Direction="0" Quantity="1" PositionX="34" PositionY="118"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="5" Element="1" Direction="0" Quantity="1" PositionX="36" PositionY="110"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="8" Element="5" Direction="0" Quantity="1" PositionX="42" PositionY="114"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="8" Element="1" Direction="0" Quantity="1" PositionX="43" PositionY="109"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="8" Element="2" Direction="0" Quantity="1" PositionX="35" PositionY="115"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="8" Element="1" Direction="0" Quantity="1" PositionX="40" PositionY="118"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="5" Element="1" Direction="0" Quantity="1" PositionX="39" PositionY="113"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="8" Element="1" Direction="0" Quantity="1" PositionX="36" PositionY="110"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="10" Element="1" Direction="0" Quantity="1" PositionX="123" PositionY="156"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="10" Element="1" Direction="0" Quantity="1" PositionX="135" PositionY="146"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="10" Element="1" Direction="0" Quantity="1" PositionX="109" PositionY="159"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="10" Element="1" Direction="0" Quantity="1" PositionX="103" PositionY="144"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="10" Element="1" Direction="0" Quantity="1" PositionX="108" PositionY="135"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="10" Element="1" Direction="0" Quantity="1" PositionX="107" PositionY="113"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="10" Element="1" Direction="0" Quantity="1" PositionX="83" PositionY="123"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="10" Element="1" Direction="0" Quantity="1" PositionX="83" PositionY="139"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="10" Element="1" Direction="0" Quantity="1" PositionX="65" PositionY="104"/> <!-- "Devilfairy" -->
+		<Config Class="587" Range="5" Element="0" Direction="0" Quantity="1" PositionX="125" PositionY="121"/> <!-- "Elemental Beast" -->
+		<Config Class="587" Range="5" Element="0" Direction="0" Quantity="1" PositionX="155" PositionY="144"/> <!-- "Elemental Beast" -->
+		<Config Class="587" Range="5" Element="0" Direction="0" Quantity="1" PositionX="56" PositionY="133"/> <!-- "Elemental Beast" -->
+		<Config Class="587" Range="5" Element="0" Direction="0" Quantity="1" PositionX="41" PositionY="111"/> <!-- "Elemental Beast" -->
+		<Config Class="587" Range="10" Element="0" Direction="0" Quantity="1" PositionX="84" PositionY="126"/> <!-- "Elemental Beast" -->
+		<Config Class="587" Range="10" Element="0" Direction="0" Quantity="1" PositionX="96" PositionY="117"/> <!-- "Elemental Beast" -->
+		<Config Class="587" Range="10" Element="0" Direction="0" Quantity="1" PositionX="91" PositionY="146"/> <!-- "Elemental Beast" -->
+		<Config Class="586" Range="10" Element="1" Direction="0" Quantity="1" PositionX="126" PositionY="156"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="10" Element="1" Direction="0" Quantity="1" PositionX="123" PositionY="158"/> <!-- "Devilfairy" -->
+		<Config Class="586" Range="10" Element="1" Direction="0" Quantity="1" PositionX="124" PositionY="154"/> <!-- "Devilfairy" -->
+		<Config Class="588" Range="5" Element="0" Direction="0" Quantity="1" PositionX="73" PositionY="37"/> <!-- "Elemental Knight" -->
+		<Config Class="588" Range="5" Element="0" Direction="0" Quantity="1" PositionX="74" PositionY="39"/> <!-- "Elemental Knight" -->
+		<Config Class="588" Range="5" Element="0" Direction="0" Quantity="1" PositionX="70" PositionY="38"/> <!-- "Elemental Knight" -->
+		<Config Class="588" Range="5" Element="0" Direction="0" Quantity="1" PositionX="74" PositionY="35"/> <!-- "Elemental Knight" -->
+	</MONSTER>
+	<EVENT/>
+</MonsterSetBase>

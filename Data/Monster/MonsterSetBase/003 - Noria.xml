@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC>
+		<Config Class="237" Range="0" Element="0" Direction="3" PositionX="171" PositionY="105"/> <!-- "Charon" -->
+		<Config Class="242" Range="0" Element="0" Direction="1" PositionX="173" PositionY="125"/> <!-- "Elf Lala" -->
+		<Config Class="243" Range="0" Element="0" Direction="2" PositionX="195" PositionY="124"/> <!-- "Eo the Craftsman" -->
+		<Config Class="240" Range="0" Element="0" Direction="3" PositionX="172" PositionY="96"/> <!-- "Safety Guardian" -->
+		<Config Class="238" Range="0" Element="0" Direction="1" PositionX="180" PositionY="103"/> <!-- "Chaos Goblin" -->
+		<Config Class="257" Range="0" Element="0" Direction="1" PositionX="167" PositionY="118"/> <!-- "Shadow Phantom Soldier" -->
+		<Config Class="450" Range="0" Element="0" Direction="1" PositionX="179" PositionY="126"/> <!-- "Cherry Blossom Spirit" -->
+		<Config Class="451" Range="0" Element="0" Direction="3" PositionX="179" PositionY="129"/> <!-- "Cherry Blossom Tree" -->
+		<Config Class="257" Range="0" Element="0" Direction="2" PositionX="166" PositionY="85"/> <!-- "Shadow Phantom Soldier" -->
+		<Config Class="257" Range="0" Element="0" Direction="2" PositionX="201" PositionY="129"/> <!-- "Shadow Phantom Soldier" -->
+		<Config Class="544" Range="0" Element="0" Direction="2" PositionX="167" PositionY="100"/> <!-- "Gens Vanert Steward" -->
+		<Config Class="580" Range="0" Element="0" Direction="2" PositionX="196" PositionY="113"/> <!-- "Captain Slough" -->
+		<Config Class="584" Range="0" Element="0" Direction="2" PositionX="183" PositionY="126"/> <!-- "Sir Lesnar" -->
+		<Config Class="873" Range="0" Element="0" Direction="1" PositionX="179" PositionY="126"/> <!-- "Foliage Spirit" -->
+		<Config Class="874" Range="0" Element="0" Direction="3" PositionX="179" PositionY="129"/> <!-- "Maple" -->
+	</NPC>
+	<SPOT>
+		<Config Class="3" Range="5" Element="0" Direction="0" BeginPosX="148" BeginPosY="120" EndPosX="158" EndPosY="112" Quantity="5" PositionX="148" PositionY="120"/> <!-- "Spider" -->
+		<Config Class="3" Range="5" Element="0" Direction="0" BeginPosX="160" BeginPosY="79" EndPosX="166" EndPosY="71" Quantity="5" PositionX="160" PositionY="79"/> <!-- "Spider" -->
+		<Config Class="3" Range="5" Element="0" Direction="0" BeginPosX="215" BeginPosY="138" EndPosX="220" EndPosY="133" Quantity="5" PositionX="215" PositionY="138"/> <!-- "Spider" -->
+		<Config Class="26" Range="5" Element="0" Direction="0" BeginPosX="158" BeginPosY="148" EndPosX="171" EndPosY="139" Quantity="6" PositionX="158" PositionY="148"/> <!-- "Goblin" -->
+		<Config Class="33" Range="5" Element="0" Direction="0" BeginPosX="193" BeginPosY="87" EndPosX="212" EndPosY="73" Quantity="6" PositionX="193" PositionY="87"/> <!-- "Elite Goblin" -->
+		<Config Class="32" Range="5" Element="0" Direction="0" BeginPosX="172" BeginPosY="184" EndPosX="191" EndPosY="169" Quantity="6" PositionX="172" PositionY="184"/> <!-- "Stone Golem" -->
+		<Config Class="27" Range="5" Element="0" Direction="0" BeginPosX="108" BeginPosY="123" EndPosX="125" EndPosY="110" Quantity="6" PositionX="108" PositionY="123"/> <!-- "Chain Scorpion" -->
+		<Config Class="28" Range="5" Element="0" Direction="0" BeginPosX="121" BeginPosY="71" EndPosX="131" EndPosY="60" Quantity="5" PositionX="121" PositionY="71"/> <!-- "Beetle Monster" -->
+		<Config Class="29" Range="5" Element="0" Direction="0" BeginPosX="120" BeginPosY="159" EndPosX="135" EndPosY="151" Quantity="5" PositionX="120" PositionY="159"/> <!-- "Hunter" -->
+		<Config Class="30" Range="5" Element="0" Direction="0" BeginPosX="227" BeginPosY="161" EndPosX="240" EndPosY="149" Quantity="5" PositionX="227" PositionY="161"/> <!-- "Forest Monster" -->
+		<Config Class="31" Range="5" Element="0" Direction="0" BeginPosX="212" BeginPosY="208" EndPosX="227" EndPosY="192" Quantity="5" PositionX="212" PositionY="208"/> <!-- "Agon" -->
+	</SPOT>
+	<MONSTER>
+		<Config Class="32" Range="5" Element="0" Direction="0" Quantity="1" PositionX="158" PositionY="212"/> <!-- "Stone Golem" -->
+		<Config Class="32" Range="5" Element="0" Direction="0" Quantity="1" PositionX="181" PositionY="224"/> <!-- "Stone Golem" -->
+		<Config Class="32" Range="5" Element="0" Direction="0" Quantity="1" PositionX="160" PositionY="230"/> <!-- "Stone Golem" -->
+		<Config Class="32" Range="5" Element="0" Direction="0" Quantity="1" PositionX="141" PositionY="190"/> <!-- "Stone Golem" -->
+		<Config Class="32" Range="5" Element="0" Direction="0" Quantity="1" PositionX="197" PositionY="209"/> <!-- "Stone Golem" -->
+		<Config Class="32" Range="5" Element="0" Direction="0" Quantity="1" PositionX="171" PositionY="199"/> <!-- "Stone Golem" -->
+		<Config Class="31" Range="5" Element="0" Direction="0" Quantity="1" PositionX="232" PositionY="216"/> <!-- "Agon" -->
+		<Config Class="31" Range="5" Element="0" Direction="0" Quantity="1" PositionX="219" PositionY="231"/> <!-- "Agon" -->
+		<Config Class="31" Range="5" Element="0" Direction="0" Quantity="1" PositionX="205" PositionY="241"/> <!-- "Agon" -->
+		<Config Class="31" Range="5" Element="0" Direction="0" Quantity="1" PositionX="241" PositionY="201"/> <!-- "Agon" -->
+		<Config Class="31" Range="5" Element="0" Direction="0" Quantity="1" PositionX="214" PositionY="169"/> <!-- "Agon" -->
+		<Config Class="31" Range="5" Element="0" Direction="0" Quantity="1" PositionX="236" PositionY="181"/> <!-- "Agon" -->
+		<Config Class="31" Range="5" Element="0" Direction="0" Quantity="1" PositionX="190" PositionY="156"/> <!-- "Agon" -->
+		<Config Class="31" Range="5" Element="0" Direction="0" Quantity="1" PositionX="150" PositionY="178"/> <!-- "Agon" -->
+		<Config Class="31" Range="5" Element="0" Direction="0" Quantity="1" PositionX="129" PositionY="216"/> <!-- "Agon" -->
+		<Config Class="31" Range="5" Element="0" Direction="0" Quantity="1" PositionX="121" PositionY="232"/> <!-- "Agon" -->
+		<Config Class="29" Range="5" Element="0" Direction="0" Quantity="1" PositionX="97" PositionY="177"/> <!-- "Hunter" -->
+		<Config Class="29" Range="5" Element="0" Direction="0" Quantity="1" PositionX="77" PositionY="171"/> <!-- "Hunter" -->
+		<Config Class="29" Range="5" Element="0" Direction="0" Quantity="1" PositionX="77" PositionY="192"/> <!-- "Hunter" -->
+		<Config Class="29" Range="5" Element="0" Direction="0" Quantity="1" PositionX="96" PositionY="203"/> <!-- "Hunter" -->
+		<Config Class="29" Range="5" Element="0" Direction="0" Quantity="1" PositionX="65" PositionY="209"/> <!-- "Hunter" -->
+		<Config Class="29" Range="5" Element="0" Direction="0" Quantity="1" PositionX="62" PositionY="230"/> <!-- "Hunter" -->
+		<Config Class="29" Range="5" Element="0" Direction="0" Quantity="1" PositionX="55" PositionY="165"/> <!-- "Hunter" -->
+		<Config Class="29" Range="5" Element="0" Direction="0" Quantity="1" PositionX="101" PositionY="151"/> <!-- "Hunter" -->
+		<Config Class="27" Range="5" Element="0" Direction="0" Quantity="1" PositionX="137" PositionY="130"/> <!-- "Chain Scorpion" -->
+		<Config Class="27" Range="5" Element="0" Direction="0" Quantity="1" PositionX="142" PositionY="146"/> <!-- "Chain Scorpion" -->
+		<Config Class="27" Range="5" Element="0" Direction="0" Quantity="1" PositionX="165" PositionY="159"/> <!-- "Chain Scorpion" -->
+		<Config Class="27" Range="5" Element="0" Direction="0" Quantity="1" PositionX="139" PositionY="100"/> <!-- "Chain Scorpion" -->
+		<Config Class="27" Range="5" Element="0" Direction="0" Quantity="1" PositionX="120" PositionY="94"/> <!-- "Chain Scorpion" -->
+		<Config Class="27" Range="5" Element="0" Direction="0" Quantity="1" PositionX="136" PositionY="86"/> <!-- "Chain Scorpion" -->
+		<Config Class="27" Range="5" Element="0" Direction="0" Quantity="1" PositionX="90" PositionY="133"/> <!-- "Chain Scorpion" -->
+		<Config Class="33" Range="5" Element="0" Direction="0" Quantity="1" PositionX="191" PositionY="65"/> <!-- "Elite Goblin" -->
+		<Config Class="33" Range="5" Element="0" Direction="0" Quantity="1" PositionX="222" PositionY="93"/> <!-- "Elite Goblin" -->
+		<Config Class="33" Range="5" Element="0" Direction="0" Quantity="1" PositionX="229" PositionY="78"/> <!-- "Elite Goblin" -->
+		<Config Class="33" Range="5" Element="0" Direction="0" Quantity="1" PositionX="227" PositionY="56"/> <!-- "Elite Goblin" -->
+		<Config Class="33" Range="5" Element="0" Direction="0" Quantity="1" PositionX="200" PositionY="46"/> <!-- "Elite Goblin" -->
+		<Config Class="33" Range="5" Element="0" Direction="0" Quantity="1" PositionX="238" PositionY="38"/> <!-- "Elite Goblin" -->
+		<Config Class="33" Range="5" Element="0" Direction="0" Quantity="1" PositionX="181" PositionY="37"/> <!-- "Elite Goblin" -->
+		<Config Class="33" Range="5" Element="0" Direction="0" Quantity="1" PositionX="173" PositionY="59"/> <!-- "Elite Goblin" -->
+		<Config Class="28" Range="5" Element="0" Direction="0" Quantity="1" PositionX="95" PositionY="76"/> <!-- "Beetle Monster" -->
+		<Config Class="28" Range="5" Element="0" Direction="0" Quantity="1" PositionX="91" PositionY="111"/> <!-- "Beetle Monster" -->
+		<Config Class="28" Range="5" Element="0" Direction="0" Quantity="1" PositionX="64" PositionY="105"/> <!-- "Beetle Monster" -->
+		<Config Class="28" Range="5" Element="0" Direction="0" Quantity="1" PositionX="67" PositionY="77"/> <!-- "Beetle Monster" -->
+		<Config Class="28" Range="5" Element="0" Direction="0" Quantity="1" PositionX="93" PositionY="93"/> <!-- "Beetle Monster" -->
+		<Config Class="28" Range="5" Element="0" Direction="0" Quantity="1" PositionX="98" PositionY="54"/> <!-- "Beetle Monster" -->
+		<Config Class="28" Range="5" Element="0" Direction="0" Quantity="1" PositionX="57" PositionY="129"/> <!-- "Beetle Monster" -->
+		<Config Class="28" Range="5" Element="0" Direction="0" Quantity="1" PositionX="150" PositionY="51"/> <!-- "Beetle Monster" -->
+	</MONSTER>
+	<EVENT/>
+</MonsterSetBase>

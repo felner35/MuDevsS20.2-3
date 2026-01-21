@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC>
+		<Config Class="479" Range="0" Element="0" Direction="1" PositionX="122" PositionY="135"/> <!-- "Doorkeeper Titus" -->
+	</NPC>
+	<SPOT>
+		<Config Class="491" Range="30" Element="0" Direction="-1" BeginPosX="151" BeginPosY="49" EndPosX="163" EndPosY="59" Quantity="3"/> <!-- "Ruthless Lava Giant" -->
+		<Config Class="491" Range="30" Element="0" Direction="-1" BeginPosX="187" BeginPosY="12" EndPosX="198" EndPosY="22" Quantity="3"/> <!-- "Ruthless Lava Giant" -->
+		<Config Class="489" Range="5" Element="0" Direction="0" BeginPosX="231" BeginPosY="62" EndPosX="239" EndPosY="51" Quantity="3" PositionX="231" PositionY="62"/> <!-- "Burning Lava Giant" -->
+		<Config Class="489" Range="5" Element="0" Direction="0" BeginPosX="211" BeginPosY="54" EndPosX="219" EndPosY="43" Quantity="3" PositionX="211" PositionY="54"/> <!-- "Burning Lava Giant" -->
+		<Config Class="489" Range="5" Element="0" Direction="0" BeginPosX="207" BeginPosY="32" EndPosX="215" EndPosY="21" Quantity="3" PositionX="207" PositionY="32"/> <!-- "Burning Lava Giant" -->
+		<Config Class="486" Range="5" Element="0" Direction="0" BeginPosX="174" BeginPosY="116" EndPosX="183" EndPosY="105" Quantity="4" PositionX="174" PositionY="116"/> <!-- "Blood Assassin" -->
+		<Config Class="486" Range="5" Element="0" Direction="0" BeginPosX="234" BeginPosY="124" EndPosX="243" EndPosY="113" Quantity="4" PositionX="234" PositionY="124"/> <!-- "Blood Assassin" -->
+		<Config Class="484" Range="5" Element="0" Direction="0" BeginPosX="224" BeginPosY="204" EndPosX="234" EndPosY="194" Quantity="5" PositionX="224" PositionY="204"/> <!-- "Ash Slaughterer" -->
+		<Config Class="484" Range="5" Element="0" Direction="0" BeginPosX="176" BeginPosY="231" EndPosX="186" EndPosY="221" Quantity="5" PositionX="176" PositionY="231"/> <!-- "Ash Slaughterer" -->
+	</SPOT>
+	<MONSTER>
+		<Config Class="490" Range="5" Element="0" Direction="0" Quantity="1" PositionX="157" PositionY="57"/> <!-- "Ruthless Lava Giant" -->
+		<Config Class="490" Range="5" Element="0" Direction="0" Quantity="1" PositionX="157" PositionY="53"/> <!-- "Ruthless Lava Giant" -->
+		<Config Class="490" Range="5" Element="0" Direction="0" Quantity="1" PositionX="195" PositionY="17"/> <!-- "Ruthless Lava Giant" -->
+		<Config Class="490" Range="5" Element="0" Direction="0" Quantity="1" PositionX="191" PositionY="16"/> <!-- "Ruthless Lava Giant" -->
+		<Config Class="490" Range="5" Element="0" Direction="0" Quantity="1" PositionX="209" PositionY="29"/> <!-- "Ruthless Lava Giant" -->
+		<Config Class="490" Range="5" Element="0" Direction="0" Quantity="1" PositionX="210" PositionY="24"/> <!-- "Ruthless Lava Giant" -->
+		<Config Class="490" Range="5" Element="0" Direction="0" Quantity="1" PositionX="234" PositionY="61"/> <!-- "Ruthless Lava Giant" -->
+		<Config Class="490" Range="5" Element="0" Direction="0" Quantity="1" PositionX="238" PositionY="53"/> <!-- "Ruthless Lava Giant" -->
+		<Config Class="490" Range="5" Element="0" Direction="0" Quantity="1" PositionX="215" PositionY="46"/> <!-- "Ruthless Lava Giant" -->
+		<Config Class="490" Range="5" Element="0" Direction="0" Quantity="1" PositionX="211" PositionY="47"/> <!-- "Ruthless Lava Giant" -->
+		<Config Class="491" Range="5" Element="0" Direction="0" Quantity="1" PositionX="155" PositionY="53"/> <!-- "Ruthless Lava Giant" -->
+		<Config Class="490" Range="5" Element="0" Direction="0" Quantity="1" PositionX="219" PositionY="48"/> <!-- "Ruthless Lava Giant" -->
+		<Config Class="490" Range="5" Element="0" Direction="0" Quantity="1" PositionX="236" PositionY="56"/> <!-- "Ruthless Lava Giant" -->
+		<Config Class="490" Range="5" Element="0" Direction="0" Quantity="1" PositionX="195" PositionY="19"/> <!-- "Ruthless Lava Giant" -->
+		<Config Class="490" Range="5" Element="0" Direction="0" Quantity="1" PositionX="214" PositionY="27"/> <!-- "Ruthless Lava Giant" -->
+		<Config Class="487" Range="5" Element="0" Direction="0" Quantity="1" PositionX="180" PositionY="109"/> <!-- "Cruel Blood Assassin" -->
+		<Config Class="487" Range="5" Element="0" Direction="0" Quantity="1" PositionX="177" PositionY="111"/> <!-- "Cruel Blood Assassin" -->
+		<Config Class="487" Range="5" Element="0" Direction="0" Quantity="1" PositionX="238" PositionY="119"/> <!-- "Cruel Blood Assassin" -->
+		<Config Class="487" Range="5" Element="0" Direction="0" Quantity="1" PositionX="205" PositionY="139"/> <!-- "Cruel Blood Assassin" -->
+		<Config Class="487" Range="5" Element="0" Direction="0" Quantity="1" PositionX="242" PositionY="117"/> <!-- "Cruel Blood Assassin" -->
+		<Config Class="487" Range="5" Element="0" Direction="0" Quantity="1" PositionX="201" PositionY="118"/> <!-- "Cruel Blood Assassin" -->
+		<Config Class="487" Range="5" Element="0" Direction="0" Quantity="1" PositionX="217" PositionY="113"/> <!-- "Cruel Blood Assassin" -->
+		<Config Class="487" Range="5" Element="0" Direction="0" Quantity="1" PositionX="212" PositionY="129"/> <!-- "Cruel Blood Assassin" -->
+		<Config Class="487" Range="5" Element="0" Direction="0" Quantity="1" PositionX="209" PositionY="163"/> <!-- "Cruel Blood Assassin" -->
+		<Config Class="487" Range="5" Element="0" Direction="0" Quantity="1" PositionX="169" PositionY="143"/> <!-- "Cruel Blood Assassin" -->
+		<Config Class="487" Range="5" Element="0" Direction="0" Quantity="1" PositionX="217" PositionY="94"/> <!-- "Cruel Blood Assassin" -->
+		<Config Class="488" Range="5" Element="0" Direction="0" Quantity="1" PositionX="242" PositionY="120"/> <!-- "Cruel Blood Assassin" -->
+		<Config Class="488" Range="5" Element="0" Direction="0" Quantity="1" PositionX="179" PositionY="112"/> <!-- "Cruel Blood Assassin" -->
+		<Config Class="489" Range="5" Element="0" Direction="0" Quantity="1" PositionX="154" PositionY="26"/> <!-- "Burning Lava Giant" -->
+		<Config Class="489" Range="5" Element="0" Direction="0" Quantity="1" PositionX="158" PositionY="10"/> <!-- "Burning Lava Giant" -->
+		<Config Class="489" Range="5" Element="0" Direction="0" Quantity="1" PositionX="174" PositionY="28"/> <!-- "Burning Lava Giant" -->
+		<Config Class="489" Range="5" Element="0" Direction="0" Quantity="1" PositionX="193" PositionY="43"/> <!-- "Burning Lava Giant" -->
+		<Config Class="489" Range="5" Element="0" Direction="0" Quantity="1" PositionX="183" PositionY="65"/> <!-- "Burning Lava Giant" -->
+		<Config Class="489" Range="5" Element="0" Direction="0" Quantity="1" PositionX="217" PositionY="66"/> <!-- "Burning Lava Giant" -->
+		<Config Class="489" Range="5" Element="0" Direction="0" Quantity="1" PositionX="162" PositionY="80"/> <!-- "Burning Lava Giant" -->
+		<Config Class="489" Range="5" Element="0" Direction="0" Quantity="1" PositionX="149" PositionY="89"/> <!-- "Burning Lava Giant" -->
+		<Config Class="489" Range="5" Element="0" Direction="0" Quantity="1" PositionX="139" PositionY="79"/> <!-- "Burning Lava Giant" -->
+		<Config Class="484" Range="5" Element="0" Direction="0" Quantity="1" PositionX="207" PositionY="228"/> <!-- "Ash Slaughterer" -->
+		<Config Class="484" Range="5" Element="0" Direction="0" Quantity="1" PositionX="222" PositionY="226"/> <!-- "Ash Slaughterer" -->
+		<Config Class="484" Range="5" Element="0" Direction="0" Quantity="1" PositionX="198" PositionY="189"/> <!-- "Ash Slaughterer" -->
+		<Config Class="484" Range="5" Element="0" Direction="0" Quantity="1" PositionX="183" PositionY="175"/> <!-- "Ash Slaughterer" -->
+		<Config Class="484" Range="5" Element="0" Direction="0" Quantity="1" PositionX="160" PositionY="192"/> <!-- "Ash Slaughterer" -->
+		<Config Class="484" Range="5" Element="0" Direction="0" Quantity="1" PositionX="135" PositionY="204"/> <!-- "Ash Slaughterer" -->
+		<Config Class="484" Range="5" Element="0" Direction="0" Quantity="1" PositionX="135" PositionY="175"/> <!-- "Ash Slaughterer" -->
+		<Config Class="484" Range="5" Element="0" Direction="0" Quantity="1" PositionX="102" PositionY="223"/> <!-- "Ash Slaughterer" -->
+		<Config Class="484" Range="5" Element="0" Direction="0" Quantity="1" PositionX="140" PositionY="227"/> <!-- "Ash Slaughterer" -->
+		<Config Class="486" Range="5" Element="0" Direction="0" Quantity="1" PositionX="228" PositionY="199"/> <!-- "Blood Assassin" -->
+		<Config Class="486" Range="5" Element="0" Direction="0" Quantity="1" PositionX="181" PositionY="226"/> <!-- "Blood Assassin" -->
+		<Config Class="485" Range="5" Element="0" Direction="0" Quantity="1" PositionX="230" PositionY="198"/> <!-- "Ash Slaughterer" -->
+		<Config Class="485" Range="5" Element="0" Direction="0" Quantity="1" PositionX="182" PositionY="227"/> <!-- "Ash Slaughterer" -->
+	</MONSTER>
+	<EVENT/>
+</MonsterSetBase>

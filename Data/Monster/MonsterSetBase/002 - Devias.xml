@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC>
+		<Config Class="229" Range="0" Element="0" Direction="3" PositionX="183" PositionY="30"/> <!-- "Marlon" -->
+		<Config Class="236" Range="0" Element="0" Direction="1" PositionX="226" PositionY="66"/> <!-- "Golden Archer" -->
+		<Config Class="233" Range="0" Element="0" Direction="1" PositionX="209" PositionY="30"/> <!-- "Messenger of Archangel" -->
+		<Config Class="233" Range="0" Element="0" Direction="3" PositionX="219" PositionY="9"/> <!-- "Messenger of Archangel" -->
+		<Config Class="235" Range="0" Element="0" Direction="3" PositionX="183" PositionY="32"/> <!-- "Sebina the Priest" -->
+		<Config Class="244" Range="0" Element="0" Direction="3" PositionX="226" PositionY="25"/> <!-- "Caren the Barmaid" -->
+		<Config Class="245" Range="0" Element="0" Direction="3" PositionX="225" PositionY="41"/> <!-- "Wizard Izabel" -->
+		<Config Class="246" Range="0" Element="0" Direction="3" PositionX="186" PositionY="47"/> <!-- "Weapons Merchant Zienna" -->
+		<Config Class="247" Range="20" Element="0" Direction="5" PositionX="224" PositionY="79"/> <!-- "Guard" -->
+		<Config Class="247" Range="20" Element="0" Direction="5" PositionX="219" PositionY="79"/> <!-- "Guard" -->
+		<Config Class="247" Range="20" Element="0" Direction="7" PositionX="169" PositionY="45"/> <!-- "Guard" -->
+		<Config Class="247" Range="20" Element="0" Direction="7" PositionX="169" PositionY="39"/> <!-- "Guard" -->
+		<Config Class="241" Range="0" Element="0" Direction="1" PositionX="215" PositionY="45"/> <!-- "Royal Guard Captain Lorence" -->
+		<Config Class="240" Range="0" Element="0" Direction="2" PositionX="218" PositionY="63"/> <!-- "Safety Guardian" -->
+		<Config Class="257" Range="0" Element="0" Direction="3" PositionX="219" PositionY="73"/> <!-- "Shadow Phantom Soldier" -->
+		<Config Class="257" Range="0" Element="0" Direction="1" PositionX="172" PositionY="44"/> <!-- "Shadow Phantom Soldier" -->
+		<Config Class="566" Range="0" Element="0" Direction="1" PositionX="204" PositionY="61"/> <!-- "Mercenary Guild Manager Tercia" -->
+		<Config Class="478" Range="0" Element="0" Direction="3" PositionX="191" PositionY="17"/> <!-- "Delgado" -->
+		<Config Class="379" Range="0" Element="0" Direction="3" PositionX="32" PositionY="31"/> <!-- "Natasha Firecracker Merchant" -->
+		<Config Class="522" Range="0" Element="0" Direction="1" PositionX="229" PositionY="221"/> <!-- "Jerint the Assistant" -->
+		<Config Class="584" Range="0" Element="0" Direction="7" PositionX="240" PositionY="53"/> <!-- "Sir Lesnar" -->
+		<Config Class="939" Range="0" Element="0" Direction="3" PositionX="193" PositionY="11"/> <!-- "Eunice (Village)" -->
+	</NPC>
+	<SPOT>
+		<Config Class="24" Range="5" Element="0" Direction="0" BeginPosX="215" BeginPosY="89" EndPosX="220" EndPosY="86" Quantity="5" PositionX="215" PositionY="89"/> <!-- "Worm" -->
+		<Config Class="23" Range="5" Element="0" Direction="0" BeginPosX="204" BeginPosY="122" EndPosX="214" EndPosY="116" Quantity="5" PositionX="204" PositionY="122"/> <!-- "Hommerd" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" BeginPosX="195" BeginPosY="244" EndPosX="205" EndPosY="236" Quantity="6" PositionX="195" PositionY="244"/> <!-- "Elite Yeti" -->
+		<Config Class="24" Range="5" Element="0" Direction="0" BeginPosX="156" BeginPosY="46" EndPosX="164" EndPosY="38" Quantity="5" PositionX="156" PositionY="46"/> <!-- "Worm" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" BeginPosX="200" BeginPosY="188" EndPosX="206" EndPosY="178" Quantity="5" PositionX="200" PositionY="188"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" BeginPosX="127" BeginPosY="193" EndPosX="140" EndPosY="179" Quantity="5" PositionX="127" PositionY="193"/> <!-- "Elite Yeti" -->
+	</SPOT>
+	<MONSTER>
+		<Config Class="24" Range="5" Element="0" Direction="0" Quantity="1" PositionX="236" PositionY="85"/> <!-- "Worm" -->
+		<Config Class="24" Range="5" Element="0" Direction="0" Quantity="1" PositionX="243" PositionY="92"/> <!-- "Worm" -->
+		<Config Class="24" Range="5" Element="0" Direction="0" Quantity="1" PositionX="242" PositionY="80"/> <!-- "Worm" -->
+		<Config Class="24" Range="5" Element="0" Direction="0" Quantity="1" PositionX="205" PositionY="81"/> <!-- "Worm" -->
+		<Config Class="24" Range="5" Element="0" Direction="0" Quantity="1" PositionX="200" PositionY="87"/> <!-- "Worm" -->
+		<Config Class="24" Range="5" Element="0" Direction="0" Quantity="1" PositionX="198" PositionY="87"/> <!-- "Worm" -->
+		<Config Class="24" Range="5" Element="0" Direction="0" Quantity="1" PositionX="189" PositionY="78"/> <!-- "Worm" -->
+		<Config Class="24" Range="5" Element="0" Direction="0" Quantity="1" PositionX="171" PositionY="65"/> <!-- "Worm" -->
+		<Config Class="24" Range="5" Element="0" Direction="0" Quantity="1" PositionX="178" PositionY="83"/> <!-- "Worm" -->
+		<Config Class="24" Range="5" Element="0" Direction="0" Quantity="1" PositionX="165" PositionY="29"/> <!-- "Worm" -->
+		<Config Class="24" Range="5" Element="0" Direction="0" Quantity="1" PositionX="156" PositionY="57"/> <!-- "Worm" -->
+		<Config Class="24" Range="5" Element="0" Direction="0" Quantity="1" PositionX="169" PositionY="5"/> <!-- "Worm" -->
+		<Config Class="24" Range="5" Element="0" Direction="0" Quantity="1" PositionX="159" PositionY="7"/> <!-- "Worm" -->
+		<Config Class="24" Range="5" Element="0" Direction="0" Quantity="1" PositionX="161" PositionY="6"/> <!-- "Worm" -->
+		<Config Class="24" Range="5" Element="0" Direction="0" Quantity="1" PositionX="152" PositionY="23"/> <!-- "Worm" -->
+		<Config Class="23" Range="5" Element="0" Direction="0" Quantity="1" PositionX="230" PositionY="124"/> <!-- "Hommerd" -->
+		<Config Class="23" Range="5" Element="0" Direction="0" Quantity="1" PositionX="243" PositionY="121"/> <!-- "Hommerd" -->
+		<Config Class="23" Range="5" Element="0" Direction="0" Quantity="1" PositionX="189" PositionY="105"/> <!-- "Hommerd" -->
+		<Config Class="23" Range="5" Element="0" Direction="0" Quantity="1" PositionX="179" PositionY="97"/> <!-- "Hommerd" -->
+		<Config Class="23" Range="5" Element="0" Direction="0" Quantity="1" PositionX="175" PositionY="120"/> <!-- "Hommerd" -->
+		<Config Class="23" Range="5" Element="0" Direction="0" Quantity="1" PositionX="166" PositionY="100"/> <!-- "Hommerd" -->
+		<Config Class="23" Range="5" Element="0" Direction="0" Quantity="1" PositionX="155" PositionY="120"/> <!-- "Hommerd" -->
+		<Config Class="23" Range="5" Element="0" Direction="0" Quantity="1" PositionX="164" PositionY="136"/> <!-- "Hommerd" -->
+		<Config Class="23" Range="5" Element="0" Direction="0" Quantity="1" PositionX="205" PositionY="141"/> <!-- "Hommerd" -->
+		<Config Class="23" Range="5" Element="0" Direction="0" Quantity="1" PositionX="193" PositionY="146"/> <!-- "Hommerd" -->
+		<Config Class="23" Range="5" Element="0" Direction="0" Quantity="1" PositionX="218" PositionY="153"/> <!-- "Hommerd" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="198" PositionY="213"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="199" PositionY="210"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="217" PositionY="214"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="219" PositionY="217"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="238" PositionY="213"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="237" PositionY="192"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="233" PositionY="192"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="234" PositionY="196"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="225" PositionY="172"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="189" PositionY="162"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="205" PositionY="157"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="164" PositionY="225"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="159" PositionY="232"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="112" PositionY="237"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="121" PositionY="240"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="119" PositionY="231"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="134" PositionY="218"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="163" PositionY="201"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="162" PositionY="174"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="101" PositionY="192"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="132" PositionY="161"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="111" PositionY="176"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="66" PositionY="67"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="58" PositionY="61"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="41" PositionY="53"/> <!-- "Elite Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="67" PositionY="47"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="79" PositionY="30"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="54" PositionY="33"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="50" PositionY="51"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="53" PositionY="78"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="32" PositionY="54"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="14" PositionY="62"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="11" PositionY="122"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="23" PositionY="101"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="40" PositionY="155"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="79" PositionY="153"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="93" PositionY="120"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="66" PositionY="120"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="105" PositionY="165"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="139" PositionY="112"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="133" PositionY="142"/> <!-- "Yeti" -->
+		<Config Class="21" Range="5" Element="0" Direction="0" Quantity="1" PositionX="114" PositionY="30"/> <!-- "Assassin" -->
+		<Config Class="21" Range="5" Element="0" Direction="0" Quantity="1" PositionX="132" PositionY="40"/> <!-- "Assassin" -->
+		<Config Class="21" Range="5" Element="0" Direction="0" Quantity="1" PositionX="107" PositionY="52"/> <!-- "Assassin" -->
+		<Config Class="21" Range="5" Element="0" Direction="0" Quantity="1" PositionX="136" PositionY="25"/> <!-- "Assassin" -->
+		<Config Class="21" Range="5" Element="0" Direction="0" Quantity="1" PositionX="67" PositionY="33"/> <!-- "Assassin" -->
+		<Config Class="21" Range="5" Element="0" Direction="0" Quantity="1" PositionX="96" PositionY="75"/> <!-- "Assassin" -->
+		<Config Class="21" Range="5" Element="0" Direction="0" Quantity="1" PositionX="138" PositionY="75"/> <!-- "Assassin" -->
+		<Config Class="22" Range="5" Element="0" Direction="0" Quantity="1" PositionX="96" PositionY="102"/> <!-- "Ice Monster" -->
+		<Config Class="22" Range="5" Element="0" Direction="0" Quantity="1" PositionX="78" PositionY="106"/> <!-- "Ice Monster" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="117" PositionY="74"/> <!-- "Yeti" -->
+		<Config Class="22" Range="5" Element="0" Direction="0" Quantity="1" PositionX="123" PositionY="51"/> <!-- "Ice Monster" -->
+		<Config Class="22" Range="5" Element="0" Direction="0" Quantity="1" PositionX="23" PositionY="65"/> <!-- "Ice Monster" -->
+		<Config Class="22" Range="5" Element="0" Direction="0" Quantity="1" PositionX="31" PositionY="80"/> <!-- "Ice Monster" -->
+		<Config Class="22" Range="5" Element="0" Direction="0" Quantity="1" PositionX="12" PositionY="88"/> <!-- "Ice Monster" -->
+		<Config Class="22" Range="5" Element="0" Direction="0" Quantity="1" PositionX="17" PositionY="123"/> <!-- "Ice Monster" -->
+		<Config Class="22" Range="5" Element="0" Direction="0" Quantity="1" PositionX="13" PositionY="117"/> <!-- "Ice Monster" -->
+		<Config Class="22" Range="5" Element="0" Direction="0" Quantity="1" PositionX="62" PositionY="73"/> <!-- "Ice Monster" -->
+		<Config Class="22" Range="5" Element="0" Direction="0" Quantity="1" PositionX="63" PositionY="49"/> <!-- "Ice Monster" -->
+		<Config Class="25" Range="5" Element="0" Direction="0" Quantity="1" PositionX="29" PositionY="226"/> <!-- "Ice Queen" -->
+		<Config Class="25" Range="5" Element="0" Direction="0" Quantity="1" PositionX="70" PositionY="236"/> <!-- "Ice Queen" -->
+		<Config Class="25" Range="5" Element="0" Direction="0" Quantity="1" PositionX="14" PositionY="183"/> <!-- "Ice Queen" -->
+		<Config Class="25" Range="5" Element="0" Direction="0" Quantity="1" PositionX="45" PositionY="213"/> <!-- "Ice Queen" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="46" PositionY="225"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="60" PositionY="189"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="72" PositionY="174"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="14" PositionY="240"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="56" PositionY="241"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="17" PositionY="204"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="64" PositionY="217"/> <!-- "Elite Yeti" -->
+		<Config Class="21" Range="5" Element="0" Direction="0" Quantity="1" PositionX="116" PositionY="16"/> <!-- "Assassin" -->
+		<Config Class="21" Range="5" Element="0" Direction="0" Quantity="1" PositionX="117" PositionY="14"/> <!-- "Assassin" -->
+		<Config Class="21" Range="5" Element="0" Direction="0" Quantity="1" PositionX="118" PositionY="16"/> <!-- "Assassin" -->
+		<Config Class="21" Range="5" Element="0" Direction="0" Quantity="1" PositionX="119" PositionY="15"/> <!-- "Assassin" -->
+		<Config Class="21" Range="5" Element="0" Direction="0" Quantity="1" PositionX="115" PositionY="15"/> <!-- "Assassin" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="58" PositionY="14"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="59" PositionY="13"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="61" PositionY="14"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="59" PositionY="17"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="61" PositionY="12"/> <!-- "Yeti" -->
+		<Config Class="22" Range="5" Element="0" Direction="0" Quantity="1" PositionX="170" PositionY="111"/> <!-- "Ice Monster" -->
+		<Config Class="22" Range="5" Element="0" Direction="0" Quantity="1" PositionX="169" PositionY="110"/> <!-- "Ice Monster" -->
+		<Config Class="22" Range="5" Element="0" Direction="0" Quantity="1" PositionX="170" PositionY="110"/> <!-- "Ice Monster" -->
+		<Config Class="22" Range="5" Element="0" Direction="0" Quantity="1" PositionX="170" PositionY="109"/> <!-- "Ice Monster" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="118" PositionY="70"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="114" PositionY="71"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="121" PositionY="73"/> <!-- "Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="56" PositionY="62"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="60" PositionY="62"/> <!-- "Elite Yeti" -->
+		<Config Class="20" Range="5" Element="0" Direction="0" Quantity="1" PositionX="58" PositionY="63"/> <!-- "Elite Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="104" PositionY="162"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="101" PositionY="160"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="98" PositionY="165"/> <!-- "Yeti" -->
+		<Config Class="19" Range="5" Element="0" Direction="0" Quantity="1" PositionX="109" PositionY="161"/> <!-- "Yeti" -->
+		<Config Class="23" Range="10" Element="0" Direction="0" Quantity="1" PositionX="51" PositionY="207"/> <!-- "Hommerd" -->
+		<Config Class="23" Range="10" Element="0" Direction="0" Quantity="1" PositionX="37" PositionY="206"/> <!-- "Hommerd" -->
+		<Config Class="23" Range="10" Element="0" Direction="0" Quantity="1" PositionX="45" PositionY="207"/> <!-- "Hommerd" -->
+		<Config Class="23" Range="10" Element="0" Direction="0" Quantity="1" PositionX="46" PositionY="200"/> <!-- "Hommerd" -->
+	</MONSTER>
+	<EVENT/>
+</MonsterSetBase>

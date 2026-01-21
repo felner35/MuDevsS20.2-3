@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    =     MUDevs Emulator Season 20.2-3 FREE                       =
+    =     www.mudevs.com                                           =
+    =                                                              =
+    =     Released: January 1, 2026                                =
+    =     Free for the MU Online community                         =
+    ================================================================
+-->
+<MonsterSetBase>
+<!-- ================================================================================================================================================================================================================================================================================= -->
+	<NPC>
+		<Config Class="838" Range="0" PositionX="62" PositionY="219" Direction="1" Element="0" /> <!-- "Elite Zone Flag" -->
+		<Config Class="838" Range="0" PositionX="87" PositionY="235" Direction="2" Element="0" /> <!-- "Elite Zone Flag" -->
+		<Config Class="838" Range="0" PositionX="89" PositionY="210" Direction="3" Element="0" /> <!-- "Elite Zone Flag" -->
+		<Config Class="838" Range="0" PositionX="77" PositionY="197" Direction="2" Element="0" /> <!-- "Elite Zone Flag" -->
+		<Config Class="838" Range="0" PositionX="170" PositionY="195" Direction="1" Element="0" /> <!-- "Elite Zone Flag" -->
+		<Config Class="838" Range="0" PositionX="154" PositionY="225" Direction="1" Element="0" /> <!-- "Elite Zone Flag" -->
+		<Config Class="838" Range="0" PositionX="214" PositionY="214" Direction="2" Element="0" /> <!-- "Elite Zone Flag" -->
+		<Config Class="838" Range="0" PositionX="155" PositionY="28" Direction="2" Element="0" /> <!-- "Elite Zone Flag" -->
+		<Config Class="838" Range="0" PositionX="135" PositionY="42" Direction="2" Element="0" /> <!-- "Elite Zone Flag" -->
+		<Config Class="838" Range="0" PositionX="113" PositionY="24" Direction="1" Element="0" /> <!-- "Elite Zone Flag" -->
+		<Config Class="838" Range="0" PositionX="226" PositionY="120" Direction="3" Element="0" /> <!-- "Elite Zone Flag" -->
+		<Config Class="838" Range="0" PositionX="207" PositionY="122" Direction="8" Element="0" /> <!-- "Elite Zone Flag" -->
+		<Config Class="838" Range="0" PositionX="230" PositionY="90" Direction="8" Element="0" /> <!-- "Elite Zone Flag" -->
+		<Config Class="838" Range="0" PositionX="48" PositionY="86" Direction="3" Element="0" /> <!-- "Elite Zone Flag" -->
+		<Config Class="838" Range="0" PositionX="29" PositionY="111" Direction="3" Element="0" /> <!-- "Elite Zone Flag" -->
+		<Config Class="838" Range="0" PositionX="31" PositionY="80" Direction="3" Element="0" /> <!-- "Elite Zone Flag" -->
+	</NPC>
+<!-- ================================================================================================================================================================================================================================================================================= -->
+	<SPOT>
+	</SPOT>
+<!-- ================================================================================================================================================================================================================================================================================= -->
+	<MONSTER>
+	</MONSTER>
+<!-- ================================================================================================================================================================================================================================================================================= -->
+	<EVENT>
+	</EVENT>
+<!-- ================================================================================================================================================================================================================================================================================= -->
+</MonsterSetBase>

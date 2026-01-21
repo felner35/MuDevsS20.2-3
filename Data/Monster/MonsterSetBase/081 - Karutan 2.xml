@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC/>
+	<SPOT>
+		<Config Class="575" Range="10" Element="0" Direction="0" BeginPosX="164" BeginPosY="31" EndPosX="164" EndPosY="31" Quantity="5" PositionX="164" PositionY="31"/> <!-- "Condra" -->
+		<Config Class="575" Range="10" Element="0" Direction="0" BeginPosX="187" BeginPosY="64" EndPosX="187" EndPosY="64" Quantity="5" PositionX="187" PositionY="64"/> <!-- "Condra" -->
+		<Config Class="575" Range="10" Element="0" Direction="0" BeginPosX="206" BeginPosY="51" EndPosX="206" EndPosY="51" Quantity="5" PositionX="206" PositionY="51"/> <!-- "Condra" -->
+		<Config Class="575" Range="10" Element="0" Direction="0" BeginPosX="201" BeginPosY="83" EndPosX="201" EndPosY="83" Quantity="5" PositionX="201" PositionY="83"/> <!-- "Condra" -->
+		<Config Class="575" Range="10" Element="0" Direction="0" BeginPosX="207" BeginPosY="104" EndPosX="207" EndPosY="104" Quantity="5" PositionX="207" PositionY="104"/> <!-- "Condra" -->
+		<Config Class="575" Range="10" Element="0" Direction="0" BeginPosX="213" BeginPosY="130" EndPosX="213" EndPosY="130" Quantity="5" PositionX="213" PositionY="130"/> <!-- "Condra" -->
+	</SPOT>
+	<MONSTER>
+		<Config Class="575" Range="5" Element="0" Direction="0" Quantity="1" PositionX="167" PositionY="32"/> <!-- "Condra" -->
+		<Config Class="575" Range="5" Element="0" Direction="0" Quantity="1" PositionX="166" PositionY="28"/> <!-- "Condra" -->
+		<Config Class="575" Range="5" Element="0" Direction="0" Quantity="1" PositionX="161" PositionY="31"/> <!-- "Condra" -->
+		<Config Class="576" Range="5" Element="0" Direction="0" Quantity="1" PositionX="162" PositionY="34"/> <!-- "Narcondra" -->
+		<Config Class="576" Range="5" Element="0" Direction="0" Quantity="1" PositionX="166" PositionY="34"/> <!-- "Narcondra" -->
+		<Config Class="576" Range="5" Element="0" Direction="0" Quantity="1" PositionX="190" PositionY="36"/> <!-- "Narcondra" -->
+		<Config Class="576" Range="5" Element="0" Direction="0" Quantity="1" PositionX="201" PositionY="29"/> <!-- "Narcondra" -->
+		<Config Class="576" Range="5" Element="0" Direction="0" Quantity="1" PositionX="186" PositionY="47"/> <!-- "Narcondra" -->
+		<Config Class="575" Range="5" Element="0" Direction="0" Quantity="1" PositionX="183" PositionY="62"/> <!-- "Condra" -->
+		<Config Class="575" Range="5" Element="0" Direction="0" Quantity="1" PositionX="185" PositionY="66"/> <!-- "Condra" -->
+		<Config Class="575" Range="5" Element="0" Direction="0" Quantity="1" PositionX="202" PositionY="52"/> <!-- "Condra" -->
+		<Config Class="575" Range="5" Element="0" Direction="0" Quantity="1" PositionX="205" PositionY="49"/> <!-- "Condra" -->
+		<Config Class="575" Range="5" Element="0" Direction="0" Quantity="1" PositionX="206" PositionY="54"/> <!-- "Condra" -->
+		<Config Class="576" Range="5" Element="0" Direction="0" Quantity="1" PositionX="209" PositionY="47"/> <!-- "Narcondra" -->
+		<Config Class="575" Range="5" Element="0" Direction="0" Quantity="1" PositionX="221" PositionY="43"/> <!-- "Condra" -->
+		<Config Class="575" Range="5" Element="0" Direction="0" Quantity="1" PositionX="150" PositionY="52"/> <!-- "Condra" -->
+		<Config Class="575" Range="5" Element="0" Direction="0" Quantity="1" PositionX="152" PositionY="44"/> <!-- "Condra" -->
+		<Config Class="575" Range="5" Element="0" Direction="0" Quantity="1" PositionX="219" PositionY="58"/> <!-- "Condra" -->
+		<Config Class="575" Range="5" Element="0" Direction="0" Quantity="1" PositionX="197" PositionY="81"/> <!-- "Condra" -->
+		<Config Class="575" Range="5" Element="0" Direction="0" Quantity="1" PositionX="206" PositionY="83"/> <!-- "Condra" -->
+		<Config Class="575" Range="5" Element="0" Direction="0" Quantity="1" PositionX="203" PositionY="102"/> <!-- "Condra" -->
+		<Config Class="575" Range="5" Element="0" Direction="0" Quantity="1" PositionX="211" PositionY="107"/> <!-- "Condra" -->
+		<Config Class="576" Range="5" Element="0" Direction="0" Quantity="1" PositionX="208" PositionY="51"/> <!-- "Narcondra" -->
+		<Config Class="576" Range="5" Element="0" Direction="0" Quantity="1" PositionX="186" PositionY="61"/> <!-- "Narcondra" -->
+		<Config Class="576" Range="5" Element="0" Direction="0" Quantity="1" PositionX="189" PositionY="63"/> <!-- "Narcondra" -->
+		<Config Class="576" Range="5" Element="0" Direction="0" Quantity="1" PositionX="199" PositionY="86"/> <!-- "Narcondra" -->
+		<Config Class="576" Range="5" Element="0" Direction="0" Quantity="1" PositionX="203" PositionY="80"/> <!-- "Narcondra" -->
+		<Config Class="576" Range="5" Element="0" Direction="0" Quantity="1" PositionX="202" PositionY="107"/> <!-- "Narcondra" -->
+		<Config Class="576" Range="5" Element="0" Direction="0" Quantity="1" PositionX="211" PositionY="101"/> <!-- "Narcondra" -->
+		<Config Class="576" Range="5" Element="0" Direction="0" Quantity="1" PositionX="210" PositionY="130"/> <!-- "Narcondra" -->
+		<Config Class="576" Range="5" Element="0" Direction="0" Quantity="1" PositionX="215" PositionY="132"/> <!-- "Narcondra" -->
+		<Config Class="575" Range="5" Element="0" Direction="0" Quantity="1" PositionX="215" PositionY="128"/> <!-- "Condra" -->
+		<Config Class="575" Range="5" Element="0" Direction="0" Quantity="1" PositionX="211" PositionY="126"/> <!-- "Condra" -->
+		<Config Class="571" Range="5" Element="0" Direction="0" Quantity="1" PositionX="209" PositionY="133"/> <!-- "Orcus" -->
+		<Config Class="572" Range="5" Element="0" Direction="0" Quantity="1" PositionX="217" PositionY="130"/> <!-- "Gollock" -->
+		<Config Class="571" Range="5" Element="0" Direction="0" Quantity="1" PositionX="202" PositionY="157"/> <!-- "Orcus" -->
+		<Config Class="571" Range="5" Element="0" Direction="0" Quantity="1" PositionX="205" PositionY="154"/> <!-- "Orcus" -->
+		<Config Class="571" Range="5" Element="0" Direction="0" Quantity="1" PositionX="211" PositionY="152"/> <!-- "Orcus" -->
+		<Config Class="571" Range="5" Element="0" Direction="0" Quantity="1" PositionX="211" PositionY="156"/> <!-- "Orcus" -->
+		<Config Class="571" Range="5" Element="0" Direction="0" Quantity="1" PositionX="208" PositionY="167"/> <!-- "Orcus" -->
+		<Config Class="571" Range="5" Element="0" Direction="0" Quantity="1" PositionX="212" PositionY="171"/> <!-- "Orcus" -->
+		<Config Class="571" Range="5" Element="0" Direction="0" Quantity="1" PositionX="209" PositionY="169"/> <!-- "Orcus" -->
+		<Config Class="572" Range="5" Element="0" Direction="0" Quantity="1" PositionX="203" PositionY="150"/> <!-- "Gollock" -->
+		<Config Class="572" Range="5" Element="0" Direction="0" Quantity="1" PositionX="207" PositionY="156"/> <!-- "Gollock" -->
+		<Config Class="572" Range="5" Element="0" Direction="0" Quantity="1" PositionX="207" PositionY="152"/> <!-- "Gollock" -->
+		<Config Class="572" Range="5" Element="0" Direction="0" Quantity="1" PositionX="209" PositionY="158"/> <!-- "Gollock" -->
+		<Config Class="572" Range="5" Element="0" Direction="0" Quantity="1" PositionX="204" PositionY="169"/> <!-- "Gollock" -->
+		<Config Class="572" Range="5" Element="0" Direction="0" Quantity="1" PositionX="212" PositionY="166"/> <!-- "Gollock" -->
+		<Config Class="572" Range="5" Element="0" Direction="0" Quantity="1" PositionX="196" PositionY="164"/> <!-- "Gollock" -->
+		<Config Class="572" Range="5" Element="0" Direction="0" Quantity="1" PositionX="196" PositionY="152"/> <!-- "Gollock" -->
+	</MONSTER>
+	<EVENT/>
+</MonsterSetBase>

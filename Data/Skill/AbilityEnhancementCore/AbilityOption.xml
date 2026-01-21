@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    =     MUDevs Emulator Season 20.2-3 FREE                       =
+    =     www.mudevs.com                                           =
+    =                                                              =
+    =     Released: January 1, 2026                                =
+    =     Free for the MU Online community                         =
+    ================================================================
+-->
+<!--
+// ============================================================
+// == www.mudevs.com
+// == MuDevs S19.1-3
+// == Update 19/Sep/2023
+// ============================================================
+-->
+
+<AbilityOption>
+	<CardInfo ISection="20" IType="235" Name="[Extra Damage] Nuke">
+		<Option Index="-1" OptionIndex="80" FormulaSubID="0" />
+	</CardInfo>
+	<CardInfo ISection="20" IType="236" Name="[Extra Damage] Bolt">
+		<Option Index="-1" OptionIndex="81" FormulaSubID="0" />
+	</CardInfo>
+	<CardInfo ISection="20" IType="237" Name="[Extra Damage] AoE">
+		<Option Index="-1" OptionIndex="82" FormulaSubID="0" />
+	</CardInfo>
+	<CardInfo ISection="20" IType="213" Name="[Blue] Option Ability Card Type 1">
+		<Option Index="0" OptionIndex="15" FormulaSubID="52" />
+		<Option Index="1" OptionIndex="42" FormulaSubID="53" />
+		<Option Index="2" OptionIndex="48" FormulaSubID="54" />
+		<Option Index="3" OptionIndex="5" FormulaSubID="55" />
+		<Option Index="4" OptionIndex="33" FormulaSubID="56" />
+		<Option Index="5" OptionIndex="35" FormulaSubID="57" />
+		<Option Index="6" OptionIndex="19" FormulaSubID="58" />
+		<Option Index="7" OptionIndex="20" FormulaSubID="59" />
+		<Option Index="8" OptionIndex="21" FormulaSubID="60" />
+		<Option Index="9" OptionIndex="29" FormulaSubID="61" />
+		<Option Index="10" OptionIndex="30" FormulaSubID="62" />
+		<Option Index="11" OptionIndex="31" FormulaSubID="63" />
+		<Option Index="12" OptionIndex="3" FormulaSubID="64" />
+	</CardInfo>
+	
+	<CardInfo ISection="20" IType="214" Name="[Blue] Option Ability Card Type 2">
+		<Option Index="13" OptionIndex="16" FormulaSubID="65" />
+		<Option Index="14" OptionIndex="43" FormulaSubID="66" />
+		<Option Index="15" OptionIndex="13" FormulaSubID="67" />
+		<Option Index="16" OptionIndex="6" FormulaSubID="68" />
+		<Option Index="17" OptionIndex="11" FormulaSubID="69" />
+		<Option Index="18" OptionIndex="36" FormulaSubID="70" />
+		<Option Index="19" OptionIndex="83" FormulaSubID="71" />
+		<Option Index="20" OptionIndex="84" FormulaSubID="72" />
+		<Option Index="21" OptionIndex="51" FormulaSubID="73" />
+		<Option Index="22" OptionIndex="56" FormulaSubID="74" />
+		<Option Index="23" OptionIndex="61" FormulaSubID="75" />
+		<Option Index="24" OptionIndex="68" FormulaSubID="76" />
+		<Option Index="25" OptionIndex="69" FormulaSubID="77" />
+		<Option Index="26" OptionIndex="70" FormulaSubID="78" />
+	</CardInfo>                                      
+	<CardInfo ISection="20" IType="215" Name="[Blue] Option Ability Card Type 3">
+		<Option Index="27" OptionIndex="17" FormulaSubID="79" />
+		<Option Index="28" OptionIndex="44" FormulaSubID="80" />
+		<Option Index="29" OptionIndex="47" FormulaSubID="81" />
+		<Option Index="30" OptionIndex="7" FormulaSubID="82" />
+		<Option Index="31" OptionIndex="34" FormulaSubID="83" />
+		<Option Index="32" OptionIndex="28" FormulaSubID="84" />
+		<Option Index="33" OptionIndex="85" FormulaSubID="84" />
+		<Option Index="34" OptionIndex="86" FormulaSubID="84" />
+		<Option Index="35" OptionIndex="22" FormulaSubID="85" />
+		<Option Index="36" OptionIndex="23" FormulaSubID="86" />
+		<Option Index="37" OptionIndex="24" FormulaSubID="87" />
+		<Option Index="38" OptionIndex="41" FormulaSubID="88" />
+		<Option Index="39" OptionIndex="29" FormulaSubID="89" />
+		<Option Index="40" OptionIndex="30" FormulaSubID="90" />
+		<Option Index="41" OptionIndex="31" FormulaSubID="91" />
+		<Option Index="42" OptionIndex="3" FormulaSubID="92" />
+	</CardInfo>
+	
+	<CardInfo ISection="20" IType="216" Name="[Blue] Option Ability Card Type 4">
+		<Option Index="43" OptionIndex="18" FormulaSubID="93" />
+		<Option Index="44" OptionIndex="45" FormulaSubID="94" />
+		<Option Index="45" OptionIndex="4" FormulaSubID="95" />
+		<Option Index="46" OptionIndex="8" FormulaSubID="96" />
+		<Option Index="47" OptionIndex="12" FormulaSubID="97" />
+		<Option Index="48" OptionIndex="14" FormulaSubID="98" />
+		<Option Index="49" OptionIndex="2" FormulaSubID="99" />
+		<Option Index="50" OptionIndex="10" FormulaSubID="100" />
+		<Option Index="51" OptionIndex="0" FormulaSubID="101" />
+		<Option Index="53" OptionIndex="68" FormulaSubID="103" />
+		<Option Index="54" OptionIndex="69" FormulaSubID="104" />
+		<Option Index="55" OptionIndex="70" FormulaSubID="105" />
+	</CardInfo>
+	<CardInfo ISection="20" IType="217" Name="[Blue] Option Ability Card Type 5">
+		<Option Index="56" OptionIndex="64" FormulaSubID="106" />
+		<Option Index="57" OptionIndex="46" FormulaSubID="107" />
+		<Option Index="58" OptionIndex="9" FormulaSubID="108" />
+		<Option Index="59" OptionIndex="39" FormulaSubID="109" />
+		<Option Index="60" OptionIndex="40" FormulaSubID="110" />
+		<Option Index="61" OptionIndex="25" FormulaSubID="111" />
+		<Option Index="62" OptionIndex="26" FormulaSubID="112" />
+		<Option Index="63" OptionIndex="27" FormulaSubID="113" />
+		<Option Index="64" OptionIndex="37" FormulaSubID="114" />
+		<Option Index="65" OptionIndex="38" FormulaSubID="115" />
+		<Option Index="66" OptionIndex="29" FormulaSubID="116" />
+		<Option Index="67" OptionIndex="30" FormulaSubID="117" />
+		<Option Index="68" OptionIndex="31" FormulaSubID="118" />
+		<Option Index="69" OptionIndex="3" FormulaSubID="119" />
+	</CardInfo>
+	<CardInfo ISection="20" IType="218" Name="[Green] Option Ability Card Type 1">
+		<Option Index="70" OptionIndex="15" FormulaSubID="120" />
+		<Option Index="71" OptionIndex="42" FormulaSubID="121" />
+		<Option Index="72" OptionIndex="48" FormulaSubID="122" />
+		<Option Index="73" OptionIndex="5" FormulaSubID="123" />
+		<Option Index="74" OptionIndex="33" FormulaSubID="124" />
+		<Option Index="75" OptionIndex="35" FormulaSubID="125" />
+		<Option Index="76" OptionIndex="19" FormulaSubID="126" />
+		<Option Index="77" OptionIndex="20" FormulaSubID="127" />
+		<Option Index="78" OptionIndex="21" FormulaSubID="128" />
+		<Option Index="79" OptionIndex="29" FormulaSubID="129" />
+		<Option Index="80" OptionIndex="30" FormulaSubID="130" />
+		<Option Index="81" OptionIndex="31" FormulaSubID="131" />
+		<Option Index="82" OptionIndex="3" FormulaSubID="132" />
+	</CardInfo>
+	<CardInfo ISection="20" IType="219" Name="[Green] Option Ability Card Type 2">
+		<Option Index="83" OptionIndex="16" FormulaSubID="133" />
+		<Option Index="84" OptionIndex="43" FormulaSubID="134" />
+		<Option Index="85" OptionIndex="13" FormulaSubID="135" />
+		<Option Index="86" OptionIndex="6" FormulaSubID="136" />
+		<Option Index="87" OptionIndex="11" FormulaSubID="137" />
+		<Option Index="88" OptionIndex="36" FormulaSubID="138" />
+		<Option Index="89" OptionIndex="83" FormulaSubID="139" />
+		<Option Index="90" OptionIndex="84" FormulaSubID="140" />
+		<Option Index="91" OptionIndex="51" FormulaSubID="141" />
+		<Option Index="92" OptionIndex="56" FormulaSubID="142" />
+		<Option Index="93" OptionIndex="61" FormulaSubID="143" />
+		<Option Index="94" OptionIndex="68" FormulaSubID="144" />
+		<Option Index="95" OptionIndex="69" FormulaSubID="145" />
+		<Option Index="96" OptionIndex="70" FormulaSubID="146" />
+	</CardInfo>
+	<CardInfo ISection="20" IType="220" Name="[Green] Option Ability Card Type 3">
+		<Option Index="97" OptionIndex="17" FormulaSubID="147" />
+		<Option Index="98" OptionIndex="44" FormulaSubID="148" />
+		<Option Index="99" OptionIndex="47" FormulaSubID="149" />
+		<Option Index="100" OptionIndex="7" FormulaSubID="150" />
+		<Option Index="101" OptionIndex="34" FormulaSubID="151" />
+		<Option Index="102" OptionIndex="28" FormulaSubID="152" />
+		<Option Index="103" OptionIndex="85" FormulaSubID="84" />
+		<Option Index="104" OptionIndex="86" FormulaSubID="84" />
+		<Option Index="105" OptionIndex="22" FormulaSubID="153" />
+		<Option Index="106" OptionIndex="23" FormulaSubID="154" />
+		<Option Index="107" OptionIndex="24" FormulaSubID="155" />
+		<Option Index="108" OptionIndex="41" FormulaSubID="156" />
+		<Option Index="109" OptionIndex="29" FormulaSubID="157" />
+		<Option Index="110" OptionIndex="30" FormulaSubID="158" />
+		<Option Index="111" OptionIndex="31" FormulaSubID="159" />
+		<Option Index="112" OptionIndex="3" FormulaSubID="160" />
+	</CardInfo>
+	<CardInfo ISection="20" IType="221" Name="[Green] Option Ability Card Type 4">
+		<Option Index="113" OptionIndex="18" FormulaSubID="161" />
+		<Option Index="114" OptionIndex="45" FormulaSubID="162" />
+		<Option Index="115" OptionIndex="4" FormulaSubID="163" />
+		<Option Index="116" OptionIndex="8" FormulaSubID="164" />
+		<Option Index="117" OptionIndex="12" FormulaSubID="165" />
+		<Option Index="118" OptionIndex="14" FormulaSubID="166" />
+		<Option Index="119" OptionIndex="2" FormulaSubID="167" />
+		<Option Index="120" OptionIndex="10" FormulaSubID="168" />
+		<Option Index="121" OptionIndex="0" FormulaSubID="169" />
+		<Option Index="123" OptionIndex="68" FormulaSubID="171" />
+		<Option Index="124" OptionIndex="69" FormulaSubID="172" />
+		<Option Index="125" OptionIndex="70" FormulaSubID="173" />
+	</CardInfo>
+	<CardInfo ISection="20" IType="222" Name="[Green] Option Ability Card Type 5">
+		<Option Index="126" OptionIndex="64" FormulaSubID="174" />
+		<Option Index="127" OptionIndex="46" FormulaSubID="175" />
+		<Option Index="128" OptionIndex="9" FormulaSubID="176" />
+		<Option Index="129" OptionIndex="39" FormulaSubID="177" />
+		<Option Index="130" OptionIndex="40" FormulaSubID="178" />
+		<Option Index="131" OptionIndex="25" FormulaSubID="179" />
+		<Option Index="132" OptionIndex="26" FormulaSubID="180" />
+		<Option Index="133" OptionIndex="27" FormulaSubID="181" />
+		<Option Index="134" OptionIndex="37" FormulaSubID="182" />
+		<Option Index="135" OptionIndex="38" FormulaSubID="183" />
+		<Option Index="136" OptionIndex="29" FormulaSubID="184" />
+		<Option Index="137" OptionIndex="30" FormulaSubID="185" />
+		<Option Index="138" OptionIndex="31" FormulaSubID="186" />
+		<Option Index="139" OptionIndex="3" FormulaSubID="187" />
+	</CardInfo>
+	<CardInfo ISection="20" IType="223" Name="[Purple] Option Ability Card Type 1">
+		<Option Index="140" OptionIndex="15" FormulaSubID="188" />
+		<Option Index="141" OptionIndex="42" FormulaSubID="189" />
+		<Option Index="142" OptionIndex="48" FormulaSubID="190" />
+		<Option Index="143" OptionIndex="5" FormulaSubID="191" />
+		<Option Index="144" OptionIndex="33" FormulaSubID="192" />
+		<Option Index="145" OptionIndex="35" FormulaSubID="193" />
+		<Option Index="146" OptionIndex="19" FormulaSubID="194" />
+		<Option Index="147" OptionIndex="20" FormulaSubID="195" />
+		<Option Index="148" OptionIndex="21" FormulaSubID="196" />
+		<Option Index="149" OptionIndex="29" FormulaSubID="197" />
+		<Option Index="150" OptionIndex="30" FormulaSubID="198" />
+		<Option Index="151" OptionIndex="31" FormulaSubID="199" />
+		<Option Index="152" OptionIndex="3" FormulaSubID="200" />
+	</CardInfo>
+	<CardInfo ISection="20" IType="224" Name="[Purple] Option Ability Card Type 2">
+		<Option Index="153" OptionIndex="16" FormulaSubID="201" />
+		<Option Index="154" OptionIndex="43" FormulaSubID="202" />
+		<Option Index="155" OptionIndex="13" FormulaSubID="203" />
+		<Option Index="156" OptionIndex="6" FormulaSubID="204" />
+		<Option Index="157" OptionIndex="11" FormulaSubID="205" />
+		<Option Index="158" OptionIndex="36" FormulaSubID="206" />
+		<Option Index="159" OptionIndex="83" FormulaSubID="207" />
+		<Option Index="160" OptionIndex="84" FormulaSubID="208" />
+		<Option Index="161" OptionIndex="51" FormulaSubID="209" />
+		<Option Index="162" OptionIndex="56" FormulaSubID="210" />
+		<Option Index="163" OptionIndex="61" FormulaSubID="211" />
+		<Option Index="164" OptionIndex="68" FormulaSubID="212" />
+		<Option Index="165" OptionIndex="69" FormulaSubID="213" />
+		<Option Index="166" OptionIndex="70" FormulaSubID="214" />
+	</CardInfo>
+	<CardInfo ISection="20" IType="225" Name="[Purple] Option Ability Card Type 3">
+		<Option Index="167" OptionIndex="17" FormulaSubID="215" />
+		<Option Index="168" OptionIndex="44" FormulaSubID="216" />
+		<Option Index="169" OptionIndex="47" FormulaSubID="217" />
+		<Option Index="170" OptionIndex="7" FormulaSubID="218" />
+		<Option Index="171" OptionIndex="34" FormulaSubID="219" />
+		<Option Index="172" OptionIndex="28" FormulaSubID="220" />
+		<Option Index="173" OptionIndex="85" FormulaSubID="84" />
+		<Option Index="174" OptionIndex="86" FormulaSubID="84" />
+		<Option Index="175" OptionIndex="22" FormulaSubID="221" />
+		<Option Index="176" OptionIndex="23" FormulaSubID="222" />
+		<Option Index="177" OptionIndex="24" FormulaSubID="223" />
+		<Option Index="178" OptionIndex="41" FormulaSubID="224" />
+		<Option Index="179" OptionIndex="29" FormulaSubID="225" />
+		<Option Index="180" OptionIndex="30" FormulaSubID="226" />
+		<Option Index="181" OptionIndex="31" FormulaSubID="227" />
+		<Option Index="182" OptionIndex="3" FormulaSubID="228" />
+	</CardInfo>
+	<CardInfo ISection="20" IType="226" Name="[Purple] Option Ability Card Type 4">
+		<Option Index="183" OptionIndex="18" FormulaSubID="229" />
+		<Option Index="184" OptionIndex="45" FormulaSubID="230" />
+		<Option Index="185" OptionIndex="4" FormulaSubID="231" />
+		<Option Index="186" OptionIndex="8" FormulaSubID="232" />
+		<Option Index="187" OptionIndex="12" FormulaSubID="233" />
+		<Option Index="188" OptionIndex="14" FormulaSubID="234" />
+		<Option Index="189" OptionIndex="2" FormulaSubID="235" />
+		<Option Index="190" OptionIndex="10" FormulaSubID="236" />
+		<Option Index="191" OptionIndex="0" FormulaSubID="237" />
+		<Option Index="193" OptionIndex="68" FormulaSubID="239" />
+		<Option Index="194" OptionIndex="69" FormulaSubID="240" />
+		<Option Index="195" OptionIndex="70" FormulaSubID="241" />
+	</CardInfo>
+	<CardInfo ISection="20" IType="227" Name="[Purple] Option Ability Card Type 5">
+		<Option Index="196" OptionIndex="64" FormulaSubID="242" />
+		<Option Index="197" OptionIndex="46" FormulaSubID="243" />
+		<Option Index="198" OptionIndex="9" FormulaSubID="244" />
+		<Option Index="199" OptionIndex="39" FormulaSubID="245" />
+		<Option Index="200" OptionIndex="40" FormulaSubID="246" />
+		<Option Index="201" OptionIndex="25" FormulaSubID="247" />
+		<Option Index="202" OptionIndex="26" FormulaSubID="248" />
+		<Option Index="203" OptionIndex="27" FormulaSubID="249" />
+		<Option Index="204" OptionIndex="37" FormulaSubID="250" />
+		<Option Index="205" OptionIndex="38" FormulaSubID="251" />
+		<Option Index="206" OptionIndex="29" FormulaSubID="252" />
+		<Option Index="207" OptionIndex="30" FormulaSubID="253" />
+		<Option Index="208" OptionIndex="31" FormulaSubID="254" />
+		<Option Index="209" OptionIndex="3" FormulaSubID="255" />
+	</CardInfo>
+	<CardInfo ISection="20" IType="228" Name="[Blue] Elite Ability Card">
+		<Option Index="210" OptionIndex="52" FormulaSubID="256" />
+		<Option Index="211" OptionIndex="51" FormulaSubID="257" />
+		<Option Index="212" OptionIndex="50" FormulaSubID="258" />
+		<Option Index="213" OptionIndex="53" FormulaSubID="259" />
+		<Option Index="214" OptionIndex="3" FormulaSubID="260" />
+		<Option Index="215" OptionIndex="71" FormulaSubID="261" />
+		<Option Index="216" OptionIndex="72" FormulaSubID="262" />
+		<Option Index="217" OptionIndex="73" FormulaSubID="263" />
+	</CardInfo>
+	<CardInfo ISection="20" IType="229" Name="[Green] Elite Ability Card">
+		<Option Index="218" OptionIndex="62" FormulaSubID="264" />
+		<Option Index="219" OptionIndex="56" FormulaSubID="265" />
+		<Option Index="220" OptionIndex="55" FormulaSubID="266" />
+		<Option Index="221" OptionIndex="58" FormulaSubID="267" />
+		<Option Index="222" OptionIndex="3" FormulaSubID="268" />
+		<Option Index="223" OptionIndex="74" FormulaSubID="269" />
+		<Option Index="224" OptionIndex="75" FormulaSubID="270" />
+		<Option Index="225" OptionIndex="76" FormulaSubID="271" />
+	</CardInfo>
+	<CardInfo ISection="20" IType="230" Name="[Purple] Elite Ability Card">
+		<Option Index="226" OptionIndex="57" FormulaSubID="272" />
+		<Option Index="227" OptionIndex="61" FormulaSubID="273" />
+		<Option Index="228" OptionIndex="63" FormulaSubID="274" />
+		<Option Index="229" OptionIndex="60" FormulaSubID="275" />
+		<Option Index="230" OptionIndex="3" FormulaSubID="276" />
+		<Option Index="231" OptionIndex="77" FormulaSubID="277" />
+		<Option Index="232" OptionIndex="78" FormulaSubID="278" />
+		<Option Index="233" OptionIndex="79" FormulaSubID="279" />
+	</CardInfo>
+</AbilityOption>			

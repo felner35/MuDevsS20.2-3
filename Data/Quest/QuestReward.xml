@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    =     MUDevs Emulator Season 20.2-3 FREE                       =
+    =     www.mudevs.com                                           =
+    =                                                              =
+    =     Released: January 1, 2026                                =
+    =     Free for the MU Online community                         =
+    ================================================================
+-->
+<!--
+//==============================================================================================================================================//
+//	MuDevs.com
+//	Version: S20.1-1
+//	Update: Sep/24/2024
+//	Editor: OMEGA
+//==============================================================================================================================================//
+//	Info:
+//		Type 1 = Stats Point
+//		Type 2 = 
+//		Type 4 = 
+//		Type 5 = ItemReward: GremorySend=0 -> Inventory	/	GremorySend=1 -> GremoryCase
+//		Type 8 = 
+//		Type 16 = 
+//		Type 32 = 
+//		Type 64 = 
+//		Type 128 = 
+-->
+<QuestReward>
+	<Reward Type="1" GremoryEnabled="0" Index="200" Value="10" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="0" RequireState="1" DW="1" DK="1" FE="1" MG="0" DL="0" SU="1" RF="0" GL="0" RW="1" SL="1" GC="1" LM="1" KM="1" IK="1" AL="1" Name="Sebina - Locate the Scroll of the Emperor" />
+	<Reward Type="1" GremoryEnabled="0" Index="200" Value="10" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="1" RequireState="1" DW="1" DK="1" FE="1" MG="0" DL="0" SU="1" RF="0" GL="0" RW="1" SL="1" GC="1" LM="1" KM="1" IK="1" AL="1" Name="QuestName" />
+	<Reward Type="2" GremoryEnabled="0" Index="201" Value="0" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="1" RequireState="1" DW="1" DK="1" FE="1" MG="0" DL="0" SU="1" RF="0" GL="0" RW="1" SL="1" GC="1" LM="1" KM="1" IK="1" AL="1" Name="QuestName" />
+	<Reward Type="5" GremoryEnabled="0" Index="8328" Value="1" Level="1" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="1" RequireState="1" DW="0" DK="0" FE="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SL="1" GC="0" LM="0" KM="0" IK="0" AL="0" Name="[Slayer] Sebina - Broken Sword: Reward MuunInv - Deathmodus+1" />
+	<Reward Type="4" GremoryEnabled="0" Index="202" Value="0" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="2" RequireState="1" DW="2" DK="2" FE="2" MG="0" DL="0" SU="2" RF="0" GL="0" RW="2" SL="1" GC="1" LM="1" KM="1" IK="1" AL="2" Name="Marlon Quest - Ring of Honor" />
+	<Reward Type="8" GremoryEnabled="0" Index="203" Value="0" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="3" RequireState="1" DW="0" DK="2" FE="0" MG="0" DL="0" SU="0" RF="0" GL="1" RW="0" SL="0" GC="0" LM="0" KM="0" IK="0" AL="0" Name="Marlon Quest - Dark Stone" />
+	<Reward Type="5" GremoryEnabled="0" Index="8328" Value="1" Level="1" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="3" RequireState="1" DW="0" DK="0" FE="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SL="1" GC="0" LM="0" KM="0" IK="0" AL="0" Name="[Slayer] Marlon - DarkStone: Reward MuunInv - Deathmodus+1" />
+	<Reward Type="1" GremoryEnabled="0" Index="200" Value="20" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="4" RequireState="1" DW="2" DK="2" FE="2" MG="1" DL="1" SU="2" RF="1" GL="1" RW="2" SL="2" GC="2" LM="2" KM="2" IK="2" AL="2" Name="Priest Devin" />
+	<Reward Type="1" GremoryEnabled="0" Index="200" Value="20" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="5" RequireState="1" DW="2" DK="2" FE="2" MG="1" DL="1" SU="2" RF="1" GL="1" RW="2" SL="2" GC="2" LM="2" KM="2" IK="2" AL="2" Name="Priest Devin" />
+	<Reward Type="1" GremoryEnabled="0" Index="200" Value="30" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="6" RequireState="1" DW="2" DK="2" FE="2" MG="1" DL="1" SU="2" RF="1" GL="1" RW="2" SL="2" GC="2" LM="2" KM="2" IK="2" AL="2" Name="Priest Devin" />
+	<Reward Type="16" GremoryEnabled="0" Index="204" Value="0" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="6" RequireState="1" DW="2" DK="2" FE="2" MG="1" DL="1" SU="2" RF="1" GL="1" RW="2" SL="2" GC="2" LM="2" KM="2" IK="2" AL="2" Name="Priest Devin" />
+	<Reward Type="5" GremoryEnabled="0" Index="8328" Value="1" Level="1" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="6" RequireState="1" DW="0" DK="0" FE="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SL="2" GC="0" LM="0" KM="0" IK="0" AL="0" Name="[Slayer] Priest Devin - Kill Dark Elf: Reward MuunInv - Deathmodus+1" />
+	<Reward Type="1" GremoryEnabled="0" Index="200" Value="20" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="7" RequireState="1" DW="3" DK="3" FE="3" MG="2" DL="2" SU="3" RF="2" GL="2" RW="3" SL="3" GC="3" LM="3" KM="3" IK="3" AL="3" Name="QuestName" />
+	<Reward Type="1" GremoryEnabled="0" Index="200" Value="30" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="8" RequireState="1" DW="3" DK="3" FE="3" MG="2" DL="2" SU="3" RF="2" GL="2" RW="3" SL="3" GC="3" LM="3" KM="3" IK="3" AL="3" Name="QuestName" />
+	<Reward Type="1" GremoryEnabled="0" Index="200" Value="50" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="9" RequireState="1" DW="3" DK="3" FE="3" MG="2" DL="2" SU="3" RF="2" GL="2" RW="3" SL="3" GC="3" LM="3" KM="3" IK="3" AL="3" Name="QuestName" />
+	<Reward Type="5" GremoryEnabled="1" Index="6811" Value="1" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="9" RequireState="1" DW="3" DK="3" FE="3" MG="3" DL="3" SU="3" RF="3" GL="3" RW="3" SL="3" GC="3" LM="3" KM="3" IK="3" AL="3" Name="QuestName" />
+	<Reward Type="5" GremoryEnabled="0" Index="8403" SubIndex="8328" Value="1" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="9" RequireState="1" DW="0" DK="0" FE="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SL="3" GC="0" LM="0" KM="0" IK="0" AL="0" Name="[Slayer] Cent - Kill Cent: Reward MuunInv - Evolution Stone Deathmodus" />
+	<Reward Type="32" GremoryEnabled="0" Index="206" Value="0" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="9" RequireState="1" DW="3" DK="3" FE="3" MG="3" DL="3" SU="3" RF="3" GL="3" RW="3" SL="3" GC="3" LM="3" KM="3" IK="3" AL="3" Name="QuestName" />
+	<!-- Quest 5th -->
+	<Reward Type="5" GremoryEnabled="0" Index="10475" Value="0" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="10" RequireState="1" DW="4" DK="4" FE="4" MG="4" DL="4" SU="4" RF="4" GL="4" RW="4" SL="4" GC="4" LM="4" KM="4" IK="4" AL="4" Name="5th Class Up - New Power Nuke" />
+	<Reward Type="5" GremoryEnabled="0" Index="10476" Value="0" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="11" RequireState="1" DW="4" DK="4" FE="4" MG="4" DL="4" SU="4" RF="4" GL="4" RW="4" SL="4" GC="4" LM="4" KM="4" IK="4" AL="4" Name="5th Class Up - New Power Bolt" />
+	<Reward Type="5" GremoryEnabled="0" Index="10477" Value="0" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="12" RequireState="1" DW="4" DK="4" FE="4" MG="4" DL="4" SU="4" RF="4" GL="4" RW="4" SL="4" GC="4" LM="4" KM="4" IK="4" AL="4" Name="5th Class Up - New Power AoE" />
+	<Reward Type="1" GremoryEnabled="0" Index="200" Value="200" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="12" RequireState="1" DW="4" DK="4" FE="4" MG="4" DL="4" SU="4" RF="4" GL="4" RW="4" SL="4" GC="4" LM="4" KM="4" IK="4" AL="4" Name="5th Class Up - 200 pts" /> <!-- OMEGA ADD -->
+	<Reward Type="64" GremoryEnabled="0" Index="207" Value="0" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="12" RequireState="1" DW="4" DK="4" FE="4" MG="4" DL="4" SU="4" RF="4" GL="4" RW="4" SL="4" GC="4" LM="4" KM="4" IK="4" AL="4" Name="5th Class Up - Giant Mount (1)" />
+	<Reward Type="128" GremoryEnabled="0" Index="208" Value="3" Level="0" Durability="0" Option1="0" Option2="0" Option3="0" NewOption="0" RequireIndex="14" RequireState="1" DW="5" DK="5" FE="5" MG="5" DL="5" SU="5" RF="5" GL="5" RW="5" SL="5" GC="5" LM="5" KM="5" IK="5" AL="5" Name="5th Class Up - Giant Mount (2)" />																																																												
+</QuestReward>

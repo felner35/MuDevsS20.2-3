@@ -1,0 +1,62 @@
+//====================================================================================================//
+//	MuDevs.com
+//	Version: S20.2-2
+//	Update: May/13/2025
+//	Editor: OMEGA
+//====================================================================================================//
+//MapN   MapSX   MapSY   MapTX   MapTY   MinLevel   MaxLevel   MinReset   MaxReset   AccountLevel
+0        1       1       255     255     1          *          *          *          0	//Lorencia
+1        1       1       255     255     20         *          *          *          0	//Dungeon
+2        1       1       255     255     10         *          *          *          0	//Devias
+3        1       1       255     255     1          *          *          *          0	//Noria
+4        1       1       255     255     40         *          *          *          0	//Lost Tower
+6        1       1       255     255     50         *          *          *          0	//Arena
+7        1       1       255     255     50         *          *          *          0	//Atlans
+8        1       1       255     255     130        *          *          *          0	//Tarkan
+10       1       1       255     255     160        *          *          *          0	//Icarus
+30       1       1       255     255     1          *          *          *          0	//Castle Siege
+33       1       1       255     255     200        *          *          *          0	//Aida
+34       1       1       255     255     170        *          *          *          0	//Crywolf
+37       1       1       255     255     160        *          *          *          0	//Kanturu 1 2 3
+38       1       1       255     255     300        *          *          *          0	//Kanturu Relics
+41       1       1       255     255     300        *          *          *          0	//Barracks
+42       1       1       255     255     300        *          *          *          0	//Refuge
+51       1       1       255     255     1          *          *          *          0	//Elbeland
+56       1       1       255     255     380        *          *          *          0	//Swamp of Calmness
+57       1       1       255     255     380        *          *          *          0	//Raklion 1
+80       1       1       255     255     280        *          *          *          0	//Karutan 1
+81       1       1       255     255     380        *          *          *          0	//Karutan 2
+91       1       1       255     255     300        *          *          *          0	//Acheron 1
+95       1       1       255     255     300        *          *          *          0	//Deventer 1
+100      1       1       255     255     300        *          *          *          0	//Urk Mountain 1
+110      1       1       255     255     300        *          *          *          0	//Nars
+112      1       1       255     255     400        *          *          *          0	//Ferea
+113      1       1       255     255     630        *          *          *          0	//Nixies Lake
+116      1       1       255     255     770        *          *          *          0	//Deep Dungeon 1
+117      1       1       255     255     770        *          *          *          0	//Deep Dungeon 2
+118      1       1       255     255     770        *          *          *          0	//Deep Dungeon 3
+119      1       1       255     255     770        *          *          *          0	//Deep Dungeon 4
+120      1       1       255     255     770        *          *          *          0	//Deep Dungeon 5
+122      1       1       255     255     800        *          *          *          0	//Swamp of Darkness
+123      1       1       255     255     850        *          *          *          0	//Kubera Mine 1
+124      1       1       255     255     850        *          *          *          0	//Kubera Mine 2
+125      1       1       255     255     850        *          *          *          0	//Kubera Mine 3
+126      1       1       255     255     850        *          *          *          0	//Kubera Mine 4
+127      1       1       255     255     850        *          *          *          0	//Kubera Mine 5
+128      1       1       255     255     900        *          *          *          0	//Atlans Abyss 1
+129      1       1       255     255     925        *          *          *          0	//Atlans Abyss 2
+130      1       1       255     255     950        *          *          *          0	//Atlans Abyss 3
+131      1       1       255     255     1000       *          *          *          0	//Scorched Canyon
+132      1       1       255     255     1050       *          *          *          0	//Crimson Icarus
+133      1       1       255     255     1100       *          *          *          0	//Arenil Temple
+134      1       1       255     255     1150       *          *          *          0	//Gray Aida
+135      1       1       255     255     700        *          *          *          0	//Old Kethotun
+136      1       1       255     255     1200       *          *          *          0	//Burning Kethotun
+137      1       1       255     255     1250       *          *          *          0	//Kanturu Underground
+138      1       1       255     255     1300       *          *          *          0	//Ignis Volcanus
+140      1       1       255     255     1350       *          *          *          0	//Gore Tarkan
+141      1       1       255     255     1400       *          *          *          0	//Tormenta Island
+142      1       1       255     255     1450       *          *          *          0	//Twisted Karutan
+143      1       1       255     255     1500       *          *          *          0	//Kardamahal Underground Temple
+144      1       1       255     255     1550       *          *          *          0	//Swamp of Doom
+end

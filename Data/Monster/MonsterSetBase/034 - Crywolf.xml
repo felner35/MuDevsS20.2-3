@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC>
+		<Config Class="226" Range="0" Element="0" Direction="2" PositionX="135" PositionY="47"/> <!-- "Trainer" -->
+		<Config Class="256" Range="0" Element="0" Direction="2" PositionX="96" PositionY="25"/> <!-- "Lahap" -->
+		<Config Class="251" Range="0" Element="0" Direction="1" PositionX="145" PositionY="14"/> <!-- "Hanzo the Blacksmith" -->
+		<Config Class="240" Range="0" Element="0" Direction="2" PositionX="113" PositionY="56"/> <!-- "Safety Guardian" -->
+		<Config Class="224" Range="0" Element="0" Direction="4" PositionX="118" PositionY="11"/> <!-- "Guardsman" -->
+		<Config Class="204" Range="0" Element="0" Direction="2" PositionX="121" PositionY="31"/> <!-- "Wolf Status" -->
+		<Config Class="205" Range="0" Element="1" Direction="2" PositionX="125" PositionY="27"/> <!-- "Wolf Altar1" -->
+		<Config Class="206" Range="0" Element="2" Direction="2" PositionX="126" PositionY="35"/> <!-- "Wolf Altar2" -->
+		<Config Class="207" Range="0" Element="3" Direction="2" PositionX="120" PositionY="38"/> <!-- "Wolf Altar3" -->
+		<Config Class="208" Range="0" Element="4" Direction="2" PositionX="115" PositionY="35"/> <!-- "Wolf Altar4" -->
+		<Config Class="209" Range="0" Element="5" Direction="2" PositionX="117" PositionY="27"/> <!-- "Wolf Altar5" -->
+		<Config Class="406" Range="0" Element="0" Direction="1" PositionX="228" PositionY="48"/> <!-- "Apostle Devin" -->
+		<Config Class="407" Range="0" Element="0" Direction="1" PositionX="224" PositionY="48"/> <!-- "Werewolf Quarel" -->
+		<Config Class="407" Range="0" Element="0" Direction="1" PositionX="62" PositionY="239"/> <!-- "Werewolf Quarel" -->
+		<Config Class="248" Range="0" Element="0" Direction="2" PositionX="99" PositionY="40"/> <!-- "Wandering Merchant Martin" -->
+	</NPC>
+	<SPOT/>
+	<MONSTER>
+		<Config Class="310" Range="30" Element="0" Direction="-1" PositionX="60" PositionY="38"/> <!-- "Hammer Scout" -->
+		<Config Class="310" Range="30" Element="0" Direction="-1" PositionX="74" PositionY="20"/> <!-- "Hammer Scout" -->
+		<Config Class="310" Range="30" Element="0" Direction="-1" PositionX="78" PositionY="51"/> <!-- "Hammer Scout" -->
+		<Config Class="310" Range="30" Element="0" Direction="-1" PositionX="88" PositionY="60"/> <!-- "Hammer Scout" -->
+		<Config Class="310" Range="30" Element="0" Direction="-1" PositionX="150" PositionY="60"/> <!-- "Hammer Scout" -->
+		<Config Class="310" Range="30" Element="0" Direction="-1" PositionX="162" PositionY="41"/> <!-- "Hammer Scout" -->
+		<Config Class="310" Range="30" Element="0" Direction="-1" PositionX="164" PositionY="18"/> <!-- "Hammer Scout" -->
+		<Config Class="310" Range="30" Element="0" Direction="-1" PositionX="178" PositionY="22"/> <!-- "Hammer Scout" -->
+		<Config Class="310" Range="30" Element="0" Direction="-1" PositionX="179" PositionY="48"/> <!-- "Hammer Scout" -->
+		<Config Class="310" Range="30" Element="0" Direction="-1" PositionX="191" PositionY="27"/> <!-- "Hammer Scout" -->
+		<Config Class="310" Range="30" Element="0" Direction="-1" PositionX="194" PositionY="44"/> <!-- "Hammer Scout" -->
+		<Config Class="310" Range="30" Element="0" Direction="-1" PositionX="201" PositionY="40"/> <!-- "Hammer Scout" -->
+		<Config Class="310" Range="30" Element="0" Direction="-1" PositionX="205" PositionY="46"/> <!-- "Hammer Scout" -->
+		<Config Class="311" Range="30" Element="0" Direction="-1" PositionX="22" PositionY="100"/> <!-- "Lance Scout" -->
+		<Config Class="311" Range="30" Element="0" Direction="-1" PositionX="35" PositionY="78"/> <!-- "Lance Scout" -->
+		<Config Class="311" Range="30" Element="0" Direction="-1" PositionX="47" PositionY="53"/> <!-- "Lance Scout" -->
+		<Config Class="311" Range="30" Element="0" Direction="-1" PositionX="103" PositionY="71"/> <!-- "Lance Scout" -->
+		<Config Class="311" Range="30" Element="0" Direction="-1" PositionX="117" PositionY="99"/> <!-- "Lance Scout" -->
+		<Config Class="311" Range="30" Element="0" Direction="-1" PositionX="122" PositionY="78"/> <!-- "Lance Scout" -->
+		<Config Class="311" Range="30" Element="0" Direction="-1" PositionX="135" PositionY="69"/> <!-- "Lance Scout" -->
+		<Config Class="311" Range="30" Element="0" Direction="-1" PositionX="157" PositionY="78"/> <!-- "Lance Scout" -->
+		<Config Class="311" Range="30" Element="0" Direction="-1" PositionX="197" PositionY="78"/> <!-- "Lance Scout" -->
+		<Config Class="311" Range="30" Element="0" Direction="-1" PositionX="211" PositionY="69"/> <!-- "Lance Scout" -->
+		<Config Class="311" Range="30" Element="0" Direction="-1" PositionX="225" PositionY="68"/> <!-- "Lance Scout" -->
+		<Config Class="311" Range="30" Element="0" Direction="-1" PositionX="231" PositionY="78"/> <!-- "Lance Scout" -->
+		<Config Class="312" Range="30" Element="0" Direction="-1" PositionX="90" PositionY="88"/> <!-- "Bow Scout" -->
+		<Config Class="312" Range="30" Element="0" Direction="-1" PositionX="122" PositionY="115"/> <!-- "Bow Scout" -->
+		<Config Class="312" Range="30" Element="0" Direction="-1" PositionX="146" PositionY="88"/> <!-- "Bow Scout" -->
+		<Config Class="312" Range="30" Element="0" Direction="-1" PositionX="155" PositionY="115"/> <!-- "Bow Scout" -->
+		<Config Class="312" Range="30" Element="0" Direction="-1" PositionX="168" PositionY="88"/> <!-- "Bow Scout" -->
+		<Config Class="312" Range="30" Element="0" Direction="-1" PositionX="178" PositionY="88"/> <!-- "Bow Scout" -->
+		<Config Class="312" Range="30" Element="0" Direction="-1" PositionX="202" PositionY="98"/> <!-- "Bow Scout" -->
+		<Config Class="312" Range="30" Element="0" Direction="-1" PositionX="217" PositionY="94"/> <!-- "Bow Scout" -->
+		<Config Class="312" Range="30" Element="0" Direction="-1" PositionX="236" PositionY="88"/> <!-- "Bow Scout" -->
+		<Config Class="313" Range="30" Element="0" Direction="-1" PositionX="19" PositionY="131"/> <!-- "Werewolf" -->
+		<Config Class="313" Range="30" Element="0" Direction="-1" PositionX="46" PositionY="123"/> <!-- "Werewolf" -->
+		<Config Class="313" Range="30" Element="0" Direction="-1" PositionX="71" PositionY="109"/> <!-- "Werewolf" -->
+		<Config Class="313" Range="30" Element="0" Direction="-1" PositionX="82" PositionY="130"/> <!-- "Werewolf" -->
+		<Config Class="313" Range="30" Element="0" Direction="-1" PositionX="123" PositionY="145"/> <!-- "Werewolf" -->
+		<Config Class="313" Range="30" Element="0" Direction="-1" PositionX="164" PositionY="144"/> <!-- "Werewolf" -->
+		<Config Class="313" Range="30" Element="0" Direction="-1" PositionX="197" PositionY="145"/> <!-- "Werewolf" -->
+		<Config Class="313" Range="30" Element="0" Direction="-1" PositionX="204" PositionY="130"/> <!-- "Werewolf" -->
+		<Config Class="313" Range="30" Element="0" Direction="-1" PositionX="218" PositionY="110"/> <!-- "Werewolf" -->
+		<Config Class="313" Range="30" Element="0" Direction="-1" PositionX="235" PositionY="110"/> <!-- "Werewolf" -->
+		<Config Class="313" Range="30" Element="0" Direction="-1" PositionX="240" PositionY="131"/> <!-- "Werewolf" -->
+		<Config Class="314" Range="30" Element="0" Direction="-1" PositionX="16" PositionY="156"/> <!-- "Scout(Hero)" -->
+		<Config Class="314" Range="30" Element="0" Direction="-1" PositionX="65" PositionY="148"/> <!-- "Scout(Hero)" -->
+		<Config Class="314" Range="30" Element="0" Direction="-1" PositionX="92" PositionY="156"/> <!-- "Scout(Hero)" -->
+		<Config Class="314" Range="30" Element="0" Direction="-1" PositionX="236" PositionY="156"/> <!-- "Scout(Hero)" -->
+		<Config Class="314" Range="30" Element="0" Direction="-1" PositionX="236" PositionY="156"/> <!-- "Scout(Hero)" -->
+		<Config Class="315" Range="30" Element="0" Direction="-1" PositionX="30" PositionY="172"/> <!-- "Werewolf(Hero)" -->
+		<Config Class="315" Range="30" Element="0" Direction="-1" PositionX="49" PositionY="194"/> <!-- "Werewolf(Hero)" -->
+		<Config Class="315" Range="30" Element="0" Direction="-1" PositionX="52" PositionY="171"/> <!-- "Werewolf(Hero)" -->
+		<Config Class="315" Range="30" Element="0" Direction="-1" PositionX="85" PositionY="230"/> <!-- "Werewolf(Hero)" -->
+		<Config Class="315" Range="30" Element="0" Direction="-1" PositionX="102" PositionY="171"/> <!-- "Werewolf(Hero)" -->
+		<Config Class="315" Range="30" Element="0" Direction="-1" PositionX="115" PositionY="204"/> <!-- "Werewolf(Hero)" -->
+		<Config Class="315" Range="30" Element="0" Direction="-1" PositionX="133" PositionY="195"/> <!-- "Werewolf(Hero)" -->
+		<Config Class="315" Range="30" Element="0" Direction="-1" PositionX="133" PositionY="214"/> <!-- "Werewolf(Hero)" -->
+		<Config Class="315" Range="30" Element="0" Direction="-1" PositionX="170" PositionY="208"/> <!-- "Werewolf(Hero)" -->
+		<Config Class="315" Range="30" Element="0" Direction="-1" PositionX="199" PositionY="200"/> <!-- "Werewolf(Hero)" -->
+		<Config Class="316" Range="30" Element="0" Direction="-1" PositionX="47" PositionY="184"/> <!-- "Balram" -->
+		<Config Class="316" Range="30" Element="0" Direction="-1" PositionX="84" PositionY="201"/> <!-- "Balram" -->
+		<Config Class="316" Range="30" Element="0" Direction="-1" PositionX="104" PositionY="194"/> <!-- "Balram" -->
+		<Config Class="316" Range="30" Element="0" Direction="-1" PositionX="117" PositionY="184"/> <!-- "Balram" -->
+		<Config Class="316" Range="30" Element="0" Direction="-1" PositionX="146" PositionY="184"/> <!-- "Balram" -->
+		<Config Class="316" Range="30" Element="0" Direction="-1" PositionX="161" PositionY="194"/> <!-- "Balram" -->
+		<Config Class="316" Range="30" Element="0" Direction="-1" PositionX="173" PositionY="184"/> <!-- "Balram" -->
+		<Config Class="316" Range="30" Element="0" Direction="-1" PositionX="228" PositionY="180"/> <!-- "Balram" -->
+		<Config Class="317" Range="30" Element="0" Direction="-1" PositionX="114" PositionY="164"/> <!-- "Soram" -->
+		<Config Class="317" Range="30" Element="0" Direction="-1" PositionX="140" PositionY="230"/> <!-- "Soram" -->
+		<Config Class="317" Range="30" Element="0" Direction="-1" PositionX="147" PositionY="164"/> <!-- "Soram" -->
+		<Config Class="317" Range="30" Element="0" Direction="-1" PositionX="168" PositionY="229"/> <!-- "Soram" -->
+		<Config Class="317" Range="30" Element="0" Direction="-1" PositionX="177" PositionY="167"/> <!-- "Soram" -->
+		<Config Class="316" Range="30" Element="0" Direction="-1" PositionX="65" PositionY="212"/> <!-- "Balram" -->
+		<Config Class="316" Range="30" Element="0" Direction="-1" PositionX="100" PositionY="217"/> <!-- "Balram" -->
+		<Config Class="316" Range="30" Element="0" Direction="-1" PositionX="153" PositionY="215"/> <!-- "Balram" -->
+		<Config Class="317" Range="30" Element="0" Direction="-1" PositionX="115" PositionY="221"/> <!-- "Soram" -->
+		<Config Class="412" Range="5" Element="0" Direction="0" Quantity="1" PositionX="207" PositionY="44"/> <!-- "Dark Elf (Trainee Soldier)" -->
+	</MONSTER>
+	<EVENT/>
+</MonsterSetBase>

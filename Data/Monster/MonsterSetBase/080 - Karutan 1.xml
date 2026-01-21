@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC>
+		<Config Class="577" Range="0" Element="0" Direction="3" PositionX="121" PositionY="102"/> <!-- "Leina the Merchant" -->
+		<Config Class="578" Range="0" Element="0" Direction="3" PositionX="117" PositionY="126"/> <!-- "Weapons Merchant Bolo" -->
+		<Config Class="240" Range="0" Element="0" Direction="2" PositionX="123" PositionY="132"/> <!-- "Safety Guardian" -->
+		<Config Class="240" Range="0" Element="0" Direction="3" PositionX="122" PositionY="96"/> <!-- "Safety Guardian" -->
+		<Config Class="240" Range="0" Element="0" Direction="1" PositionX="157" PositionY="127"/> <!-- "Safety Guardian" -->
+	</NPC>
+	<SPOT>
+		<Config Class="570" Range="30" Element="0" Direction="0" BeginPosX="170" BeginPosY="66" EndPosX="170" EndPosY="66" Quantity="1" PositionX="170" PositionY="66"/> <!-- "Bone Scorpion" -->
+		<Config Class="571" Range="30" Element="0" Direction="0" BeginPosX="215" BeginPosY="35" EndPosX="215" EndPosY="35" Quantity="1" PositionX="215" PositionY="35"/> <!-- "Orcus" -->
+		<Config Class="570" Range="30" Element="0" Direction="0" BeginPosX="190" BeginPosY="111" EndPosX="190" EndPosY="111" Quantity="1" PositionX="190" PositionY="111"/> <!-- "Bone Scorpion" -->
+		<Config Class="570" Range="30" Element="0" Direction="0" BeginPosX="223" BeginPosY="160" EndPosX="223" EndPosY="160" Quantity="1" PositionX="223" PositionY="160"/> <!-- "Bone Scorpion" -->
+		<Config Class="570" Range="30" Element="0" Direction="0" BeginPosX="105" BeginPosY="180" EndPosX="105" EndPosY="180" Quantity="1" PositionX="105" PositionY="180"/> <!-- "Bone Scorpion" -->
+		<Config Class="573" Range="5" Element="0" Direction="0" BeginPosX="39" BeginPosY="166" EndPosX="39" EndPosY="166" Quantity="5" PositionX="39" PositionY="166"/> <!-- "Crypta" -->
+		<Config Class="573" Range="5" Element="0" Direction="0" BeginPosX="36" BeginPosY="146" EndPosX="36" EndPosY="146" Quantity="5" PositionX="36" PositionY="146"/> <!-- "Crypta" -->
+		<Config Class="573" Range="5" Element="0" Direction="0" BeginPosX="43" BeginPosY="102" EndPosX="43" EndPosY="102" Quantity="5" PositionX="43" PositionY="102"/> <!-- "Crypta" -->
+		<Config Class="573" Range="5" Element="0" Direction="0" BeginPosX="53" BeginPosY="68" EndPosX="53" EndPosY="68" Quantity="5" PositionX="53" PositionY="68"/> <!-- "Crypta" -->
+		<Config Class="570" Range="10" Element="0" Direction="0" BeginPosX="92" BeginPosY="72" EndPosX="92" EndPosY="72" Quantity="1" PositionX="92" PositionY="72"/> <!-- "Bone Scorpion" -->
+	</SPOT>
+	<MONSTER>
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="142" PositionY="76"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="143" PositionY="79"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="145" PositionY="77"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="141" PositionY="72"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="570" Range="5" Element="0" Direction="0" Quantity="1" PositionX="190" PositionY="115"/> <!-- "Bone Scorpion" -->
+		<Config Class="570" Range="5" Element="0" Direction="0" Quantity="1" PositionX="211" PositionY="90"/> <!-- "Bone Scorpion" -->
+		<Config Class="570" Range="5" Element="0" Direction="0" Quantity="1" PositionX="226" PositionY="106"/> <!-- "Bone Scorpion" -->
+		<Config Class="571" Range="5" Element="0" Direction="0" Quantity="1" PositionX="190" PositionY="154"/> <!-- "Orcus" -->
+		<Config Class="571" Range="5" Element="0" Direction="0" Quantity="1" PositionX="191" PositionY="153"/> <!-- "Orcus" -->
+		<Config Class="571" Range="5" Element="0" Direction="0" Quantity="1" PositionX="191" PositionY="155"/> <!-- "Orcus" -->
+		<Config Class="571" Range="5" Element="0" Direction="0" Quantity="1" PositionX="187" PositionY="154"/> <!-- "Orcus" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="73" PositionY="175"/> <!-- "Crypos" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="76" PositionY="175"/> <!-- "Crypos" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="74" PositionY="173"/> <!-- "Crypos" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="71" PositionY="175"/> <!-- "Crypos" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="170" PositionY="62"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="174" PositionY="65"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="166" PositionY="66"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="570" Range="5" Element="0" Direction="0" Quantity="1" PositionX="172" PositionY="69"/> <!-- "Bone Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="209" PositionY="38"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="209" PositionY="33"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="217" PositionY="30"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="570" Range="5" Element="0" Direction="0" Quantity="1" PositionX="216" PositionY="41"/> <!-- "Bone Scorpion" -->
+		<Config Class="570" Range="5" Element="0" Direction="0" Quantity="1" PositionX="218" PositionY="37"/> <!-- "Bone Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="184" PositionY="112"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="187" PositionY="106"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="197" PositionY="106"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="570" Range="5" Element="0" Direction="0" Quantity="1" PositionX="226" PositionY="155"/> <!-- "Bone Scorpion" -->
+		<Config Class="570" Range="5" Element="0" Direction="0" Quantity="1" PositionX="229" PositionY="161"/> <!-- "Bone Scorpion" -->
+		<Config Class="570" Range="5" Element="0" Direction="0" Quantity="1" PositionX="223" PositionY="166"/> <!-- "Bone Scorpion" -->
+		<Config Class="570" Range="5" Element="0" Direction="0" Quantity="1" PositionX="208" PositionY="190"/> <!-- "Bone Scorpion" -->
+		<Config Class="570" Range="5" Element="0" Direction="0" Quantity="1" PositionX="182" PositionY="188"/> <!-- "Bone Scorpion" -->
+		<Config Class="570" Range="5" Element="0" Direction="0" Quantity="1" PositionX="146" PositionY="165"/> <!-- "Bone Scorpion" -->
+		<Config Class="570" Range="5" Element="0" Direction="0" Quantity="1" PositionX="178" PositionY="171"/> <!-- "Bone Scorpion" -->
+		<Config Class="570" Range="5" Element="0" Direction="0" Quantity="1" PositionX="113" PositionY="183"/> <!-- "Bone Scorpion" -->
+		<Config Class="570" Range="5" Element="0" Direction="0" Quantity="1" PositionX="179" PositionY="35"/> <!-- "Bone Scorpion" -->
+		<Config Class="570" Range="5" Element="0" Direction="0" Quantity="1" PositionX="120" PositionY="42"/> <!-- "Bone Scorpion" -->
+		<Config Class="570" Range="5" Element="0" Direction="0" Quantity="1" PositionX="197" PositionY="62"/> <!-- "Bone Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="102" PositionY="187"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="97" PositionY="182"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="100" PositionY="176"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="43" PositionY="161"/> <!-- "Crypos" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="40" PositionY="171"/> <!-- "Crypos" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="33" PositionY="168"/> <!-- "Crypos" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="35" PositionY="162"/> <!-- "Crypos" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="36" PositionY="141"/> <!-- "Crypos" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="41" PositionY="143"/> <!-- "Crypos" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="32" PositionY="144"/> <!-- "Crypos" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="45" PositionY="106"/> <!-- "Crypos" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="46" PositionY="101"/> <!-- "Crypos" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="40" PositionY="99"/> <!-- "Crypos" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="53" PositionY="73"/> <!-- "Crypos" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="58" PositionY="69"/> <!-- "Crypos" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="55" PositionY="63"/> <!-- "Crypos" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="49" PositionY="65"/> <!-- "Crypos" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="30" PositionY="69"/> <!-- "Crypos" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="36" PositionY="83"/> <!-- "Crypos" -->
+		<Config Class="574" Range="5" Element="0" Direction="0" Quantity="1" PositionX="39" PositionY="56"/> <!-- "Crypos" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="95" PositionY="76"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="96" PositionY="70"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="88" PositionY="73"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="90" PositionY="69"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="65" PositionY="118"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="70" PositionY="97"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="75" PositionY="128"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="96" PositionY="112"/> <!-- "Venomous Chain Scorpion" -->
+		<Config Class="569" Range="5" Element="0" Direction="0" Quantity="1" PositionX="89" PositionY="122"/> <!-- "Venomous Chain Scorpion" -->
+	</MONSTER>
+	<EVENT/>
+</MonsterSetBase>

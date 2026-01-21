@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC>
+		<Config Class="226" Range="0" Element="0" Direction="3" PositionX="122" PositionY="110"/> <!-- "Trainer" -->
+		<Config Class="253" Range="0" Element="0" Direction="2" PositionX="127" PositionY="86"/> <!-- "Potion Girl Amy" -->
+		<Config Class="251" Range="0" Element="0" Direction="3" PositionX="116" PositionY="141"/> <!-- "Hanzo the Blacksmith" -->
+		<Config Class="255" Range="0" Element="0" Direction="1" PositionX="123" PositionY="135"/> <!-- "Lumen the Barmaid" -->
+		<Config Class="254" Range="0" Element="0" Direction="3" PositionX="118" PositionY="113"/> <!-- "Pasi the Mage" -->
+		<Config Class="249" Range="10" Element="0" Direction="1" PositionX="131" PositionY="88"/> <!-- "Guard" -->
+		<Config Class="249" Range="20" Element="0" Direction="3" PositionX="173" PositionY="125"/> <!-- "Guard" -->
+		<Config Class="249" Range="20" Element="0" Direction="7" PositionX="94" PositionY="130"/> <!-- "Guard" -->
+		<Config Class="249" Range="20" Element="0" Direction="7" PositionX="94" PositionY="125"/> <!-- "Guard" -->
+		<Config Class="249" Range="30" Element="0" Direction="1" PositionX="131" PositionY="148"/> <!-- "Guard" -->
+		<Config Class="240" Range="0" Element="0" Direction="1" PositionX="147" PositionY="145"/> <!-- "Safety Guardian" -->
+		<Config Class="240" Range="0" Element="0" Direction="3" PositionX="146" PositionY="110"/> <!-- "Safety Guardian" -->
+		<Config Class="257" Range="0" Element="0" Direction="1" PositionX="96" PositionY="129"/> <!-- "Shadow Phantom Soldier" -->
+		<Config Class="375" Range="0" Element="0" Direction="3" PositionX="132" PositionY="161"/> <!-- "Chaos Card Master" -->
+		<Config Class="257" Range="0" Element="0" Direction="3" PositionX="132" PositionY="165"/> <!-- "Shadow Phantom Soldier" -->
+		<Config Class="257" Range="0" Element="0" Direction="3" PositionX="132" PositionY="90"/> <!-- "Shadow Phantom Soldier" -->
+		<Config Class="257" Range="0" Element="0" Direction="1" PositionX="170" PositionY="129"/> <!-- "Shadow Phantom Soldier" -->
+		<Config Class="547" Range="0" Element="0" Direction="3" PositionX="139" PositionY="138"/> <!-- "Market Union Member Julia" -->
+		<Config Class="543" Range="0" Element="0" Direction="2" PositionX="144" PositionY="125"/> <!-- "Gens Duprian Steward" -->
+		<Config Class="544" Range="0" Element="0" Direction="3" PositionX="144" PositionY="129"/> <!-- "Gens Vanert Steward" -->
+		<Config Class="540" Range="0" Element="0" Direction="3" PositionX="130" PositionY="128"/> <!-- "Lugard" -->
+		<Config Class="522" Range="0" Element="0" Direction="3" PositionX="130" PositionY="126"/> <!-- "Jerint the Assistant" -->
+		<Config Class="584" Range="0" Element="0" Direction="3" PositionX="114" PositionY="132"/> <!-- "Sir Lesnar" -->
+		<Config Class="764" Range="0" Element="0" Direction="3" PositionX="131" PositionY="147"/> <!-- "Cent(Town)" -->
+		<Config Class="568" Range="0" Element="0" Direction="3" PositionX="125" PositionY="125"/> <!-- "Wandering Merchant Zyro" -->
+		<Config Class="891" Range="0" Element="0" Direction="4" PositionX="119" PositionY="111"/> <!-- "Wizard Guillard (NPC)" -->
+		<Config Class="492" Range="0" Element="0" Direction="3" PositionX="141" PositionY="134"/> <!-- "Moss" -->
+		<Config Class="406" Range="0" Element="0" Direction="2" PositionX="142" PositionY="135"/> <!-- "Apostle Devin" -->
+	</NPC>
+	<SPOT>
+		<Config Class="6" Range="5" Element="0" Direction="0" BeginPosX="130" BeginPosY="180" EndPosX="137" EndPosY="175" Quantity="5" PositionX="130" PositionY="180"/> <!-- "Lich" -->
+		<Config Class="6" Range="5" Element="0" Direction="0" BeginPosX="154" BeginPosY="178" EndPosX="161" EndPosY="173" Quantity="5" PositionX="154" PositionY="178"/> <!-- "Lich" -->
+		<Config Class="6" Range="5" Element="0" Direction="0" BeginPosX="157" BeginPosY="226" EndPosX="164" EndPosY="221" Quantity="5" PositionX="157" PositionY="226"/> <!-- "Lich" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" BeginPosX="118" BeginPosY="214" EndPosX="126" EndPosY="207" Quantity="6" PositionX="118" PositionY="214"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" BeginPosX="134" BeginPosY="223" EndPosX="144" EndPosY="219" Quantity="6" PositionX="134" PositionY="223"/> <!-- "Skeleton" -->
+		<Config Class="3" Range="5" Element="0" Direction="0" BeginPosX="191" BeginPosY="130" EndPosX="196" EndPosY="120" Quantity="5" PositionX="191" PositionY="130"/> <!-- "Spider" -->
+		<Config Class="3" Range="5" Element="0" Direction="0" BeginPosX="218" BeginPosY="133" EndPosX="226" EndPosY="128" Quantity="5" PositionX="218" PositionY="133"/> <!-- "Spider" -->
+		<Config Class="2" Range="5" Element="0" Direction="0" BeginPosX="192" BeginPosY="161" EndPosX="201" EndPosY="153" Quantity="6" PositionX="192" PositionY="161"/> <!-- "Budge Dragon" -->
+		<Config Class="2" Range="5" Element="0" Direction="0" BeginPosX="210" BeginPosY="188" EndPosX="219" EndPosY="180" Quantity="6" PositionX="210" PositionY="188"/> <!-- "Budge Dragon" -->
+		<Config Class="0" Range="5" Element="0" Direction="0" BeginPosX="134" BeginPosY="83" EndPosX="147" EndPosY="75" Quantity="6" PositionX="134" PositionY="83"/> <!-- "Bull Fighter" -->
+		<Config Class="0" Range="5" Element="0" Direction="0" BeginPosX="171" BeginPosY="65" EndPosX="181" EndPosY="60" Quantity="6" PositionX="171" PositionY="65"/> <!-- "Bull Fighter" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" BeginPosX="85" BeginPosY="134" EndPosX="91" EndPosY="119" Quantity="6" PositionX="85" PositionY="134"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" BeginPosX="45" BeginPosY="144" EndPosX="64" EndPosY="137" Quantity="6" PositionX="45" PositionY="144"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="1" Range="5" Element="0" Direction="0" BeginPosX="38" BeginPosY="206" EndPosX="53" EndPosY="198" Quantity="5" PositionX="38" PositionY="206"/> <!-- "Hound" -->
+		<Config Class="1" Range="5" Element="0" Direction="0" BeginPosX="22" BeginPosY="182" EndPosX="28" EndPosY="167" Quantity="5" PositionX="22" PositionY="182"/> <!-- "Hound" -->
+		<Config Class="7" Range="5" Element="0" Direction="0" BeginPosX="46" BeginPosY="42" EndPosX="59" EndPosY="28" Quantity="6" PositionX="46" PositionY="42"/> <!-- "Giant" -->
+		<Config Class="7" Range="5" Element="0" Direction="0" BeginPosX="40" BeginPosY="75" EndPosX="59" EndPosY="69" Quantity="6" PositionX="40" PositionY="75"/> <!-- "Giant" -->
+	</SPOT>
+	<MONSTER>
+		<Config Class="6" Range="5" Element="0" Direction="0" Quantity="1" PositionX="147" PositionY="195"/> <!-- "Lich" -->
+		<Config Class="6" Range="5" Element="0" Direction="0" Quantity="1" PositionX="167" PositionY="204"/> <!-- "Lich" -->
+		<Config Class="6" Range="5" Element="0" Direction="0" Quantity="1" PositionX="176" PositionY="186"/> <!-- "Lich" -->
+		<Config Class="6" Range="5" Element="0" Direction="0" Quantity="1" PositionX="121" PositionY="191"/> <!-- "Lich" -->
+		<Config Class="6" Range="5" Element="0" Direction="0" Quantity="1" PositionX="114" PositionY="172"/> <!-- "Lich" -->
+		<Config Class="6" Range="5" Element="0" Direction="0" Quantity="1" PositionX="182" PositionY="232"/> <!-- "Lich" -->
+		<Config Class="6" Range="5" Element="0" Direction="0" Quantity="1" PositionX="207" PositionY="230"/> <!-- "Lich" -->
+		<Config Class="6" Range="5" Element="0" Direction="0" Quantity="1" PositionX="184" PositionY="213"/> <!-- "Lich" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="141" PositionY="201"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="105" PositionY="234"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="135" PositionY="232"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="106" PositionY="192"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="93" PositionY="201"/> <!-- "Skeleton" -->
+		<Config Class="14" Range="5" Element="0" Direction="0" Quantity="1" PositionX="92" PositionY="218"/> <!-- "Skeleton" -->
+		<Config Class="3" Range="5" Element="0" Direction="0" Quantity="1" PositionX="198" PositionY="99"/> <!-- "Spider" -->
+		<Config Class="3" Range="5" Element="0" Direction="0" Quantity="1" PositionX="218" PositionY="113"/> <!-- "Spider" -->
+		<Config Class="3" Range="5" Element="0" Direction="0" Quantity="1" PositionX="237" PositionY="108"/> <!-- "Spider" -->
+		<Config Class="3" Range="5" Element="0" Direction="0" Quantity="1" PositionX="177" PositionY="101"/> <!-- "Spider" -->
+		<Config Class="3" Range="5" Element="0" Direction="0" Quantity="1" PositionX="208" PositionY="78"/> <!-- "Spider" -->
+		<Config Class="3" Range="5" Element="0" Direction="0" Quantity="1" PositionX="224" PositionY="145"/> <!-- "Spider" -->
+		<Config Class="2" Range="5" Element="0" Direction="0" Quantity="1" PositionX="230" PositionY="217"/> <!-- "Budge Dragon" -->
+		<Config Class="2" Range="5" Element="0" Direction="0" Quantity="1" PositionX="234" PositionY="198"/> <!-- "Budge Dragon" -->
+		<Config Class="2" Range="5" Element="0" Direction="0" Quantity="1" PositionX="209" PositionY="208"/> <!-- "Budge Dragon" -->
+		<Config Class="2" Range="5" Element="0" Direction="0" Quantity="1" PositionX="229" PositionY="164"/> <!-- "Budge Dragon" -->
+		<Config Class="2" Range="5" Element="0" Direction="0" Quantity="1" PositionX="187" PositionY="175"/> <!-- "Budge Dragon" -->
+		<Config Class="2" Range="5" Element="0" Direction="0" Quantity="1" PositionX="172" PositionY="146"/> <!-- "Budge Dragon" -->
+		<Config Class="2" Range="5" Element="0" Direction="0" Quantity="1" PositionX="241" PositionY="47"/> <!-- "Budge Dragon" -->
+		<Config Class="2" Range="5" Element="0" Direction="0" Quantity="1" PositionX="216" PositionY="56"/> <!-- "Budge Dragon" -->
+		<Config Class="2" Range="5" Element="0" Direction="0" Quantity="1" PositionX="223" PositionY="100"/> <!-- "Budge Dragon" -->
+		<Config Class="2" Range="5" Element="0" Direction="0" Quantity="1" PositionX="239" PositionY="93"/> <!-- "Budge Dragon" -->
+		<Config Class="2" Range="5" Element="0" Direction="0" Quantity="1" PositionX="179" PositionY="80"/> <!-- "Budge Dragon" -->
+		<Config Class="2" Range="5" Element="0" Direction="0" Quantity="1" PositionX="197" PositionY="44"/> <!-- "Budge Dragon" -->
+		<Config Class="0" Range="5" Element="0" Direction="0" Quantity="1" PositionX="145" PositionY="62"/> <!-- "Bull Fighter" -->
+		<Config Class="0" Range="5" Element="0" Direction="0" Quantity="1" PositionX="163" PositionY="92"/> <!-- "Bull Fighter" -->
+		<Config Class="0" Range="5" Element="0" Direction="0" Quantity="1" PositionX="163" PositionY="29"/> <!-- "Bull Fighter" -->
+		<Config Class="0" Range="5" Element="0" Direction="0" Quantity="1" PositionX="166" PositionY="54"/> <!-- "Bull Fighter" -->
+		<Config Class="0" Range="5" Element="0" Direction="0" Quantity="1" PositionX="139" PositionY="46"/> <!-- "Bull Fighter" -->
+		<Config Class="0" Range="5" Element="0" Direction="0" Quantity="1" PositionX="142" PositionY="23"/> <!-- "Bull Fighter" -->
+		<Config Class="0" Range="5" Element="0" Direction="0" Quantity="1" PositionX="197" PositionY="64"/> <!-- "Bull Fighter" -->
+		<Config Class="1" Range="5" Element="0" Direction="0" Quantity="1" PositionX="72" PositionY="221"/> <!-- "Hound" -->
+		<Config Class="1" Range="5" Element="0" Direction="0" Quantity="1" PositionX="77" PositionY="238"/> <!-- "Hound" -->
+		<Config Class="1" Range="5" Element="0" Direction="0" Quantity="1" PositionX="77" PositionY="194"/> <!-- "Hound" -->
+		<Config Class="1" Range="5" Element="0" Direction="0" Quantity="1" PositionX="66" PositionY="179"/> <!-- "Hound" -->
+		<Config Class="1" Range="5" Element="0" Direction="0" Quantity="1" PositionX="23" PositionY="215"/> <!-- "Hound" -->
+		<Config Class="1" Range="5" Element="0" Direction="0" Quantity="1" PositionX="94" PositionY="164"/> <!-- "Hound" -->
+		<Config Class="1" Range="5" Element="0" Direction="0" Quantity="1" PositionX="46" PositionY="178"/> <!-- "Hound" -->
+		<Config Class="1" Range="5" Element="0" Direction="0" Quantity="1" PositionX="46" PositionY="159"/> <!-- "Hound" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="87" PositionY="150"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="63" PositionY="163"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="23" PositionY="153"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="13" PositionY="141"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="11" PositionY="124"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="33" PositionY="122"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="50" PositionY="108"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="100" PositionY="90"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="82" PositionY="103"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="65" PositionY="123"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="89" PositionY="67"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="122" PositionY="40"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="102" PositionY="50"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="118" PositionY="14"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="79" PositionY="36"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="89" PositionY="18"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="1" Range="5" Element="0" Direction="0" Quantity="1" PositionX="26" PositionY="100"/> <!-- "Hound" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="52" PositionY="94"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="71" PositionY="108"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="7" Range="5" Element="0" Direction="0" Quantity="1" PositionX="11" PositionY="85"/> <!-- "Giant" -->
+		<Config Class="7" Range="5" Element="0" Direction="0" Quantity="1" PositionX="19" PositionY="58"/> <!-- "Giant" -->
+		<Config Class="7" Range="5" Element="0" Direction="0" Quantity="1" PositionX="14" PositionY="26"/> <!-- "Giant" -->
+		<Config Class="7" Range="5" Element="0" Direction="0" Quantity="1" PositionX="27" PositionY="39"/> <!-- "Giant" -->
+		<Config Class="7" Range="5" Element="0" Direction="0" Quantity="1" PositionX="15" PositionY="99"/> <!-- "Giant" -->
+		<Config Class="7" Range="5" Element="0" Direction="0" Quantity="1" PositionX="77" PositionY="88"/> <!-- "Giant" -->
+		<Config Class="7" Range="5" Element="0" Direction="0" Quantity="1" PositionX="66" PositionY="55"/> <!-- "Giant" -->
+		<Config Class="1" Range="5" Element="0" Direction="0" Quantity="1" PositionX="64" PositionY="195"/> <!-- "Hound" -->
+		<Config Class="1" Range="5" Element="0" Direction="0" Quantity="1" PositionX="64" PositionY="196"/> <!-- "Hound" -->
+		<Config Class="1" Range="5" Element="0" Direction="0" Quantity="1" PositionX="65" PositionY="195"/> <!-- "Hound" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="33" PositionY="98"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="34" PositionY="99"/> <!-- "Elite Bull Fighter" -->
+		<Config Class="4" Range="5" Element="0" Direction="0" Quantity="1" PositionX="34" PositionY="98"/> <!-- "Elite Bull Fighter" -->
+	</MONSTER>
+	<EVENT/>
+</MonsterSetBase>

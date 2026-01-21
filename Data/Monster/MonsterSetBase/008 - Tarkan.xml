@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC>
+		<Config Class="605" Range="5" Element="0" Direction="-1" PositionX="188" PositionY="54"/> <!-- "Mining Area (Small)" -->
+		<Config Class="605" Range="5" Element="0" Direction="-1" PositionX="198" PositionY="64"/> <!-- "Mining Area (Small)" -->
+		<Config Class="605" Range="5" Element="0" Direction="-1" PositionX="206" PositionY="72"/> <!-- "Mining Area (Small)" -->
+		<Config Class="605" Range="5" Element="0" Direction="-1" PositionX="206" PositionY="55"/> <!-- "Mining Area (Small)" -->
+		<Config Class="605" Range="5" Element="0" Direction="-1" PositionX="186" PositionY="60"/> <!-- "Mining Area (Small)" -->
+		<Config Class="606" Range="5" Element="0" Direction="-1" PositionX="164" PositionY="58"/> <!-- "Mining Area (Medium)" -->
+		<Config Class="606" Range="5" Element="0" Direction="-1" PositionX="197" PositionY="57"/> <!-- "Mining Area (Medium)" -->
+		<Config Class="606" Range="5" Element="0" Direction="-1" PositionX="192" PositionY="73"/> <!-- "Mining Area (Medium)" -->
+		<Config Class="606" Range="5" Element="0" Direction="-1" PositionX="203" PositionY="65"/> <!-- "Mining Area (Medium)" -->
+		<Config Class="607" Range="5" Element="0" Direction="-1" PositionX="205" PositionY="59"/> <!-- "Mining Area (Large)" -->
+		<Config Class="607" Range="5" Element="0" Direction="-1" PositionX="201" PositionY="70"/> <!-- "Mining Area (Large)" -->
+		<Config Class="607" Range="5" Element="0" Direction="-1" PositionX="199" PositionY="56"/> <!-- "Mining Area (Large)" -->
+	</NPC>
+	<SPOT/>
+	<MONSTER>
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="187" PositionY="114"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="152" PositionY="73"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="151" PositionY="150"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="141" PositionY="105"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="163" PositionY="94"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="130" PositionY="46"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="126" PositionY="82"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="81" PositionY="89"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="64" PositionY="63"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="53" PositionY="90"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="34" PositionY="69"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="42" PositionY="58"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="32" PositionY="92"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="91" PositionY="100"/> <!-- "Bloody wolf" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="151" PositionY="210"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="174" PositionY="206"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="174" PositionY="218"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="147" PositionY="193"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="102" PositionY="125"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="55" PositionY="153"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="121" PositionY="180"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="117" PositionY="155"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="126" PositionY="139"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="107" PositionY="144"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="39" PositionY="126"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="19" PositionY="94"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="68" PositionY="114"/> <!-- "Tantalos" -->
+		<Config Class="59" Range="5" Element="0" Direction="0" Quantity="1" PositionX="26" PositionY="157"/> <!-- "Zaikan" -->
+		<Config Class="63" Range="5" Element="0" Direction="0" Quantity="1" PositionX="162" PositionY="224"/> <!-- "Death Beam Knight" -->
+		<Config Class="59" Range="5" Element="0" Direction="0" Quantity="1" PositionX="18" PositionY="244"/> <!-- "Zaikan" -->
+		<Config Class="59" Range="5" Element="0" Direction="0" Quantity="1" PositionX="49" PositionY="230"/> <!-- "Zaikan" -->
+		<Config Class="59" Range="5" Element="0" Direction="0" Quantity="1" PositionX="10" PositionY="233"/> <!-- "Zaikan" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="110" PositionY="216"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="86" PositionY="201"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="116" PositionY="202"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="40" PositionY="170"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="34" PositionY="126"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="98" PositionY="128"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="83" PositionY="142"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="72" PositionY="162"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="121" PositionY="153"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="154" PositionY="178"/> <!-- "Beam Knight" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="187" PositionY="114"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="188" PositionY="114"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="187" PositionY="113"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="188" PositionY="116"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="189" PositionY="115"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="172" PositionY="125"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="173" PositionY="123"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="175" PositionY="125"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="173" PositionY="125"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="174" PositionY="124"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="169" PositionY="111"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="169" PositionY="108"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="171" PositionY="110"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="171" PositionY="108"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="168" PositionY="109"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="158" PositionY="139"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="161" PositionY="137"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="162" PositionY="139"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="163" PositionY="137"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="161" PositionY="134"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="152" PositionY="120"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="151" PositionY="117"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="154" PositionY="116"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="154" PositionY="119"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="156" PositionY="118"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="149" PositionY="97"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="150" PositionY="94"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="152" PositionY="96"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="152" PositionY="93"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="153" PositionY="96"/> <!-- "Mutant" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="186" PositionY="116"/> <!-- "Bloody wolf" -->
+		<Config Class="58" Range="10" Element="0" Direction="0" Quantity="1" PositionX="30" PositionY="113"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="10" Element="0" Direction="0" Quantity="1" PositionX="31" PositionY="114"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="10" Element="0" Direction="0" Quantity="1" PositionX="31" PositionY="111"/> <!-- "Tantalos" -->
+		<Config Class="57" Range="5" Element="0" Direction="0" Quantity="1" PositionX="34" PositionY="86"/> <!-- "Iron Wheel" -->
+		<Config Class="57" Range="5" Element="0" Direction="0" Quantity="1" PositionX="36" PositionY="89"/> <!-- "Iron Wheel" -->
+		<Config Class="57" Range="5" Element="0" Direction="0" Quantity="1" PositionX="37" PositionY="86"/> <!-- "Iron Wheel" -->
+		<Config Class="57" Range="5" Element="0" Direction="0" Quantity="1" PositionX="30" PositionY="89"/> <!-- "Iron Wheel" -->
+		<Config Class="57" Range="5" Element="0" Direction="0" Quantity="1" PositionX="31" PositionY="84"/> <!-- "Iron Wheel" -->
+		<Config Class="57" Range="5" Element="0" Direction="0" Quantity="1" PositionX="82" PositionY="83"/> <!-- "Iron Wheel" -->
+		<Config Class="57" Range="5" Element="0" Direction="0" Quantity="1" PositionX="81" PositionY="81"/> <!-- "Iron Wheel" -->
+		<Config Class="57" Range="5" Element="0" Direction="0" Quantity="1" PositionX="84" PositionY="80"/> <!-- "Iron Wheel" -->
+		<Config Class="57" Range="5" Element="0" Direction="0" Quantity="1" PositionX="85" PositionY="83"/> <!-- "Iron Wheel" -->
+		<Config Class="57" Range="5" Element="0" Direction="0" Quantity="1" PositionX="80" PositionY="85"/> <!-- "Iron Wheel" -->
+		<Config Class="57" Range="5" Element="0" Direction="0" Quantity="1" PositionX="107" PositionY="87"/> <!-- "Iron Wheel" -->
+		<Config Class="57" Range="5" Element="0" Direction="0" Quantity="1" PositionX="104" PositionY="85"/> <!-- "Iron Wheel" -->
+		<Config Class="57" Range="5" Element="0" Direction="0" Quantity="1" PositionX="107" PositionY="84"/> <!-- "Iron Wheel" -->
+		<Config Class="57" Range="5" Element="0" Direction="0" Quantity="1" PositionX="109" PositionY="87"/> <!-- "Iron Wheel" -->
+		<Config Class="57" Range="5" Element="0" Direction="0" Quantity="1" PositionX="105" PositionY="89"/> <!-- "Iron Wheel" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="102" PositionY="59"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="100" PositionY="58"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="104" PositionY="57"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="105" PositionY="60"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="100" PositionY="61"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="90" PositionY="39"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="91" PositionY="41"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="87" PositionY="41"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="86" PositionY="38"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="93" PositionY="38"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="112" PositionY="40"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="110" PositionY="38"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="112" PositionY="37"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="115" PositionY="40"/> <!-- "Bloody wolf" -->
+		<Config Class="60" Range="5" Element="0" Direction="0" Quantity="1" PositionX="110" PositionY="41"/> <!-- "Bloody wolf" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="125" PositionY="25"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="127" PositionY="27"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="127" PositionY="27"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="128" PositionY="25"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="123" PositionY="27"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="124" PositionY="23"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="149" PositionY="41"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="146" PositionY="41"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="148" PositionY="38"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="150" PositionY="39"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="152" PositionY="42"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="148" PositionY="70"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="147" PositionY="68"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="149" PositionY="67"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="152" PositionY="70"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="148" PositionY="73"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="123" PositionY="70"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="124" PositionY="68"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="127" PositionY="70"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="124" PositionY="71"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="126" PositionY="68"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="127" PositionY="99"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="126" PositionY="95"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="130" PositionY="98"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="124" PositionY="102"/> <!-- "Mutant" -->
+		<Config Class="62" Range="5" Element="0" Direction="0" Quantity="1" PositionX="130" PositionY="101"/> <!-- "Mutant" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="164" PositionY="196"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="162" PositionY="194"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="165" PositionY="194"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="167" PositionY="196"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="161" PositionY="198"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="176" PositionY="214"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="173" PositionY="212"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="177" PositionY="211"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="179" PositionY="212"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="177" PositionY="217"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="154" PositionY="219"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="157" PositionY="216"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="161" PositionY="215"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="157" PositionY="212"/> <!-- "Beam Knight" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="42" PositionY="222"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="38" PositionY="225"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="46" PositionY="225"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="44" PositionY="218"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="39" PositionY="221"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="18" PositionY="236"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="22" PositionY="232"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="23" PositionY="238"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="16" PositionY="239"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="15" PositionY="234"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="18" PositionY="203"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="12" PositionY="199"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="7" PositionY="216"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="28" PositionY="216"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="32" PositionY="207"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="42" PositionY="244"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="45" PositionY="246"/> <!-- "Tantalos" -->
+		<Config Class="58" Range="5" Element="0" Direction="0" Quantity="1" PositionX="47" PositionY="245"/> <!-- "Tantalos" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="91" PositionY="190"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="92" PositionY="189"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="94" PositionY="191"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="89" PositionY="189"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="123" PositionY="217"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="105" PositionY="227"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="123" PositionY="193"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="101" PositionY="210"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="87" PositionY="215"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="113" PositionY="203"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="113" PositionY="200"/> <!-- "Beam Knight" -->
+		<Config Class="61" Range="5" Element="0" Direction="0" Quantity="1" PositionX="115" PositionY="205"/> <!-- "Beam Knight" -->
+	</MONSTER>
+	<EVENT/>
+</MonsterSetBase>

@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "maps": {
+    "112": {
+      "managed_signatures": [],
+      "managed_positions": [
+        "1|141|212",
+        "1|167|193",
+        "1|185|220"
+      ],
+      "item_meta": [
+        {
+          "group": 1,
+          "class_id": 0,
+          "x": 141,
+          "y": 212,
+          "minimap_type": 1,
+          "minimap_text": "Fire"
+        },
+        {
+          "group": 1,
+          "class_id": 0,
+          "x": 185,
+          "y": 220,
+          "minimap_type": 1,
+          "minimap_text": "Fire"
+        },
+        {
+          "group": 1,
+          "class_id": 0,
+          "x": 167,
+          "y": 193,
+          "minimap_type": 1,
+          "minimap_text": "Fire"
+        }
+      ]
+    }
+  }
+}

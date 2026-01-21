@@ -1,0 +1,29 @@
+08:39:09 [SocketManager] Server started at port [55970]
+08:39:09 [SocketManager] Server started at port [55557]
+08:39:12 [ServerManager][0] AddServer (127.0.0.1)
+08:39:12 [ServerManager][0] ServerInfo (ChatServer) (55906) (65533)
+08:39:17 [ServerManager][1] AddServer (127.0.0.1)
+08:39:37 [ServerManager][2] AddServer (127.0.0.1)
+08:39:37 [ServerManager][2] ServerInfo (MuDevs) (55901) (20)
+08:43:53 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+10:09:44 [AllowConectionManager][ADD][=][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:2][Account:admin]
+10:53:27 [AllowConectionManager][DEL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin]
+15:03:07 [ServerManager][2] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+15:03:07 [AllowConectionManager][DELS][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+15:03:07 [AllowConectionManager][DELSALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0]
+15:03:38 [ServerManager][2] AddServer (127.0.0.1)
+15:03:38 [ServerManager][2] ServerInfo (MuDevs) (55901) (20)
+15:04:17 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+16:24:30 [ServerManager][3] AddServer (127.0.0.1)
+16:24:30 [ServerManager][3] ServerInfo (GameServerCS) (55919) (19)
+16:24:37 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:admin2][ServerCode:19][LastServerCode:20]
+16:24:55 [ServerManager][3] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+16:24:55 [AllowConectionManager][DELS][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+16:24:55 [AllowConectionManager][DELSALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0]
+16:26:49 [ServerManager][3] AddServer (127.0.0.1)
+16:26:49 [ServerManager][3] ServerInfo (GameServerCS) (55919) (19)
+16:27:39 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+16:28:35 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:admin2][ServerCode:19][LastServerCode:20]
+16:42:35 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:admin2][ServerCode:20][LastServerCode:19]
+16:42:42 [ServerManager][3] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+19:31:40 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]

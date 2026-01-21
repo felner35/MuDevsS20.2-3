@@ -1,0 +1,19 @@
+//==============================================================================================================================================//
+//	MuDevs.com
+//	Version: S20.2-2
+//	Update: May/13/2025
+//	Editor: OMEGA
+//==============================================================================================================================================//
+0						
+//Number of purchases
+3
+end
+//==============================================================================================================================================//	
+1
+//index		Section		Type		ReqSoulNumber	Comment
+1		14		460		2		//Lv. 1 Monster Soul Conversion	(Level 400 or higher)
+2		14		461		2		//Lv. 2 Monster Soul Conversion (Level 800 or higher)
+3		14		462		2		//Lv. 3 Monster Soul Conversion (Level 1150 or higher)
+4		14		463		2		//Lv. 4 Monster Soul Conversion (Level 1250 or higher)
+5		14		464		2		//Lv. 5 Monster Soul Conversion (Level 1450 or higher)
+end

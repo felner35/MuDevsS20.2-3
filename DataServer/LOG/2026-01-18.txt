@@ -1,0 +1,59 @@
+08:12:07 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:12:07 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:12:07 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:12:07 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:12:07 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:12:07 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:12:07 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:12:07 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:12:07 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:12:07 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:12:07 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:12:07 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:12:07 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:12:07 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:12:07 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed database context to 'MuOnline'. (state: 01000)
+08:12:07 [Database Connection] Warning : (01000): [Microsoft][ODBC SQL Server Driver][SQL Server]Changed language setting to us_english. (state: 01000)
+08:12:07 Client network created successfully ( Port : 55960 )
+08:12:07 [BattlePass][InitBattlePass] [BattlePassID:1][StartDate:2026-01-01 AM12:00][EndDate:2026-01-30 PM11:59]
+08:12:16 [MainProc][2][Expire Mission Info][Restore] 2026-01-22 AM09:30
+08:12:16 [ImperialGuardianRenewal][MainProc][Play Info][Restore] [2026-01-22 AM09:30][MainAttr:2]
+08:12:26 [ServerManager][0] AddServer (127.0.0.1)
+08:12:26 [OK] Refresh connection successfully [IP:127.0.0.1][uID:19] [ServerIndex:0]
+08:12:26 [ServerManager][0] ServerInfo (MuDevs) (55901) (20) (0)
+08:12:47 [DSF][RenewDSFPartyRank]2
+08:12:47 [DSF][RenewDSFPartyRank]3
+08:12:47 [DSF][RenewDSFPartyRank]4
+09:19:22 EXEC GremoryCaseCheckUseItem 5, 120888555
+09:19:22 [QueryManager] State (42000), Diagnostic: [Microsoft][ODBC SQL Server Driver][SQL Server]Procedure or function 'GremoryCaseCheckUseItem' expects parameter '@AuthCode', which was not supplied.
+09:19:23 EXEC GremoryCaseCheckUseItem 5, 304194878
+09:19:23 [QueryManager] State (42000), Diagnostic: [Microsoft][ODBC SQL Server Driver][SQL Server]Procedure or function 'GremoryCaseCheckUseItem' expects parameter '@AuthCode', which was not supplied.
+09:19:23 EXEC GremoryCaseCheckUseItem 5, 838370693
+09:19:23 [QueryManager] State (42000), Diagnostic: [Microsoft][ODBC SQL Server Driver][SQL Server]Procedure or function 'GremoryCaseCheckUseItem' expects parameter '@AuthCode', which was not supplied.
+09:19:23 EXEC GremoryCaseCheckUseItem 5, 1219090815
+09:19:23 [QueryManager] State (42000), Diagnostic: [Microsoft][ODBC SQL Server Driver][SQL Server]Procedure or function 'GremoryCaseCheckUseItem' expects parameter '@AuthCode', which was not supplied.
+10:15:31 [ServerManager][0] DelServer (127.0.0.1)
+10:15:42 [ServerManager][1] AddServer (127.0.0.1)
+10:15:42 [OK] Refresh connection successfully [IP:127.0.0.1][uID:18] [ServerIndex:1]
+10:15:42 [ServerManager][1] ServerInfo (MuDevs) (55901) (20) (0)
+10:15:53 [DSF][RenewDSFPartyRank]2
+10:15:53 [DSF][RenewDSFPartyRank]3
+10:15:53 [DSF][RenewDSFPartyRank]4
+11:44:10 [DSF][RenewDSFPartyRank]2
+16:31:00 [ServerManager][1] DelServer (127.0.0.1)
+16:31:16 [ServerManager][2] AddServer (127.0.0.1)
+16:31:16 [OK] Refresh connection successfully [IP:127.0.0.1][uID:17] [ServerIndex:2]
+16:31:16 [ServerManager][2] ServerInfo (MuDevs) (55901) (20) (0)
+16:31:25 [DSF][RenewDSFPartyRank]2
+16:31:25 [DSF][RenewDSFPartyRank]3
+16:31:25 [DSF][RenewDSFPartyRank]4
+17:51:19 [ServerManager][2] DelServer (127.0.0.1)
+17:51:33 [ServerManager][3] AddServer (127.0.0.1)
+17:51:33 [OK] Refresh connection successfully [IP:127.0.0.1][uID:16] [ServerIndex:3]
+17:51:33 [ServerManager][3] ServerInfo (MuDevs) (55901) (20) (0)
+17:51:42 [DSF][RenewDSFPartyRank]2
+17:51:42 [DSF][RenewDSFPartyRank]3
+17:51:42 [DSF][RenewDSFPartyRank]4
+19:00:10 [DSF][RenewDSFPartyRank]2
+20:30:10 [DSF][RenewDSFPartyRank]2
+21:23:41 [ServerManager][3] DelServer (127.0.0.1)

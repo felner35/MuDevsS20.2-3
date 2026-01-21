@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ItemStack>
+	<Item Index="6159" Level="-1" CreateItemIndex="-1" MultiSplit="1" Name="Jewel of Chaos" />
+	<Item Index="6288" Level="-1" CreateItemIndex="6289" MultiSplit="-1" Name="Mithril Fragment" />
+	<Item Index="6801" Level="-1" CreateItemIndex="6802" MultiSplit="-1" Name="Spirit Map Fragment" />
+	<Item Index="7181" Level="-1" CreateItemIndex="-1" MultiSplit="1" Name="Jewel of Bless" />
+	<Item Index="7182" Level="-1" CreateItemIndex="-1" MultiSplit="1" Name="Jewel of Soul" />
+	<Item Index="7184" Level="-1" CreateItemIndex="-1" MultiSplit="1" Name="Jewel of Life" />
+	<Item Index="7190" Level="-1" CreateItemIndex="-1" MultiSplit="1" Name="Jewel of Creation" />
+	<Item Index="7197" Level="-1" CreateItemIndex="7196" MultiSplit="-1" Name="Symbol of Kundun" />
+	<Item Index="7199" Level="-1" CreateItemIndex="-1" MultiSplit="1" Name="Jewel of Guardian" />
+	<Item Index="7209" Level="-1" CreateItemIndex="-1" MultiSplit="1" Name="Gemstone" />
+	<Item Index="7210" Level="-1" CreateItemIndex="-1" MultiSplit="1" Name="Jewel of Harmony" />
+	<Item Index="7211" Level="-1" CreateItemIndex="-1" MultiSplit="1" Name="Lower refining stone" />
+	<Item Index="7212" Level="-1" CreateItemIndex="-1" MultiSplit="1" Name="Higher refining stone" />
+	<Item Index="7269" Level="-1" CreateItemIndex="7270" MultiSplit="-1" Name="Suspicious Scrap of Paper" />
+	<Item Index="7278" Level="-1" CreateItemIndex="7279" MultiSplit="-1" Name="Sign of Dimensions" />
+	<Item Index="7383" Level="-1" CreateItemIndex="7384" MultiSplit="-1" Name="Card Piece" />
+	<Item Index="7446" Level="-1" CreateItemIndex="7412" MultiSplit="-1" Name="Piece of Summoning Scroll" />
+	<Item Index="7458" Level="-1" CreateItemIndex="7461" MultiSplit="-1" Name="Elemental Powder" />
+	<Item Index="7612" Level="-1" CreateItemIndex="7613" MultiSplit="-1" Name="Energy Drink" />
+	<Item Index="7637" Level="-1" CreateItemIndex="7638" MultiSplit="-1" Name="Guardian Elite Option Conversion Fragment" />
+	<Item Index="10283" Level="-1" CreateItemIndex="10290" MultiSplit="-1" Name="Bloodangel Talisman of Chaos Assembly Fragment" />
+	<Item Index="10284" Level="-1" CreateItemIndex="10291" MultiSplit="-1" Name="Darkangel Talisman of Chaos Assembly Fragment" />
+	<Item Index="10285" Level="-1" CreateItemIndex="10292" MultiSplit="-1" Name="Holyangel Talisman of Chaos Assembly Fragment" />
+	<Item Index="10286" Level="-1" CreateItemIndex="10293" MultiSplit="-1" Name="Soul Talisman of Chaos Assembly Fragment" />
+	<Item Index="10287" Level="-1" CreateItemIndex="10294" MultiSplit="-1" Name="Blue Eye Talisman of Chaos Assembly Fragment" />
+	<Item Index="10288" Level="-1" CreateItemIndex="10295" MultiSplit="-1" Name="Silver Heart Talisman of Chaos Assembly Fragment" />
+	<Item Index="10289" Level="-1" CreateItemIndex="10296" MultiSplit="-1" Name="Manticore Talisman of Chaos Assembly Fragment" />
+	<Item Index="10321" Level="-1" CreateItemIndex="10322" MultiSplit="-1" Name="Brilliant Talisman of Chaos Assembly Fragment" />
+	<Item Index="10327" Level="-1" CreateItemIndex="10328" MultiSplit="-1" Name="Apocalypse Talisman of Chaos Assembly Fragment" />
+	<Item Index="10402" Level="-1" CreateItemIndex="10403" MultiSplit="-1" Name="Lightning Talisman of Chaos Assembly Fragment" />
+	<Item Index="7533" Level="-1" CreateItemIndex="7534" MultiSplit="-1" Name="Slice of Pizza" />
+	<Item Index="10334" Level="-1" CreateItemIndex="-1" MultiSplit="-1" Name="Spider Artifact Fragment" />
+	<Item Index="10327" Level="-1" CreateItemIndex="10328" MultiSplit="-1" Name="Apocalypse Chaos Combination Amulet Fragment (Bound)" />
+	<Item Index="6432" Level="-1" CreateItemIndex="-1" MultiSplit="1" Name="Elemenatl Rune" />
+</ItemStack>

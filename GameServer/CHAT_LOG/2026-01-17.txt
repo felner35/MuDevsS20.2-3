@@ -1,0 +1,4 @@
+10:00:42 [General][admin2][Alchteste] - (Message: /addene 30)
+10:49:29 [General][admin2][Alchteste] - (Message: /addene 500)
+10:50:37 [General][admin2][Alchteste] - (Message: qaddagi 272)
+10:50:44 [General][admin2][Alchteste] - (Message: /addagi 272)

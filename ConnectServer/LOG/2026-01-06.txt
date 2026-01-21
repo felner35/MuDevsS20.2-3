@@ -1,0 +1,16 @@
+08:35:31 [SocketManager] Server started at port [44405]
+08:35:31 [ServerList] ServerList loaded successfully
+08:36:04 [ServerList] JoinServer online
+08:36:14 [ServerList] GameServer online (GameServerCS) (19)
+08:36:15 [ServerList] GameServer online (GameServer) (20)
+14:20:49 [SocketManager] Server started at port [44405]
+14:20:49 [ServerList] ServerList loaded successfully
+14:21:18 [ServerList] JoinServer online
+14:21:23 [ServerList] GameServer online (GameServerCS) (19)
+14:21:26 [ServerList] GameServer online (GameServer) (20)
+15:46:10 [SocketManager] Server started at port [44405]
+15:46:10 [ServerList] ServerList loaded successfully
+15:46:36 [ServerList] GameServer online (GameServer) (20)
+15:46:50 [ServerList] JoinServer online
+15:46:50 [ServerList] GameServer online (GameServerCS) (19)
+17:04:08 [ServerList] GameServer offline (GameServerCS) (19)

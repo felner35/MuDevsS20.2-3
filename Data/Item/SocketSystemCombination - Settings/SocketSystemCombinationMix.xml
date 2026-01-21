@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    =     MUDevs Emulator Season 20.2-3 FREE                       =
+    =     www.mudevs.com                                           =
+    =                                                              =
+    =     Released: January 1, 2026                                =
+    =     Free for the MU Online community                         =
+    ================================================================
+-->
+<SocketSystemCombinationMix>
+	<SocketUpgrade MixMoney="10000000" MixRate="80" CreateType="0" SkillRate="0" LuckRate="0" />
+	<UnSocketSeed MixMoney="10000000" MixRate="100"/>
+	<CombineSeedSphere MixMoney="10000000" MixRate="100"/>
+	<SeedSphereApplication MixMoney="10000000" MixRate="100"/>
+	<UnsocketSeedSphere MixMoney="10000000" MixRate="90"/>
+	<SeedSphereEnhance ExtendedLevel20="1">
+		<Level ID="0" Money="10000000" RuneCnt="4" Rate="100" />
+		<Level ID="1" Money="13000000" RuneCnt="5" Rate="100" />
+		<Level ID="2" Money="16000000" RuneCnt="5" Rate="100" />
+		<Level ID="3" Money="19000000" RuneCnt="5" Rate="100" />
+		<Level ID="4" Money="22000000" RuneCnt="6" Rate="100" />
+		<Level ID="5" Money="25000000" RuneCnt="7" Rate="100" />
+		<Level ID="6" Money="28000000" RuneCnt="8" Rate="100" />
+		<Level ID="7" Money="31000000" RuneCnt="9" Rate="100" />
+		<Level ID="8" Money="34000000" RuneCnt="10" Rate="100" />
+		<Level ID="9" Money="37000000" RuneCnt="11" Rate="100" />
+		<Level ID="10" Money="40000000" RuneCnt="12" Rate="100" />
+		<Level ID="11" Money="43000000" RuneCnt="13" Rate="100" />
+		<Level ID="12" Money="46000000" RuneCnt="14" Rate="100" />
+		<Level ID="13" Money="50000000" RuneCnt="15" Rate="100" />
+		<Level ID="14" Money="53000000" RuneCnt="16" Rate="100" />
+		<Level ID="15" Money="56000000" RuneCnt="17" Rate="100" />
+		<Level ID="16" Money="60000000" RuneCnt="18" Rate="100" />
+		<Level ID="17" Money="63000000" RuneCnt="19" Rate="100" />
+		<Level ID="18" Money="66000000" RuneCnt="20" Rate="100" />
+		<Level ID="19" Money="69000000" RuneCnt="21" Rate="100" />
+	</SeedSphereEnhance>
+	<SocketDecrease MixMoney="10000000" MixRate="100"/>
+</SocketSystemCombinationMix>

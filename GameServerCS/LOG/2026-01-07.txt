@@ -1,0 +1,305 @@
+16:59:48 [OK] Connected to DataServer successfully
+16:59:48 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:0][MissionInx0:2]
+16:59:48 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:1][MissionInx0:0]
+16:59:48 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:1][MissionInx1:4]
+16:59:48 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:2][MissionInx0:3]
+16:59:48 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:3][MissionInx0:2]
+16:59:48 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:3][MissionInx1:4]
+16:59:48 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:4][MissionInx0:0]
+16:59:48 [DGMonsterSoulConverterWeeklyMissionInfoRecv][Expire Mission Info] 2026-01-08 AM09:30
+16:59:48 [DGImperialGuardianRenewalWeeklyInfoRecv][UpdateType:3] MainAttribute:2
+16:59:48 [BattlePass][BattlePassCurrectID][uType:0] [BattlePassID:1][StartDate:2026-01-01 AM12:00][EndDate:2026-01-30 PM11:59]
+16:59:48 [ServerInfo] CashShop loaded successfully
+16:59:48 [ServerInfo] ChaosMix loaded successfully
+16:59:49 [ExpPenalty] ExperiencieModule loaded
+16:59:49 [ServerInfo] Character loaded successfully
+16:59:49 [ServerInfo] Command loaded successfully
+16:59:49 [AntiDDoS] Status: 1
+16:59:49 [Language] Load English.xml language definition
+16:59:49 SYSTEM SCRIPTS WELCOME - OK - By RafaelxD
+16:59:49 [WerewolfWarp] Loaded successfully.
+16:59:49 [ServerInfo] Common loaded successfully
+16:59:49 [ Crywolf ] State (0) -> NONE
+16:59:49 [ Crywolf ] SetState - StateInfo : Occupation/0, State/0
+16:59:49 [ServerInfo] Event loaded successfully
+16:59:50 [ItemBagManager] warning, it exists in the EventItemBag folder but not in the EventItemBagManager.txt [Itembag index:434]
+16:59:50 [ItemBagManager] warning, it exists in the EventItemBag folder but not in the EventItemBagManager.txt [Itembag index:435]
+16:59:50 [ItemBagManager] warning, it exists in the EventItemBag folder but not in the EventItemBagManager.txt [Itembag index:436]
+16:59:50 [ItemBagManager] warning, it exists in the EventItemBag folder but not in the EventItemBagManager.txt [Itembag index:437]
+16:59:50 [ItemBagManager] warning, it exists in the EventItemBag folder but not in the EventItemBagManager.txt [Itembag index:438]
+16:59:50 [ServerInfo] EventItemBag loaded successfully
+16:59:50 [ServerInfo] Hack loaded successfully
+16:59:55 [ServerInfo] Item loaded successfully
+16:59:58 [ServerInfo] Monster loaded successfully
+16:59:58 [ServerInfo] Custom loaded successfully
+16:59:58 [ServerInfo] Move loaded successfully
+16:59:58 [ServerInfo] Quest loaded successfully
+16:59:59 [ServerInfo] Shop loaded successfully
+17:00:00 [ServerInfo] Skill loaded successfully
+17:00:00 [ServerInfo] Util loaded successfully
+17:00:00 [Blood Castle] (1) Sync Start Time. [60] min remain
+17:00:00 [Blood Castle] (1) SetState EMPTY
+17:00:00 [Blood Castle] (2) Sync Start Time. [60] min remain
+17:00:00 [Blood Castle] (2) SetState EMPTY
+17:00:00 [Blood Castle] (3) Sync Start Time. [60] min remain
+17:00:00 [Blood Castle] (3) SetState EMPTY
+17:00:00 [Blood Castle] (4) Sync Start Time. [60] min remain
+17:00:00 [Blood Castle] (4) SetState EMPTY
+17:00:00 [Blood Castle] (5) Sync Start Time. [60] min remain
+17:00:00 [Blood Castle] (5) SetState EMPTY
+17:00:00 [Blood Castle] (6) Sync Start Time. [60] min remain
+17:00:00 [Blood Castle] (6) SetState EMPTY
+17:00:00 [Blood Castle] (7) Sync Start Time. [60] min remain
+17:00:00 [Blood Castle] (7) SetState EMPTY
+17:00:00 [Blood Castle] (8) Sync Start Time. [60] min remain
+17:00:00 [Blood Castle] (8) SetState EMPTY
+17:00:00 [Castle Deep] Sync Start Time. [180] min remain
+17:00:00 [Castle Deep] SetState EMPTY
+17:00:00 [Chaos Castle] (1) Sync Start Time. [13] min remain
+17:00:00 [Chaos Castle] (1) SetState EMPTY
+17:00:00 [Chaos Castle] (2) Sync Start Time. [13] min remain
+17:00:00 [Chaos Castle] (2) SetState EMPTY
+17:00:00 [Chaos Castle] (3) Sync Start Time. [13] min remain
+17:00:00 [Chaos Castle] (3) SetState EMPTY
+17:00:00 [Chaos Castle] (4) Sync Start Time. [13] min remain
+17:00:00 [Chaos Castle] (4) SetState EMPTY
+17:00:00 [Chaos Castle] (5) Sync Start Time. [13] min remain
+17:00:00 [Chaos Castle] (5) SetState EMPTY
+17:00:00 [Chaos Castle] (6) Sync Start Time. [13] min remain
+17:00:00 [Chaos Castle] (6) SetState EMPTY
+17:00:00 [Chaos Castle] (7) Sync Start Time. [13] min remain
+17:00:00 [Chaos Castle] (7) SetState EMPTY
+17:00:00 [Chaos Castle Survival] Sync Start Time. [0] min remain
+17:00:00 [Chaos Castle Survival][GDChaosCastleSurvivalRenewallRanking] [BattleType:0]
+17:00:00 [Chaos Castle Survival][GDChaosCastleSurvivalRankingInfoReq] RankingType is Invalid 
+17:00:00 [Chaos Castle Survival] SetState EMPTY
+17:00:00 [Devil Square] (1) Sync Start Time. [210] min remain
+17:00:00 [Devil Square] (1) SetState EMPTY
+17:00:00 [Devil Square] (2) Sync Start Time. [210] min remain
+17:00:00 [Devil Square] (2) SetState EMPTY
+17:00:00 [Devil Square] (3) Sync Start Time. [210] min remain
+17:00:00 [Devil Square] (3) SetState EMPTY
+17:00:00 [Devil Square] (4) Sync Start Time. [210] min remain
+17:00:00 [Devil Square] (4) SetState EMPTY
+17:00:00 [Devil Square] (5) Sync Start Time. [210] min remain
+17:00:00 [Devil Square] (5) SetState EMPTY
+17:00:00 [Devil Square] (6) Sync Start Time. [210] min remain
+17:00:00 [Devil Square] (6) SetState EMPTY
+17:00:00 [Devil Square] (7) Sync Start Time. [210] min remain
+17:00:00 [Devil Square] (7) SetState EMPTY
+17:00:00 [ ITR ] [IllusionTemple_EventInit] Illusion Temple Renewal match event initialization
+17:00:00 [ITR] TempleNumber Reset :[0]
+17:00:00 [ ITR ] (0) Sync Open Time. [420]min remain
+17:00:00 [ITR] TempleNumber Reset :[1]
+17:00:00 [ ITR ] (1) Sync Open Time. [420]min remain
+17:00:00 [ITR] TempleNumber Reset :[2]
+17:00:00 [ ITR ] (2) Sync Open Time. [420]min remain
+17:00:00 [ITR] TempleNumber Reset :[3]
+17:00:00 [ ITR ] (3) Sync Open Time. [420]min remain
+17:00:00 [ITR] TempleNumber Reset :[4]
+17:00:00 [ ITR ] (4) Sync Open Time. [420]min remain
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:658, Map:45, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:659, Map:45, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:660, Map:45, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:661, Map:45, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:662, Map:45, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:663, Map:45, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:664, Map:45, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:665, Map:45, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:666, Map:45, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:667, Map:45, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:668, Map:45, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:658, Map:46, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:659, Map:46, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:660, Map:46, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:661, Map:46, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:662, Map:46, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:663, Map:46, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:664, Map:46, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:665, Map:46, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:666, Map:46, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:667, Map:46, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:668, Map:46, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:658, Map:47, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:659, Map:47, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:660, Map:47, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:661, Map:47, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:662, Map:47, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:663, Map:47, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:664, Map:47, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:665, Map:47, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:666, Map:47, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:667, Map:47, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:668, Map:47, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:658, Map:48, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:659, Map:48, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:660, Map:48, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:661, Map:48, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:662, Map:48, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:663, Map:48, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:664, Map:48, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:665, Map:48, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:666, Map:48, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:667, Map:48, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:668, Map:48, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:658, Map:49, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:659, Map:49, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:660, Map:49, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:661, Map:49, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:662, Map:49, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:663, Map:49, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:664, Map:49, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:665, Map:49, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:666, Map:49, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:667, Map:49, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+17:00:00 [ ITR ][AddITRNpcInfo] NpcID:668, Map:49, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+17:00:00 [ ITL ] [IllusionTempleLeague_EventInit] event reset
+17:00:00 [ ITL ][schedule][13 hours][33 minutes] type:[1]
+17:00:00 [ ITL ][schedule][13 hours][0 minutes] type:[1]
+17:00:00 [ ITL ][schedule][14 hours][0 minutes] type:[1]
+17:00:00 [ ITL ][schedule][15 hours][0 minutes] type:[1]
+17:00:00 [ ITL ][schedule][16 hours][0 minutes] type:[1]
+17:00:00 [ ITL ][schedule][17 hours][0 minutes] type:[1]
+17:00:00 [ ITL ][schedule][18 hours][0 minutes] type:[1]
+17:00:00 [ ITL ][schedule][19 hours][0 minutes] type:[1]
+17:00:00 [ ITL ][schedule][20 hours][0 minutes] type:[1]
+17:00:00 [ ITL ][schedule][21 hours][0 minutes] type:[1]
+17:00:00 [ ITL ][schedule][22 hours][0 minutes] type:[1]
+17:00:00 [ITL] TempleNumber Reset :[0]
+17:00:00 [ ITL ] TYPE:1 , (0) ITL Sync Open Time. [60]min remain, m_nRemainTimeMSec:[-1]
+17:00:00 [ITL] TempleNumber Reset :[1]
+17:00:00 [ ITL ] TYPE:1 , (1) ITL Sync Open Time. [60]min remain, m_nRemainTimeMSec:[-1]
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:658, Map:98, Dis:0, X:169, Y:84, Dir:2 ,byMapTagNpcIdentNo:0
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:659, Map:98, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:660, Map:98, Dis:0, X:151, Y:118, Dir:0 ,byMapTagNpcIdentNo:2
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:661, Map:98, Dis:0, X:151, Y:87, Dir:0 ,byMapTagNpcIdentNo:3
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:662, Map:98, Dis:0, X:166, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:663, Map:98, Dis:0, X:173, Y:66, Dir:0 ,byMapTagNpcIdentNo:5
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:664, Map:98, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:665, Map:98, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:666, Map:98, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:667, Map:98, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:668, Map:98, Dis:0, X:207, Y:47, Dir:0 ,byMapTagNpcIdentNo:10
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:658, Map:99, Dis:0, X:169, Y:84, Dir:2 ,byMapTagNpcIdentNo:0
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:659, Map:99, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:660, Map:99, Dis:0, X:151, Y:118, Dir:0 ,byMapTagNpcIdentNo:2
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:661, Map:99, Dis:0, X:151, Y:87, Dir:0 ,byMapTagNpcIdentNo:3
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:662, Map:99, Dis:0, X:166, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:663, Map:99, Dis:0, X:173, Y:66, Dir:0 ,byMapTagNpcIdentNo:5
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:664, Map:99, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:665, Map:99, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:666, Map:99, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:667, Map:99, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+17:00:00 [ ITL ][AddITLNpcInfo] NpcID:668, Map:99, Dis:0, X:207, Y:47, Dir:0 ,byMapTagNpcIdentNo:10
+17:00:00 [AcheronGuardian] Sync Start Time. [366] min remain
+17:00:00 [ RAKLION ] State(0) -> END
+17:00:00 [ RAKLION ] [ BossEggDelete ] : BossEgg(0 ea)
+17:00:00 [ RAKLION ] [ DeleteSummonMonster ] Delete All SummonMonster
+17:00:00 [ RAKLION ][ BossEggRegen ][Error] : BossEgg(0/15 ea) unsyncronised eggs auto fix for summon
+17:00:00 [ RAKLION ] [ BossEggRegen ] : BossEgg(15 ea)
+17:00:00 [Bot Hide][0] (BotHideDW) Sync Start Time. [1140] min remain
+17:00:00 [Bot Hide][0] (BotHideDW) SetState EMPTY
+17:00:00 [Bot Hide][1] (BotHideBK) Sync Start Time. [1200] min remain
+17:00:00 [Bot Hide][1] (BotHideBK) SetState EMPTY
+17:00:00 [Bot Hide][2] (BotHideFE) Sync Start Time. [1260] min remain
+17:00:00 [Bot Hide][2] (BotHideFE) SetState EMPTY
+17:00:00 [Bot Hide][3] (BotHideMG) Sync Start Time. [1320] min remain
+17:00:00 [Bot Hide][3] (BotHideMG) SetState EMPTY
+17:00:00 [Bot Hide][4] (BotHideDL) Sync Start Time. [1380] min remain
+17:00:00 [Bot Hide][4] (BotHideDL) SetState EMPTY
+17:00:00 [Bot Hide][5] (BotHideSU) Sync Start Time. [0] min remain
+17:00:00 [Bot Hide][5] (BotHideSU) SetState EMPTY
+17:00:00 [Bot Hide][6] (BotHideRF) Sync Start Time. [60] min remain
+17:00:00 [Bot Hide][6] (BotHideRF) SetState EMPTY
+17:00:00 [Bot Hide][7] (BotHideGL) Sync Start Time. [120] min remain
+17:00:00 [Bot Hide][7] (BotHideGL) SetState EMPTY
+17:00:00 [Bot Hide][8] (BotHideRW) Sync Start Time. [180] min remain
+17:00:00 [Bot Hide][8] (BotHideRW) SetState EMPTY
+17:00:00 [Bot Hide][9] (BotHideSL) Sync Start Time. [240] min remain
+17:00:00 [Bot Hide][9] (BotHideSL) SetState EMPTY
+17:00:00 [Bot Hide][10] (BotHideGC) Sync Start Time. [300] min remain
+17:00:00 [Bot Hide][10] (BotHideGC) SetState EMPTY
+17:00:00 [Bot Hide][11] (BotHideKM) Sync Start Time. [360] min remain
+17:00:00 [Bot Hide][11] (BotHideKM) SetState EMPTY
+17:00:00 [Bot Hide][12] (BotHideLM) Sync Start Time. [420] min remain
+17:00:00 [Bot Hide][12] (BotHideLM) SetState EMPTY
+17:00:00 [Bot Hide][13] (BotHideIK) Sync Start Time. [480] min remain
+17:00:00 [Bot Hide][13] (BotHideIK) SetState EMPTY
+17:00:00 [DSF][DSFEventInit] Event initialization
+17:00:00 [Doppelganger] State NONE [ROOM_INDEX]:0
+17:00:00 [ArcaBattle] ArcaBattle Proc State [0]
+17:00:00 [Doppelganger] State NONE [ROOM_INDEX]:1
+17:00:00 [Doppelganger] State NONE [ROOM_INDEX]:2
+17:00:00 [Doppelganger] State NONE [ROOM_INDEX]:3
+17:00:00 [Doppelganger] State NONE [ROOM_INDEX]:4
+17:00:00 [Doppelganger] State NONE [ROOM_INDEX]:5
+17:00:00 [Doppelganger] State NONE [ROOM_INDEX]:6
+17:00:00 [DSN][DSNEventInit] Event initialization
+17:00:00 [Boss Battle Event] Sync Start Time. [425] min remain
+17:00:00 [Boss Battle Event] SetState EMPTY
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:90 - Type:2 - MonsterClass:294 - Map:31 - Dis:30 - X:16 - Y:46 - Dir :0 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:18 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:64 - Y:24 - Dir :4 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:19 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:70 - Y:34 - Dir :1 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:20 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:72 - Y:18 - Dir :0 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:21 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:78 - Y:30 - Dir :5 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:23 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:82 - Y:44 - Dir :1 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:24 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:82 - Y:8 - Dir :6 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:29 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:149 - Y:58 - Dir :5 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:31 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:165 - Y:38 - Dir :0 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:34 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:173 - Y:34 - Dir :4 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:41 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:198 - Y:62 - Dir :0 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:46 - Type:2 - MonsterClass:311 - Map:34 - Dis:30 - X:19 - Y:97 - Dir :7 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:54 - Type:2 - MonsterClass:311 - Map:34 - Dis:30 - X:105 - Y:70 - Dir :2 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:62 - Type:2 - MonsterClass:311 - Map:34 - Dis:30 - X:155 - Y:79 - Dir :4 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:66 - Type:2 - MonsterClass:311 - Map:34 - Dis:30 - X:172 - Y:98 - Dir :3 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:67 - Type:2 - MonsterClass:311 - Map:34 - Dis:30 - X:177 - Y:53 - Dir :3 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:68 - Type:2 - MonsterClass:311 - Map:34 - Dis:30 - X:179 - Y:80 - Dir :0 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:76 - Type:2 - MonsterClass:312 - Map:34 - Dis:30 - X:20 - Y:85 - Dir :6 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:78 - Type:2 - MonsterClass:312 - Map:34 - Dis:30 - X:31 - Y:85 - Dir :5 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:80 - Type:2 - MonsterClass:312 - Map:34 - Dis:30 - X:70 - Y:112 - Dir :4 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:83 - Type:2 - MonsterClass:312 - Map:34 - Dis:30 - X:80 - Y:98 - Dir :0 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:85 - Type:2 - MonsterClass:312 - Map:34 - Dis:30 - X:98 - Y:88 - Dir :6 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:93 - Type:2 - MonsterClass:312 - Map:34 - Dis:30 - X:158 - Y:85 - Dir :0 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:95 - Type:2 - MonsterClass:312 - Map:34 - Dis:30 - X:181 - Y:85 - Dir :5 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:106 - Type:2 - MonsterClass:313 - Map:34 - Dis:30 - X:68 - Y:108 - Dir :3 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:109 - Type:2 - MonsterClass:313 - Map:34 - Dis:30 - X:79 - Y:129 - Dir :7 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:112 - Type:2 - MonsterClass:313 - Map:34 - Dis:30 - X:125 - Y:133 - Dir :6 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:119 - Type:2 - MonsterClass:313 - Map:34 - Dis:30 - X:205 - Y:133 - Dir :2 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:120 - Type:2 - MonsterClass:313 - Map:34 - Dis:30 - X:202 - Y:128 - Dir :7 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:127 - Type:2 - MonsterClass:314 - Map:34 - Dis:30 - X:16 - Y:155 - Dir :0 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:128 - Type:2 - MonsterClass:314 - Map:34 - Dis:30 - X:27 - Y:159 - Dir :6 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:132 - Type:2 - MonsterClass:314 - Map:34 - Dis:30 - X:159 - Y:153 - Dir :7 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:137 - Type:2 - MonsterClass:315 - Map:34 - Dis:30 - X:27 - Y:170 - Dir :4 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:138 - Type:2 - MonsterClass:315 - Map:34 - Dis:30 - X:49 - Y:195 - Dir :6 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:152 - Type:2 - MonsterClass:315 - Map:34 - Dis:30 - X:144 - Y:211 - Dir :0 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:154 - Type:2 - MonsterClass:315 - Map:34 - Dis:30 - X:159 - Y:207 - Dir :5 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:158 - Type:2 - MonsterClass:315 - Map:34 - Dis:30 - X:224 - Y:190 - Dir :6 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:161 - Type:2 - MonsterClass:316 - Map:34 - Dis:30 - X:104 - Y:194 - Dir :7 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:165 - Type:2 - MonsterClass:316 - Map:34 - Dis:30 - X:170 - Y:183 - Dir :4 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:166 - Type:2 - MonsterClass:316 - Map:34 - Dis:30 - X:211 - Y:190 - Dir :0 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:167 - Type:2 - MonsterClass:316 - Map:34 - Dis:30 - X:225 - Y:182 - Dir :7 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:168 - Type:2 - MonsterClass:317 - Map:34 - Dis:30 - X:14 - Y:161 - Dir :2 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:169 - Type:2 - MonsterClass:317 - Map:34 - Dis:30 - X:26 - Y:164 - Dir :0 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:172 - Type:2 - MonsterClass:317 - Map:34 - Dis:30 - X:65 - Y:237 - Dir :0 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:177 - Type:2 - MonsterClass:317 - Map:34 - Dis:30 - X:145 - Y:171 - Dir :7 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:178 - Type:2 - MonsterClass:317 - Map:34 - Dis:30 - X:150 - Y:167 - Dir :6 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:181 - Type:2 - MonsterClass:317 - Map:34 - Dis:30 - X:230 - Y:169 - Dir :3 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:182 - Type:2 - MonsterClass:316 - Map:34 - Dis:30 - X:57 - Y:218 - Dir :5 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:185 - Type:2 - MonsterClass:316 - Map:34 - Dis:30 - X:103 - Y:220 - Dir :4 - TX:0 - TY:0 - Element:0
+17:00:00 [gObjSetPosMonster][GetPosition] Location Error number:188 - Type:2 - MonsterClass:317 - Map:34 - Dis:30 - X:115 - Y:220 - Dir :2 - TX:0 - TY:0 - Element:0
+17:00:00 [AcheronGuardian] Acheron Event Play [1]
+17:00:00 [ArcaBattle] ArcaBattle Proc State [1]
+17:00:00 [AcheronGuardian] Acheron Event Play [1]
+17:00:01 Updating League match guild rankings.
+17:00:01 [CastleSiege] CCastleSiege::DataRequest() - REQUEST DATA FIRST
+17:00:01 [Chaos Castle Survival] SetState BLANK
+17:00:01 [Bot Hide][5] (BotHideSU) SetState STAND
+17:00:01 ITL Guild Ranking Information Received 0
+17:00:02 [ Crywolf ][ ApplyDBInfo] OccupationState : 0
+17:00:02 [CastleSiege] CCastleSiege::LoadData() - Siege Schedule Start Date (2025-12-31)
+17:00:02 [CastleSiege] CCastleSiege::LoadData() - Siege Schedule Date (7-0-0)
+17:00:02 [CastleSiege] CCastleSiege::LoadData() - Siege Schedule End Date (2026-1-7(0:0:0))
+17:00:02 [CastleSiege] CCastleSiege::Init() - START
+17:00:03 [Bot Hide] [BotHideSU] [Map:37] [X:129] [Y:25]
+17:00:03 [Bot Hide][5] (BotHideSU) SetState START
+17:00:03 [FreeChannelSwitch] [Add Server] [ServerCode:20][cur:0/max:100]

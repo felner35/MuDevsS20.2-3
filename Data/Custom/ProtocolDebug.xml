@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    =     MUDevs Emulator Season 20.2-3 FREE                       =
+    =     www.mudevs.com                                           =
+    =                                                              =
+    =     Released: January 1, 2026                                =
+    =     Free for the MU Online community                         =
+    ================================================================
+-->
+<ProtocolDebug> 
+	<PlayerRecord AllowAll="0">
+		<Player Name="MUDevs" />
+	</PlayerRecord>
+	<PacketExeptionList>
+		<Packet Head="3" SubHead="-1" Name="runTime" />
+		<Packet Head="215" SubHead="-1" Name="Move" />
+		<Packet Head="241" SubHead="-1" Name="Connect Exeption" />
+	</PacketExeptionList>
+</ProtocolDebug>

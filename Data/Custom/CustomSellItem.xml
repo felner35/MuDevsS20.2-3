@@ -1,0 +1,75 @@
+<!--
+// ============================================================
+// == MuDevs
+// == www.mudevs.com
+// == [C] 2023 MuDevs [R] 
+// ============================================================
+// == File is a part of MuDevs MuOnline Server files.
+// ============================================================
+//
+// ### CustomSellItem::Sell ###
+//	Enable: Enable or Disable System, 0/1
+// ### CustomSellItem::Buy ###
+//	Enable: Enable or Disable System, 0/1
+// ### Item ###
+//	Category: Item Category, refer to Item.xml
+//	Index: Item Index, refer to Item.xml
+//	LevelMin: Minimum Level of Item
+//		~ 0~15: Define Minimum Level to use Config
+//		~ -1: Not apply Minimum Level
+//	LevelMax: Maximum Level of Item
+//		~ 0~15: Define Maximum Level to use Config
+//		~ -1: Not apply Maximum Level
+//	IsSet: Enable if is Ancient Item
+//		~ -1: Enable if are Ancient or not.
+//		~ 0: Enable if Item isn't Ancient.
+//		~ 1: Enable if Item is Ancient.
+//	IsExc: Enable if is Excellent Item
+//		~ -1: Enable if are Excellent or not.
+//		~ 0: Enable if Item isn't Excellent.
+//		~ 1: Enable if Item is Excellent.
+//	Type0 ~ 4: Define Coin type
+//		~0: Disabled
+//		~1: Ruud Coin
+//		~2: Wcoin C
+//		~3: Globlin Point
+//	isConvertVal0 ~ 4:
+//		~ -1: Undefined
+//		~ 0: Disable
+//		~ 1: Enable
+//	Value0 ~ 4: Price of Item
+//	Color0 ~ 4: Define Color of Text
+//		~0: WHITE
+//		~1: BLUE
+//		~2: RED
+//		~3: YELOW
+//		~4: GREEN
+//		~5: DARKRED
+//		~6: PURPLE
+//		~7: DARKBLUE
+//		~8: DARKYELLOW
+//		~9: GREEN_BLUE
+//		~10: GRAY
+//		~11: REDPURPLE
+//		~12: VIOLET
+//		~13: ORANGE
+//		~14: LIGHT_PURPLE
+//		~15: LIGHT_YELLOW
+//		~16: LIGHT_BLUE
+//		~17: DARKGREEN
+//		~18: LEMON_YELLOW
+//		~19: LIGHT_SKY_BLUE
+//	TextID0 ~ 4: ID of Text Message, refer to <CustomSellItem> Inside Client Custom Lang XML
+-->
+<CustomSellItem> 
+	<Sell Enabled="1">
+		<Item Category="12" Index="0" LevelMin="-1" LevelMax="-1" IsSet="-1" IsExc="-1" Type0="1" isConvertVal0="-1" Value0="1500" Color0="13" TextID0="5" Type1="0" isConvertVal1="-1" Value1="-1" Color1="-1" TextID1="-1" Type2="0" isConvertVal2="-1" Value2="-1" Color2="-1" TextID2="-1" Type3="0" isConvertVal3="-1" Value3="-1" Color3="-1" TextID3="-1" Type4="0" isConvertVal4="-1" Value4="-1" Color4="-1" TextID4="-1"  />
+		<Item Category="12" Index="1" LevelMin="-1" LevelMax="-1" IsSet="-1" IsExc="-1" Type0="1" isConvertVal0="-1" Value0="-1" Color0="-1" TextID0="-1" Type1="0" isConvertVal1="-1" Value1="-1" Color1="14" TextID1="9" Type2="0" isConvertVal2="-1" Value2="-1" Color2="-1" TextID2="-1" Type3="0" isConvertVal3="-1" Value3="-1" Color3="-1" TextID3="-1" Type4="0" isConvertVal4="-1" Value4="-1" Color4="-1" TextID4="-1"  />
+		<Item Category="12" Index="2" LevelMin="-1" LevelMax="-1" IsSet="-1" IsExc="-1" Type0="1" isConvertVal0="-1" Value0="-1" Color0="-1" TextID0="-1" Type1="0" isConvertVal1="-1" Value1="-1" Color1="-1" TextID1="-1" Type2="0" isConvertVal2="-1" Value2="-1" Color2="15" TextID2="13" Type3="0" isConvertVal3="-1" Value3="-1" Color3="-1" TextID3="-1" Type4="0" isConvertVal4="-1" Value4="-1" Color4="-1" TextID4="-1"  />
+	</Sell>                                                                                                                                            
+	<Buy Enabled="1">                                                                                                                                  
+		<Item Category="12" Index="0" LevelMin="-1" LevelMax="-1" IsSet="-1" IsExc="-1" Type0="2" isConvertVal0="-1" Value0="1500" Color0="13" TextID0="4" Type1="0" isConvertVal1="-1" Value1="-1" Color1="-1" TextID1="-1" Type2="0" isConvertVal2="-1" Value2="-1" Color2="-1" TextID2="-1" Type3="0" isConvertVal3="-1" Value3="-1" Color3="-1" TextID3="-1" Type4="0" isConvertVal4="-1" Value4="-1" Color4="-1" TextID4="-1"  />
+		<Item Category="12" Index="1" LevelMin="-1" LevelMax="-1" IsSet="-1" IsExc="-1" Type0="2" isConvertVal0="-1" Value0="-1" Color0="-1" TextID0="-1" Type1="0" isConvertVal1="-1" Value1="-1" Color1="14" TextID1="8" Type2="0" isConvertVal2="-1" Value2="-1" Color2="-1" TextID2="-1" Type3="0" isConvertVal3="-1" Value3="-1" Color3="-1" TextID3="-1" Type4="0" isConvertVal4="-1" Value4="-1" Color4="-1" TextID4="-1"  />
+		<Item Category="12" Index="2" LevelMin="-1" LevelMax="-1" IsSet="-1" IsExc="-1" Type0="2" isConvertVal0="-1" Value0="-1" Color0="-1" TextID0="-1" Type1="0" isConvertVal1="-1" Value1="-1" Color1="-1" TextID1="-1" Type2="0" isConvertVal2="-1" Value2="-1" Color2="15" TextID2="12" Type3="0" isConvertVal3="-1" Value3="-1" Color3="-1" TextID3="-1" Type4="0" isConvertVal4="-1" Value4="-1" Color4="-1" TextID4="-1"  />
+	</Buy>
+</CustomSellItem>

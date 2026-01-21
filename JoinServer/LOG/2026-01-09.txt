@@ -1,0 +1,96 @@
+08:22:29 [SocketManager] Server started at port [55970]
+08:22:29 [SocketManager] Server started at port [55557]
+08:22:31 [ServerManager][0] AddServer (127.0.0.1)
+08:22:35 [ServerManager][1] AddServer (127.0.0.1)
+08:22:35 [ServerManager][1] ServerInfo (ChatServer) (55906) (65533)
+08:22:43 [ServerManager][2] AddServer (127.0.0.1)
+08:22:43 [ServerManager][2] ServerInfo (GameServerCS) (55919) (19)
+08:22:46 [ServerManager][3] AddServer (127.0.0.1)
+08:22:46 [ServerManager][3] ServerInfo (MuDevs) (55901) (20)
+08:23:18 [ServerManager][2] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+08:26:19 [ServerManager][1] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+08:26:19 [ServerManager][0] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+08:26:20 [ServerManager][3] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+08:28:10 [SocketManager] Server started at port [55970]
+08:28:10 [SocketManager] Server started at port [55557]
+08:28:14 [ServerManager][0] AddServer (127.0.0.1)
+08:28:16 [ServerManager][1] AddServer (127.0.0.1)
+08:28:16 [ServerManager][1] ServerInfo (ChatServer) (55906) (65533)
+08:28:50 [ServerManager][1] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+08:28:50 [ServerManager][0] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+08:30:54 [SocketManager] Server started at port [55970]
+08:30:54 [SocketManager] Server started at port [55557]
+08:30:55 [ServerManager][0] AddServer (127.0.0.1)
+08:30:55 [ServerManager][0] ServerInfo (ChatServer) (55906) (65533)
+08:31:00 [ServerManager][1] AddServer (127.0.0.1)
+08:31:00 [ServerManager][2] AddServer (127.0.0.1)
+08:31:00 [ServerManager][2] ServerInfo (MuDevs) (55901) (20)
+08:31:03 [ServerManager][3] AddServer (127.0.0.1)
+08:31:03 [ServerManager][3] ServerInfo (GameServerCS) (55919) (19)
+09:32:26 [ServerManager][3] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+09:34:29 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+09:40:30 [ServerManager][0] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+09:40:31 [ServerManager][1] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+09:40:31 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+09:40:32 [ServerManager][2] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+09:41:17 [SocketManager] Server started at port [55970]
+09:41:17 [SocketManager] Server started at port [55557]
+09:41:17 [ServerManager][0] AddServer (127.0.0.1)
+09:41:17 [ServerManager][0] ServerInfo (ChatServer) (55906) (65533)
+09:41:21 [ServerManager][1] AddServer (127.0.0.1)
+09:41:32 [ServerManager][2] AddServer (127.0.0.1)
+09:41:32 [ServerManager][2] ServerInfo (MuDevs) (55901) (20)
+09:43:23 [ServerManager][2] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+09:43:26 [ServerManager][0] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+09:43:28 [ServerManager][1] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+09:45:45 [SocketManager] Server started at port [55970]
+09:45:45 [SocketManager] Server started at port [55557]
+09:45:50 [ServerManager][0] AddServer (127.0.0.1)
+09:45:50 [ServerManager][0] ServerInfo (ChatServer) (55906) (65533)
+09:45:53 [ServerManager][1] AddServer (127.0.0.1)
+09:45:58 [ServerManager][2] AddServer (127.0.0.1)
+09:45:58 [ServerManager][2] ServerInfo (MuDevs) (55901) (20)
+09:47:44 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+10:35:43 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+10:35:51 [ServerManager][0] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+10:35:51 [ServerManager][1] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+14:54:51 [SocketManager] Server started at port [55970]
+14:54:51 [SocketManager] Server started at port [55557]
+14:54:52 [ServerManager][0] AddServer (127.0.0.1)
+14:54:52 [ServerManager][0] ServerInfo (ChatServer) (55906) (65533)
+14:54:55 [ServerManager][1] AddServer (127.0.0.1)
+14:55:22 [ServerManager][2] AddServer (127.0.0.1)
+14:55:22 [ServerManager][2] ServerInfo (MuDevs) (55901) (20)
+14:59:16 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+15:01:37 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+15:08:30 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+16:09:02 [ServerManager][0] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+16:09:02 [ServerManager][1] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+16:44:21 [SocketManager] Server started at port [55970]
+16:44:21 [SocketManager] Server started at port [55557]
+16:44:23 [ServerManager][0] AddServer (127.0.0.1)
+16:44:23 [ServerManager][0] ServerInfo (ChatServer) (55906) (65533)
+16:44:26 [ServerManager][1] AddServer (127.0.0.1)
+16:44:33 [ServerManager][2] AddServer (127.0.0.1)
+16:44:33 [ServerManager][2] ServerInfo (MuDevs) (55901) (20)
+16:46:36 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+16:46:47 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+16:47:37 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+16:47:46 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+16:59:02 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+16:59:11 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+17:02:26 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+17:02:37 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+17:05:02 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+17:05:11 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+17:08:01 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+17:08:11 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+17:08:15 [ServerManager][2] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+17:08:38 [ServerManager][2] AddServer (127.0.0.1)
+17:08:38 [ServerManager][2] ServerInfo (MuDevs) (55901) (20)
+17:09:43 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+17:09:59 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+17:13:04 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+17:13:32 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+17:14:07 [ServerManager][0] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+17:14:07 [ServerManager][1] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)

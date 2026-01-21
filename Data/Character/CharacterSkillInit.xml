@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    =     MUDevs Emulator Season 20.2-3 FREE                       =
+    =     www.mudevs.com                                           =
+    =                                                              =
+    =     Released: January 1, 2026                                =
+    =     Free for the MU Online community                         =
+    ================================================================
+-->
+<!--
+//==============================================================================================================================================//
+//	MuDevs.com                                                                                                                                  
+//	Season: S20.2-1                                                                                                                             
+//	Update: Apr/22/2025                                                                                                                         
+//	Editor: OMEGA 
+//==============================================================================================================================================//
+-->
+<CharacterSkillInit>
+	<Class ID="0"><!-- Dark Wizard -->
+		<Skill Index="17" Level="0" QuestIndex="-1" QuestState="-1" Name="Energy Ball"/>
+		<Skill Index="45" Level="0" QuestIndex="-1" QuestState="-1" Name="Lance (Mana Glaive)"/>
+	</Class>
+	<Class ID="1"><!-- Dark Knight -->
+		<Skill Index="44" Level="0" QuestIndex="-1" QuestState="-1" Name="Crescent Moon Slash"/>
+	</Class>
+	<Class ID="2"><!-- Elf -->
+		<Skill Index="46" Level="0" QuestIndex="-1" QuestState="-1" Name="Starfall"/>
+		<Skill Index="77" Level="0" QuestIndex="2" QuestState="2" Name="Infinity Arrow"/>
+	</Class>
+	<Class ID="3"><!-- Magic Gladiator -->
+		<Skill Index="57" Level="0" QuestIndex="-1" QuestState="-1" Name="Spiral Slash"/>
+		<Skill Index="73" Level="0" QuestIndex="-1" QuestState="-1" Name="Mana Rays"/>
+	</Class>
+	<Class ID="4"><!-- Dark Lord -->
+		<Skill Index="60" Level="0" QuestIndex="-1" QuestState="-1" Name="Force"/>
+		<Skill Index="74" Level="0" QuestIndex="-1" QuestState="-1" Name="Fire Blast"/>
+	</Class>
+	<Class ID="5"><!-- Summoner -->
+		<Skill Index="45" Level="0" QuestIndex="-1" QuestState="-1" Name="Lance (Mana Glaive)"/>
+	</Class>
+	<Class ID="6"><!-- Rage Fighter -->
+		<Skill Index="269" Level="0" QuestIndex="-1" QuestState="-1" Name="Charge"/>
+	</Class>
+	<Class ID="7"><!-- Grow Lancer -->
+		<Skill Index="275" Level="0" QuestIndex="-1" QuestState="-1" Name="Clash"/>
+	</Class>
+	<Class ID="8"><!-- Rune Wizard -->
+		<Skill Index="240" Level="0" QuestIndex="-1" QuestState="-1" Name="Magical Shot"/> <!-- S20.2-1-->
+		<Skill Index="45" Level="0" QuestIndex="-1" QuestState="-1" Name="Lance (Mana Glaive)"/>
+	</Class>
+	<Class ID="9"><!-- Slayer -->
+		<Skill Index="44" Level="0" QuestIndex="-1" QuestState="-1" Name="Crescent Moon Slash"/>
+	</Class>
+	<Class ID="10"><!-- Gun Crusher -->
+	</Class>
+	<Class ID="11"><!-- Kundum Mephis -->
+		<Skill Index="240" Level="0" QuestIndex="-1" QuestState="-1" Name="Magical Shot"/>
+		<Skill Index="45" Level="0" QuestIndex="-1" QuestState="-1" Name="Lance (Mana Glaive)"/>
+	</Class>
+	<Class ID="12"><!-- Lemuria -->
+		<Skill Index="240" Level="0" QuestIndex="-1" QuestState="-1" Name="Magical Shot"/>
+		<Skill Index="45" Level="0" QuestIndex="-1" QuestState="-1" Name="Lance (Mana Glaive)"/>
+	</Class>
+	<Class ID="13"><!-- Illusion Knight -->
+		<Skill Index="44" Level="0" QuestIndex="-1" QuestState="-1" Name="Crescent Moon Slash"/>
+	</Class>
+	<Class ID="14"><!-- Alchemist -->
+		<Skill Index="240" Level="0" QuestIndex="-1" QuestState="-1" Name="Magical Shot"/>
+		<Skill Index="45" Level="0" QuestIndex="-1" QuestState="-1" Name="Lance (Mana Glaive)"/>
+	</Class>
+</CharacterSkillInit>
+
+
+
+
+
+

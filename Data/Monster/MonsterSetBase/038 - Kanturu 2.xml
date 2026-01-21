@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC>
+		<Config Class="367" Range="0" Element="0" Direction="2" PositionX="141" PositionY="191"/> <!-- "Gateway Machine" -->
+	</NPC>
+	<SPOT>
+		<Config Class="358" Range="5" Element="0" Direction="0" BeginPosX="106" BeginPosY="158" EndPosX="112" EndPosY="154" Quantity="1" PositionX="106" PositionY="158"/> <!-- "Persona" -->
+		<Config Class="358" Range="5" Element="0" Direction="0" BeginPosX="105" BeginPosY="141" EndPosX="112" EndPosY="137" Quantity="3" PositionX="105" PositionY="141"/> <!-- "Persona" -->
+		<Config Class="358" Range="5" Element="0" Direction="0" BeginPosX="116" BeginPosY="133" EndPosX="123" EndPosY="129" Quantity="3" PositionX="116" PositionY="133"/> <!-- "Persona" -->
+	</SPOT>
+	<MONSTER>
+		<Config Class="359" Range="5" Element="0" Direction="0" Quantity="1" PositionX="109" PositionY="139"/> <!-- "Twin Tale" -->
+		<Config Class="359" Range="5" Element="0" Direction="0" Quantity="1" PositionX="103" PositionY="140"/> <!-- "Twin Tale" -->
+		<Config Class="359" Range="5" Element="0" Direction="0" Quantity="1" PositionX="121" PositionY="127"/> <!-- "Twin Tale" -->
+		<Config Class="359" Range="5" Element="0" Direction="0" Quantity="1" PositionX="121" PositionY="134"/> <!-- "Twin Tale" -->
+		<Config Class="359" Range="5" Element="0" Direction="0" Quantity="1" PositionX="98" PositionY="95"/> <!-- "Twin Tale" -->
+		<Config Class="359" Range="5" Element="0" Direction="0" Quantity="1" PositionX="98" PositionY="86"/> <!-- "Twin Tale" -->
+		<Config Class="359" Range="5" Element="0" Direction="0" Quantity="1" PositionX="103" PositionY="78"/> <!-- "Twin Tale" -->
+		<Config Class="359" Range="5" Element="0" Direction="0" Quantity="1" PositionX="119" PositionY="78"/> <!-- "Twin Tale" -->
+		<Config Class="359" Range="5" Element="0" Direction="0" Quantity="1" PositionX="125" PositionY="95"/> <!-- "Twin Tale" -->
+		<Config Class="359" Range="5" Element="0" Direction="0" Quantity="1" PositionX="133" PositionY="69"/> <!-- "Twin Tale" -->
+		<Config Class="359" Range="5" Element="0" Direction="0" Quantity="1" PositionX="136" PositionY="78"/> <!-- "Twin Tale" -->
+		<Config Class="359" Range="5" Element="0" Direction="0" Quantity="1" PositionX="162" PositionY="96"/> <!-- "Twin Tale" -->
+		<Config Class="359" Range="5" Element="0" Direction="0" Quantity="1" PositionX="144" PositionY="101"/> <!-- "Twin Tale" -->
+		<Config Class="359" Range="5" Element="0" Direction="0" Quantity="1" PositionX="163" PositionY="84"/> <!-- "Twin Tale" -->
+		<Config Class="359" Range="5" Element="0" Direction="0" Quantity="1" PositionX="185" PositionY="97"/> <!-- "Twin Tale" -->
+		<Config Class="359" Range="5" Element="0" Direction="0" Quantity="1" PositionX="172" PositionY="128"/> <!-- "Twin Tale" -->
+		<Config Class="359" Range="5" Element="0" Direction="0" Quantity="1" PositionX="185" PositionY="141"/> <!-- "Twin Tale" -->
+		<Config Class="359" Range="5" Element="0" Direction="0" Quantity="1" PositionX="198" PositionY="130"/> <!-- "Twin Tale" -->
+		<Config Class="359" Range="5" Element="0" Direction="0" Quantity="1" PositionX="154" PositionY="149"/> <!-- "Twin Tale" -->
+		<Config Class="359" Range="5" Element="0" Direction="0" Quantity="1" PositionX="143" PositionY="162"/> <!-- "Twin Tale" -->
+		<Config Class="360" Range="5" Element="0" Direction="0" Quantity="1" PositionX="107" PositionY="142"/> <!-- "Dreadfear" -->
+		<Config Class="360" Range="5" Element="0" Direction="0" Quantity="1" PositionX="107" PositionY="137"/> <!-- "Dreadfear" -->
+		<Config Class="360" Range="5" Element="0" Direction="0" Quantity="1" PositionX="123" PositionY="134"/> <!-- "Dreadfear" -->
+		<Config Class="360" Range="5" Element="0" Direction="0" Quantity="1" PositionX="134" PositionY="152"/> <!-- "Dreadfear" -->
+		<Config Class="360" Range="5" Element="0" Direction="0" Quantity="1" PositionX="172" PositionY="148"/> <!-- "Dreadfear" -->
+		<Config Class="360" Range="5" Element="0" Direction="0" Quantity="1" PositionX="193" PositionY="141"/> <!-- "Dreadfear" -->
+		<Config Class="360" Range="5" Element="0" Direction="0" Quantity="1" PositionX="141" PositionY="143"/> <!-- "Dreadfear" -->
+		<Config Class="360" Range="5" Element="0" Direction="0" Quantity="1" PositionX="143" PositionY="173"/> <!-- "Dreadfear" -->
+		<Config Class="360" Range="5" Element="0" Direction="0" Quantity="1" PositionX="142" PositionY="181"/> <!-- "Dreadfear" -->
+		<Config Class="360" Range="5" Element="0" Direction="0" Quantity="1" PositionX="175" PositionY="139"/> <!-- "Dreadfear" -->
+		<Config Class="360" Range="5" Element="0" Direction="0" Quantity="1" PositionX="176" PositionY="112"/> <!-- "Dreadfear" -->
+		<Config Class="360" Range="5" Element="0" Direction="0" Quantity="1" PositionX="179" PositionY="95"/> <!-- "Dreadfear" -->
+		<Config Class="360" Range="5" Element="0" Direction="0" Quantity="1" PositionX="193" PositionY="105"/> <!-- "Dreadfear" -->
+		<Config Class="360" Range="5" Element="0" Direction="0" Quantity="1" PositionX="196" PositionY="119"/> <!-- "Dreadfear" -->
+		<Config Class="360" Range="5" Element="0" Direction="0" Quantity="1" PositionX="155" PositionY="128"/> <!-- "Dreadfear" -->
+		<Config Class="358" Range="5" Element="0" Direction="0" Quantity="1" PositionX="147" PositionY="155"/> <!-- "Persona" -->
+		<Config Class="358" Range="5" Element="0" Direction="0" Quantity="1" PositionX="198" PositionY="134"/> <!-- "Persona" -->
+		<Config Class="358" Range="5" Element="0" Direction="0" Quantity="1" PositionX="183" PositionY="87"/> <!-- "Persona" -->
+		<Config Class="358" Range="5" Element="0" Direction="0" Quantity="1" PositionX="142" PositionY="102"/> <!-- "Persona" -->
+		<Config Class="358" Range="5" Element="0" Direction="0" Quantity="1" PositionX="151" PositionY="82"/> <!-- "Persona" -->
+		<Config Class="358" Range="5" Element="0" Direction="0" Quantity="1" PositionX="158" PositionY="112"/> <!-- "Persona" -->
+	</MONSTER>
+	<EVENT/>
+</MonsterSetBase>

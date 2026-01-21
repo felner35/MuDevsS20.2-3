@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC>
+		<Config Class="368" Range="0" Element="0" Direction="2" PositionX="76" PositionY="124"/> <!-- "Elpis" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="60" PositionY="108"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="173" PositionY="61"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="173" PositionY="64"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="173" PositionY="67"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="173" PositionY="70"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="173" PositionY="73"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="173" PositionY="76"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="218" PositionY="78"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="218" PositionY="73"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="218" PositionY="70"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="218" PositionY="67"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="218" PositionY="64"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="217" PositionY="60"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="214" PositionY="57"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="211" PositionY="54"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="208" PositionY="54"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="205" PositionY="54"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="201" PositionY="54"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="198" PositionY="54"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="193" PositionY="54"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="190" PositionY="54"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="185" PositionY="54"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="182" PositionY="54"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="178" PositionY="56"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="176" PositionY="58"/> <!-- "Laser Trap" -->
+		<Config Class="106" Range="30" Element="0" Direction="8" PositionX="174" PositionY="59"/> <!-- "Laser Trap" -->
+	</NPC>
+	<SPOT/>
+	<MONSTER/>
+	<EVENT/>
+</MonsterSetBase>

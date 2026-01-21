@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    =     MUDevs Emulator Season 20.2-3 FREE                       =
+    =     www.mudevs.com                                           =
+    =                                                              =
+    =     Released: January 1, 2026                                =
+    =     Free for the MU Online community                         =
+    ================================================================
+-->
+<MonsterSetBase>
+<!--
+// ============================================================
+// == MuDevs 
+// == www.mudevs.com
+// == (C) 2023 MuDevs (R)
+// ============================================================
+//	ElementalPattern = 0 Normal Monster [Normal Damage] 
+//	ElementalPattern = 1 Elemental Monster [Normal Damage + Elemental Damage] 
+//	ElementalPattern = 2 Elite Monster - [Normal Damage + Elemental Damage + Elite Debuff/Resist/Critical?]
+//	Elements: 1 = Fire / 2 = Water / 3 = Earth / 4 = Wind / 5 = Darkness / 6 = Randon 
+//	 
+//	942	Storm Guard 
+//	943	Storm Reaper 
+//	944	Storm Fiend 
+//	945	Storm Guard (Elite) 
+//	946	Storm Reaper (Elite)
+//	947	Storm Fiend (Elite) 
+ -->
+	<NPC>
+		<Config Class="925" Range="0" PositionX="154" PositionY="219" Direction="3" Element="0" /> 	<!-- "Elite Zone Flag Fire" -->
+		<Config Class="925" Range="0" PositionX="025" PositionY="198" Direction="3" Element="0" /> 	<!-- "Elite Zone Flag Water" -->
+		<Config Class="925" Range="0" PositionX="191" PositionY="014" Direction="2" Element="0" /> 	<!-- "Elite Zone Flag Earth" -->
+		<Config Class="925" Range="0" PositionX="242" PositionY="158" Direction="2" Element="0" /> 	<!-- "Elite Zone Flag Wind" -->
+		<Config Class="925" Range="0" PositionX="060" PositionY="018" Direction="2" Element="0" /> 	<!-- "Elite Zone Flag Dark" -->
+	</NPC>
+	<SPOT>
+	</SPOT>
+	<MONSTER>
+</MONSTER>
+	<EVENT>
+	</EVENT>
+</MonsterSetBase>

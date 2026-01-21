@@ -1,0 +1,28 @@
+08:31:07 [SocketManager] Server started at port [55981]
+08:31:07 [PMATCHING][CreatePartyDirectly]Leader:FelnerDL TotalPartyCnt:1 - Success
+08:31:07 [PMATCHING][CreatePartyDirectly]Leader:DDLLTeste TotalPartyCnt:2 - Success
+08:31:07 [PMATCHING][CreatePartyDirectly]Leader:ADMIN TotalPartyCnt:3 - Success
+08:31:07 [PMATCHING][CreatePartyDirectly]Leader:BMTeste TotalPartyCnt:4 - Success
+08:31:07 [PMATCHING][CreatePartyDirectly]Leader:Felner TotalPartyCnt:5 - Success
+08:31:07 [PMATCHING][AddPartyMemberDirectly]Leader:BMTeste, Member:EETeste, MemberCnt:2
+08:31:07 [PMATCHING][AddPartyMemberDirectly]Leader:FelnerDL, Member:ASMTeste, MemberCnt:2
+08:31:07 [ServerManager][0] AddServer (127.0.0.1)
+08:31:07 [ServerManager][0] ServerInfo (ChatServer) (55906) (65533)(0)
+08:31:34 [ServerManager][1] AddServer (127.0.0.1)
+08:31:34 [ServerManager][1] ServerInfo (MuDevs) (55901) (20)(0)
+08:37:16 [PMATCHING][ConnectMember] LeaderName:ADMIN, ConnectMemberName:ADMIN
+09:56:58 [PMATCHING][DisConnectMember]LeaderName:ADMIN, ConnectMemberName:ADMIN
+09:57:05 [ServerManager][0] DelServer (127.0.0.1)
+13:04:58 [SocketManager] Server started at port [55981]
+13:04:58 [ServerManager][0] AddServer (127.0.0.1)
+13:04:58 [ServerManager][0] ServerInfo (ChatServer) (55906) (65533)(0)
+13:04:58 [PMATCHING][CreatePartyDirectly]Leader:FelnerDL TotalPartyCnt:1 - Success
+13:04:58 [PMATCHING][CreatePartyDirectly]Leader:DDLLTeste TotalPartyCnt:2 - Success
+13:04:58 [PMATCHING][CreatePartyDirectly]Leader:ADMIN TotalPartyCnt:3 - Success
+13:04:58 [PMATCHING][CreatePartyDirectly]Leader:BMTeste TotalPartyCnt:4 - Success
+13:04:58 [PMATCHING][CreatePartyDirectly]Leader:Felner TotalPartyCnt:5 - Success
+13:04:58 [PMATCHING][AddPartyMemberDirectly]Leader:BMTeste, Member:EETeste, MemberCnt:2
+13:04:58 [PMATCHING][AddPartyMemberDirectly]Leader:FelnerDL, Member:ASMTeste, MemberCnt:2
+13:05:55 [ServerManager][1] AddServer (127.0.0.1)
+13:05:55 [ServerManager][1] ServerInfo (MuDevs) (55901) (20)(0)
+19:32:40 [ServerManager][0] DelServer (127.0.0.1)

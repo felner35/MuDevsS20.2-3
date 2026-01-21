@@ -1,0 +1,221 @@
+08:35:57 [SocketManager] Server started at port [55981]
+08:35:57 [ServerManager][0] AddServer (127.0.0.1)
+08:35:57 [ServerManager][0] ServerInfo (ChatServer) (55906) (65533)(0)
+08:35:57 [PMATCHING][CreatePartyDirectly]Leader:FelnerDL TotalPartyCnt:1 - Success
+08:35:57 [PMATCHING][CreatePartyDirectly]Leader:DDLLTeste TotalPartyCnt:2 - Success
+08:35:57 [PMATCHING][AddPartyMemberDirectly]Leader:DDLLTeste, Member:ASMTeste, MemberCnt:2
+08:35:57 [PMATCHING][AddPartyMemberDirectly]Leader:DDLLTeste, Member:EETeste, MemberCnt:3
+08:36:25 [ServerManager][1] AddServer (127.0.0.1)
+08:36:25 [ServerManager][1] ServerInfo (MuDevs) (55901) (20)(0)
+08:40:38 [ServerManager][0] DelServer (127.0.0.1)
+08:42:23 [SocketManager] Server started at port [55981]
+08:42:23 [PMATCHING][CreatePartyDirectly]Leader:FelnerDL TotalPartyCnt:1 - Success
+08:42:23 [PMATCHING][CreatePartyDirectly]Leader:DDLLTeste TotalPartyCnt:2 - Success
+08:42:23 [PMATCHING][AddPartyMemberDirectly]Leader:DDLLTeste, Member:ASMTeste, MemberCnt:2
+08:42:23 [PMATCHING][AddPartyMemberDirectly]Leader:DDLLTeste, Member:EETeste, MemberCnt:3
+08:42:24 [ServerManager][0] AddServer (127.0.0.1)
+08:42:24 [ServerManager][0] ServerInfo (ChatServer) (55906) (65533)(0)
+08:42:48 [ServerManager][1] AddServer (127.0.0.1)
+08:42:48 [ServerManager][1] ServerInfo (GameServerCS) (55919) (19)(0)
+08:42:52 [ServerManager][2] AddServer (127.0.0.1)
+08:42:52 [ServerManager][2] ServerInfo (MuDevs) (55901) (20)(0)
+08:42:53 [ServerManager][1] DelServer (127.0.0.1)
+08:45:21 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+08:50:08 [ServerManager][1] AddServer (127.0.0.1)
+08:50:08 [ServerManager][1] ServerInfo (GameServerCS) (55919) (19)(0)
+08:50:24 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+08:51:24 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+08:51:31 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+08:51:32 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+08:51:58 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+08:51:58 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+08:52:38 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+08:52:47 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+08:58:14 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+08:58:40 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:EETeste
+09:04:45 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+09:05:13 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+09:05:33 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+09:05:35 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+09:05:41 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:EETeste
+09:05:42 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:EETeste
+09:05:47 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+09:05:48 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+09:07:50 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+09:07:51 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+09:08:01 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+09:08:02 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+09:08:03 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:EETeste
+09:08:05 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:EETeste
+09:09:11 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:EETeste
+09:09:13 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+09:09:21 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+09:10:00 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+09:10:09 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+09:10:15 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+09:11:04 [PMATCHING][DisConnectMember]LeaderName:DDLLTeste, ConnectMemberName:DDLLTeste
+09:11:09 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+09:11:59 [ServerManager][1] DelServer (127.0.0.1)
+09:15:58 [ServerManager][1] AddServer (127.0.0.1)
+09:15:58 [ServerManager][1] ServerInfo (GameServerCS) (55919) (19)(0)
+09:26:17 [ServerManager][1] DelServer (127.0.0.1)
+10:12:17 [PMATCHING][DelParty]Leader:FelnerDL, TotalPartyCnt:1
+10:12:53 [ServerManager][1] AddServer (127.0.0.1)
+10:12:53 [ServerManager][1] ServerInfo (GameServerCS) (55919) (19)(0)
+10:15:31 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:ASMTeste
+10:15:44 [PMATCHING][CreateParty]Leader:FelnerDL TotalPartyCnt:2 - Success
+10:15:49 [PMATCHING][DelPartyMember]Leader:DDLLTeste, Member:ASMTeste, MemberCnt:2
+10:15:57 [PMATCHING][AddPartyMember]Leader:FelnerDL, Member:ASMTeste, MemberCnt:2
+10:18:16 [PMATCHING][ConnectMember] LeaderName:DDLLTeste, ConnectMemberName:EETeste
+10:18:21 [PMATCHING][DelPartyMember]Leader:DDLLTeste, Member:EETeste, MemberCnt:1
+10:18:30 [PMATCHING][AddPartyMember]Leader:FelnerDL, Member:EETeste, MemberCnt:3
+10:18:55 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:18:57 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:19:01 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:EETeste
+10:19:02 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:EETeste
+10:19:09 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:19:10 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:20:37 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:20:38 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:20:57 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:EETeste
+10:20:58 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:EETeste
+10:21:00 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:21:01 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:21:17 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:21:19 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:21:31 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:EETeste
+10:21:32 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:EETeste
+10:21:36 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:21:37 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:23:02 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:EETeste
+10:23:04 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:EETeste
+10:23:14 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:23:15 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:23:20 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:23:23 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:23:39 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:23:41 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:23:44 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:23:49 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:23:52 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:EETeste
+10:23:55 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:EETeste
+10:25:17 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:EETeste
+10:25:33 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:EETeste
+10:25:34 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:25:34 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:25:36 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:25:38 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:26:10 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:26:27 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:26:27 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:26:27 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:EETeste
+10:26:35 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:26:44 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:EETeste
+10:27:45 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:27:57 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:28:06 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:EETeste
+10:28:06 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:28:08 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:28:09 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:EETeste
+10:31:03 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:31:49 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:31:52 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:EETeste
+10:33:52 [ServerManager][0] DelServer (127.0.0.1)
+10:36:11 [SocketManager] Server started at port [55981]
+10:36:11 [ServerManager][0] AddServer (127.0.0.1)
+10:36:11 [ServerManager][0] ServerInfo (ChatServer) (55906) (65533)(0)
+10:36:11 [PMATCHING][CreatePartyDirectly]Leader:FelnerDL TotalPartyCnt:1 - Success
+10:36:11 [PMATCHING][CreatePartyDirectly]Leader:DDLLTeste TotalPartyCnt:2 - Success
+10:36:11 [PMATCHING][AddPartyMemberDirectly]Leader:FelnerDL, Member:ASMTeste, MemberCnt:2
+10:36:11 [PMATCHING][AddPartyMemberDirectly]Leader:FelnerDL, Member:EETeste, MemberCnt:3
+10:36:25 [ServerManager][1] AddServer (127.0.0.1)
+10:36:25 [ServerManager][1] ServerInfo (MuDevs) (55901) (20)(0)
+10:36:26 [ServerManager][2] AddServer (127.0.0.1)
+10:36:26 [ServerManager][2] ServerInfo (GameServerCS) (55919) (19)(0)
+10:38:08 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:38:15 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:38:19 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:38:38 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:38:49 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:38:49 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:38:54 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:38:54 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:39:22 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:39:29 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:39:29 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:39:49 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:40:02 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:40:03 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:40:06 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:40:06 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:42:34 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:42:35 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:42:37 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:42:38 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:42:54 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:42:54 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:43:06 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:43:07 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:43:26 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:43:27 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:43:28 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:43:29 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:43:46 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:43:46 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:43:50 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:43:50 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:47:45 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:47:46 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:47:47 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:47:48 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:48:11 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:48:11 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:48:14 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:48:15 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:48:24 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:48:25 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:48:27 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:48:27 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:48:45 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:48:45 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:48:49 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:48:50 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:50:17 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:50:18 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:50:20 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:50:21 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:51:15 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:51:15 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:51:19 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:51:19 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:51:51 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:51:51 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+10:51:54 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:51:54 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+10:53:15 [PMATCHING][ConnectMember] LeaderName:FelnerDL, ConnectMemberName:EETeste
+13:15:19 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:EETeste
+13:15:21 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:FelnerDL
+13:15:32 [PMATCHING][DisConnectMember]LeaderName:FelnerDL, ConnectMemberName:ASMTeste
+15:35:54 [PMATCHING][CreateParty]Leader:ADMIN TotalPartyCnt:3 - Success
+15:55:00 [PMATCHING][DisConnectMember]LeaderName:ADMIN, ConnectMemberName:ADMIN
+15:55:12 [ServerManager][1] DelServer (127.0.0.1)
+15:55:50 [ServerManager][1] AddServer (127.0.0.1)
+15:55:50 [ServerManager][1] ServerInfo (MuDevs) (55901) (20)(0)
+15:58:25 [PMATCHING][ConnectMember] LeaderName:ADMIN, ConnectMemberName:ADMIN
+16:04:56 [PMATCHING][DisConnectMember]LeaderName:ADMIN, ConnectMemberName:ADMIN
+16:04:57 [ServerManager][1] DelServer (127.0.0.1)
+16:05:21 [ServerManager][1] AddServer (127.0.0.1)
+16:05:21 [ServerManager][1] ServerInfo (MuDevs) (55901) (20)(0)
+16:06:06 [PMATCHING][ConnectMember] LeaderName:ADMIN, ConnectMemberName:ADMIN
+16:10:25 [PMATCHING][DisConnectMember]LeaderName:ADMIN, ConnectMemberName:ADMIN
+16:10:26 [ServerManager][1] DelServer (127.0.0.1)
+16:10:48 [ServerManager][1] AddServer (127.0.0.1)
+16:10:48 [ServerManager][1] ServerInfo (MuDevs) (55901) (20)(0)
+16:11:36 [PMATCHING][ConnectMember] LeaderName:ADMIN, ConnectMemberName:ADMIN
+17:05:37 [PMATCHING][DisConnectMember]LeaderName:ADMIN, ConnectMemberName:ADMIN
+17:05:37 [ServerManager][1] DelServer (127.0.0.1)
+17:06:23 [ServerManager][1] AddServer (127.0.0.1)
+17:06:23 [ServerManager][1] ServerInfo (MuDevs) (55901) (20)(0)
+17:06:47 [PMATCHING][ConnectMember] LeaderName:ADMIN, ConnectMemberName:ADMIN
+17:36:52 [ServerManager][0] DelServer (127.0.0.1)
+17:36:53 [PMATCHING][DisConnectMember]LeaderName:ADMIN, ConnectMemberName:ADMIN

@@ -1,0 +1,2 @@
+10:57:25 [AccountInfo] Account connected (Account: admin2, IpAddress: 10.20.30.103, GameServerCode: 20)
+15:57:15 [AccountInfo] Account disconnected (Account: admin2, IpAddress: 10.20.30.103, GameServerCode: 20)

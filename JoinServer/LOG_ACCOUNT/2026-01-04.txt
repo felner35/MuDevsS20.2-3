@@ -1,0 +1,8 @@
+08:28:54 [AccountInfo] Account connected (Account: admin2, IpAddress: 10.20.30.101, GameServerCode: 20)
+08:33:23 [AccountInfo] Account disconnected (Account: admin2, IpAddress: 10.20.30.101, GameServerCode: 20)
+14:53:39 [AccountInfo] Account connected (Account: teste1, IpAddress: 10.20.30.111, GameServerCode: 20)
+17:10:28 [AccountInfo] Account disconnected (Account: teste1, IpAddress: 10.20.30.111, GameServerCode: 20)
+17:28:19 [AccountInfo] Account connected (Account: teste1, IpAddress: 10.20.30.111, GameServerCode: 20)
+18:42:47 [AccountInfo] Account disconnected (Account: teste1, IpAddress: 10.20.30.111, GameServerCode: 20)
+18:44:20 [AccountInfo] Account connected (Account: teste1, IpAddress: 10.20.30.111, GameServerCode: 20)
+21:03:34 [AccountInfo] Account disconnected (Account: teste1, IpAddress: 10.20.30.111, GameServerCode: 20)

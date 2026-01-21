@@ -1,0 +1,173 @@
+08:36:10 [SocketManager] Server started at port [55970]
+08:36:10 [SocketManager] Server started at port [55557]
+08:36:15 [ServerManager][0] AddServer (127.0.0.1)
+08:36:15 [ServerManager][0] ServerInfo (ChatServer) (55906) (65533)
+08:36:16 [ServerManager][1] AddServer (127.0.0.1)
+08:36:25 [ServerManager][2] AddServer (127.0.0.1)
+08:36:25 [ServerManager][2] ServerInfo (MuDevs) (55901) (20)
+08:40:38 [ServerManager][0] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+08:40:39 [ServerManager][1] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+08:40:39 [ServerManager][2] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+08:42:43 [SocketManager] Server started at port [55970]
+08:42:43 [SocketManager] Server started at port [55557]
+08:42:43 [ServerManager][0] AddServer (127.0.0.1)
+08:42:43 [ServerManager][0] ServerInfo (ChatServer) (55906) (65533)
+08:42:45 [ServerManager][1] AddServer (127.0.0.1)
+08:42:48 [ServerManager][2] AddServer (127.0.0.1)
+08:42:48 [ServerManager][2] ServerInfo (GameServerCS) (55919) (19)
+08:42:52 [ServerManager][3] AddServer (127.0.0.1)
+08:42:52 [ServerManager][3] ServerInfo (MuDevs) (55901) (20)
+08:42:53 [ServerManager][2] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+08:45:14 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:dlteste]
+08:50:08 [ServerManager][2] AddServer (127.0.0.1)
+08:50:08 [ServerManager][2] ServerInfo (GameServerCS) (55919) (19)
+08:50:24 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:dlteste]
+08:51:20 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:dlteste]
+08:51:31 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:19][LastServerCode:20]
+08:51:58 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:20][LastServerCode:19]
+08:52:38 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:dlteste]
+08:52:44 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:smteste]
+08:58:14 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:smteste]
+08:58:38 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:elfteste]
+09:04:40 [AllowConectionManager][ADD][=][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:2][Account:dlteste]
+09:05:09 [AllowConectionManager][ADD][=][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:3][Account:smteste]
+09:05:33 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:19][LastServerCode:20]
+09:05:41 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:elfteste][ServerCode:19][LastServerCode:20]
+09:05:47 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:19][LastServerCode:20]
+09:07:50 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:20][LastServerCode:19]
+09:08:01 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:20][LastServerCode:19]
+09:08:03 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:elfteste][ServerCode:20][LastServerCode:19]
+09:09:12 [AllowConectionManager][DEL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:2][Account:elfteste]
+09:09:13 [AllowConectionManager][DEL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:smteste]
+09:09:21 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:dlteste]
+09:09:55 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:dlteste]
+09:11:59 [ServerManager][2] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+09:15:58 [ServerManager][2] AddServer (127.0.0.1)
+09:15:58 [ServerManager][2] ServerInfo (GameServerCS) (55919) (19)
+09:26:17 [ServerManager][2] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+09:26:45 AllowableIpList.txt reloaded
+09:26:45 AllowConectionManagerList.txt reloaded
+09:26:45 HardwareIdExceptionList.txt reloaded
+10:12:53 [ServerManager][2] AddServer (127.0.0.1)
+10:12:53 [ServerManager][2] ServerInfo (GameServerCS) (55919) (19)
+10:15:27 [AllowConectionManager][ADD][=][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:2][Account:smteste]
+10:18:11 [AllowConectionManager][ADD][=][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:3][Account:elfteste]
+10:18:55 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:19][LastServerCode:20]
+10:19:01 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:elfteste][ServerCode:19][LastServerCode:20]
+10:19:09 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:19][LastServerCode:20]
+10:20:37 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:20][LastServerCode:19]
+10:20:57 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:elfteste][ServerCode:20][LastServerCode:19]
+10:21:00 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:20][LastServerCode:19]
+10:21:17 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:19][LastServerCode:20]
+10:21:31 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:elfteste][ServerCode:19][LastServerCode:20]
+10:21:36 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:19][LastServerCode:20]
+10:23:02 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:elfteste][ServerCode:20][LastServerCode:19]
+10:23:14 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:20][LastServerCode:19]
+10:23:20 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:20][LastServerCode:19]
+10:23:39 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:19][LastServerCode:20]
+10:23:44 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:19][LastServerCode:20]
+10:23:52 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:elfteste][ServerCode:19][LastServerCode:20]
+10:25:17 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:elfteste][ServerCode:20][LastServerCode:19]
+10:25:34 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:20][LastServerCode:19]
+10:25:34 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:20][LastServerCode:19]
+10:26:09 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:19][LastServerCode:20]
+10:26:27 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:19][LastServerCode:20]
+10:26:27 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:elfteste][ServerCode:19][LastServerCode:20]
+10:27:45 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:20][LastServerCode:19]
+10:27:57 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:20][LastServerCode:19]
+10:28:06 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:elfteste][ServerCode:20][LastServerCode:19]
+10:30:58 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:19][LastServerCode:20]
+10:31:59 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:elfteste][ServerCode:19][LastServerCode:20]
+10:32:00 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:19][LastServerCode:20]
+10:32:01 [AllowConectionManager][DEL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:2][Account:smteste]
+10:32:31 [AllowConectionManager][DEL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:dlteste]
+10:32:31 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:elfteste]
+10:33:52 [ServerManager][0] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+10:33:59 [ServerManager][1] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+10:34:23 [ServerManager][3] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+10:34:28 [ServerManager][2] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+10:36:26 [SocketManager] Server started at port [55970]
+10:36:26 [SocketManager] Server started at port [55557]
+10:36:26 [ServerManager][0] AddServer (127.0.0.1)
+10:36:26 [ServerManager][0] ServerInfo (GameServerCS) (55919) (19)
+10:36:30 [ServerManager][1] AddServer (127.0.0.1)
+10:36:30 [ServerManager][1] ServerInfo (ChatServer) (55906) (65533)
+10:36:32 [ServerManager][2] AddServer (127.0.0.1)
+10:36:35 [ServerManager][3] AddServer (127.0.0.1)
+10:36:35 [ServerManager][3] ServerInfo (MuDevs) (55901) (20)
+10:37:56 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:dlteste]
+10:38:02 [AllowConectionManager][ADD][=][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:2][Account:smteste]
+10:38:15 [AllowConectionManager][DEL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:dlteste]
+10:38:34 [AllowConectionManager][ADD][=][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:2][Account:dlteste]
+10:38:49 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:19][LastServerCode:20]
+10:38:54 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:19][LastServerCode:20]
+10:39:22 [AllowConectionManager][DEL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:dlteste]
+10:39:29 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:20][LastServerCode:19]
+10:39:44 [AllowConectionManager][ADD][=][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:2][Account:dlteste]
+10:40:02 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:19][LastServerCode:20]
+10:40:06 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:19][LastServerCode:20]
+10:42:34 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:20][LastServerCode:19]
+10:42:37 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:20][LastServerCode:19]
+10:42:54 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:19][LastServerCode:20]
+10:43:06 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:19][LastServerCode:20]
+10:43:26 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:20][LastServerCode:19]
+10:43:28 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:20][LastServerCode:19]
+10:43:46 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:19][LastServerCode:20]
+10:43:50 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:19][LastServerCode:20]
+10:47:45 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:20][LastServerCode:19]
+10:47:47 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:20][LastServerCode:19]
+10:48:11 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:19][LastServerCode:20]
+10:48:14 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:19][LastServerCode:20]
+10:48:24 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:20][LastServerCode:19]
+10:48:27 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:20][LastServerCode:19]
+10:48:45 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:19][LastServerCode:20]
+10:48:49 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:19][LastServerCode:20]
+10:50:17 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:20][LastServerCode:19]
+10:50:20 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:20][LastServerCode:19]
+10:51:15 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:19][LastServerCode:20]
+10:51:19 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:19][LastServerCode:20]
+10:51:51 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:smteste][ServerCode:20][LastServerCode:19]
+10:51:54 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:dlteste][ServerCode:20][LastServerCode:19]
+10:53:11 [AllowConectionManager][ADD][=][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:3][Account:elfteste]
+13:15:19 [AllowConectionManager][DEL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:2][Account:elfteste]
+13:15:21 [AllowConectionManager][DEL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:dlteste]
+13:15:32 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:smteste]
+13:15:44 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin]
+13:16:18 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin]
+13:18:22 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+13:18:46 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+13:20:11 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+13:22:12 AllowableIpList.txt reloaded
+13:22:12 AllowConectionManagerList.txt reloaded
+13:22:12 HardwareIdExceptionList.txt reloaded
+13:54:34 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:admin2][ServerCode:19][LastServerCode:20]
+14:00:21 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:admin2][ServerCode:20][LastServerCode:19]
+14:15:27 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:admin2][ServerCode:19][LastServerCode:20]
+14:17:40 [AllowConectionManager][CHANGE][OK][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][Account:admin2][ServerCode:20][LastServerCode:19]
+15:08:32 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+15:10:53 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+15:55:00 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+15:55:12 [ServerManager][3] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+15:55:50 [ServerManager][3] AddServer (127.0.0.1)
+15:55:50 [ServerManager][3] ServerInfo (MuDevs) (55901) (20)
+15:58:19 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+16:04:56 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+16:04:57 [ServerManager][3] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+16:05:21 [ServerManager][3] AddServer (127.0.0.1)
+16:05:21 [ServerManager][3] ServerInfo (MuDevs) (55901) (20)
+16:06:06 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+16:10:25 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+16:10:26 [ServerManager][3] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+16:10:48 [ServerManager][3] AddServer (127.0.0.1)
+16:10:48 [ServerManager][3] ServerInfo (MuDevs) (55901) (20)
+16:11:36 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+17:05:37 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+17:05:37 [ServerManager][3] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+17:06:23 [ServerManager][3] AddServer (127.0.0.1)
+17:06:23 [ServerManager][3] ServerInfo (MuDevs) (55901) (20)
+17:06:47 [AllowConectionManager][ADD][+][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:1][Account:admin2]
+17:36:52 [ServerManager][1] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+17:36:52 [ServerManager][2] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+17:36:53 [AllowConectionManager][DELALL][OK][AccountInfo][HWID:38D7C23B-A4CDF6B5-C46B8F7C-B971E8D7-49656E69-00000016-BFEBFBFF-7FFAFBBF][ConectionCount:0][Account:admin2]
+17:36:53 [ServerManager][3] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)
+17:36:54 [ServerManager][0] DelServer (127.0.0.1) (CSocketManager::ServerWorkerThread,677)

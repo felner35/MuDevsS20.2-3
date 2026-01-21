@@ -1,0 +1,7 @@
+08:09:52 [SocketManager] Server started at port [55980]
+08:09:54 [Connection] connect() failed with error: 10061
+08:09:56 [Connection] connect() failed with error: 10061
+08:10:08 [Connection] connect() failed with error: 10061
+08:10:10 [Connection] connect() failed with error: 10061
+08:10:18 [Connection] connect() failed with error: 10061
+16:17:02 [Connection] connect() failed with error: 10061

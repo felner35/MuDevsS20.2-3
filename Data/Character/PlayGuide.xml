@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    =     MUDevs Emulator Season 20.2-3 FREE                       =
+    =     www.mudevs.com                                           =
+    =                                                              =
+    =     Released: January 1, 2026                                =
+    =     Free for the MU Online community                         =
+    ================================================================
+-->
+<PlayGuide Enable="0">
+	<Info Level="0" />
+	<Info Level="1" />
+	<Info Level="2" />
+	<Info Level="3" />
+	<Info Level="5" />
+	<Info Level="6" />
+	<Info Level="8" />
+	<Info Level="10" />
+	<Info Level="11" />
+	<Info Level="12" />
+	<Info Level="13" />
+	<Info Level="15" />
+	<Info Level="20" />
+	<Info Level="25" />
+	<Info Level="40" />
+	<Info Level="50" />
+	<Info Level="60" />
+	<Info Level="80" />
+	<Info Level="150" />
+	<Info Level="180" />
+	<Info Level="220" />
+	<Info Level="380" />
+	<Info Level="400" />
+</PlayGuide>

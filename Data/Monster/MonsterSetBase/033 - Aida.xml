@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MonsterSetBase>
+	<NPC>
+		<Config Class="369" Range="0" Element="0" Direction="2" PositionX="78" PositionY="13"/> <!-- "Osbourne" -->
+		<Config Class="370" Range="0" Element="0" Direction="1" PositionX="86" PositionY="13"/> <!-- "Jerridon" -->
+		<Config Class="605" Range="3" Element="0" Direction="-1" PositionX="83" PositionY="15"/> <!-- "Mining Area (Small)" -->
+		<Config Class="605" Range="3" Element="0" Direction="-1" PositionX="76" PositionY="9"/> <!-- "Mining Area (Small)" -->
+		<Config Class="605" Range="3" Element="0" Direction="-1" PositionX="88" PositionY="7"/> <!-- "Mining Area (Small)" -->
+		<Config Class="606" Range="3" Element="0" Direction="-1" PositionX="91" PositionY="12"/> <!-- "Mining Area (Medium)" -->
+		<Config Class="606" Range="3" Element="0" Direction="-1" PositionX="83" PositionY="12"/> <!-- "Mining Area (Medium)" -->
+		<Config Class="607" Range="3" Element="0" Direction="-1" PositionX="79" PositionY="10"/> <!-- "Mining Area (Large)" -->
+	</NPC>
+	<SPOT>
+		<Config Class="308" Range="5" Element="0" Direction="0" BeginPosX="224" BeginPosY="16" EndPosX="231" EndPosY="10" Quantity="4" PositionX="224" PositionY="16"/> <!-- "Death Tree" -->
+		<Config Class="308" Range="5" Element="0" Direction="0" BeginPosX="211" BeginPosY="35" EndPosX="218" EndPosY="29" Quantity="5" PositionX="211" PositionY="35"/> <!-- "Death Tree" -->
+		<Config Class="306" Range="5" Element="0" Direction="0" BeginPosX="170" BeginPosY="83" EndPosX="163" EndPosY="74" Quantity="4" PositionX="170" PositionY="83"/> <!-- "Death Rider" -->
+		<Config Class="306" Range="5" Element="0" Direction="0" BeginPosX="191" BeginPosY="102" EndPosX="184" EndPosY="93" Quantity="4" PositionX="191" PositionY="102"/> <!-- "Death Rider" -->
+		<Config Class="306" Range="5" Element="0" Direction="0" BeginPosX="237" BeginPosY="40" EndPosX="230" EndPosY="31" Quantity="4" PositionX="237" PositionY="40"/> <!-- "Death Rider" -->
+		<Config Class="549" Range="5" Element="0" Direction="0" BeginPosX="225" BeginPosY="238" EndPosX="243" EndPosY="230" Quantity="4" PositionX="225" PositionY="238"/> <!-- "Bloody Orc" -->
+		<Config Class="549" Range="5" Element="0" Direction="0" BeginPosX="197" BeginPosY="208" EndPosX="215" EndPosY="200" Quantity="4" PositionX="197" PositionY="208"/> <!-- "Bloody Orc" -->
+		<Config Class="550" Range="5" Element="0" Direction="0" BeginPosX="66" BeginPosY="229" EndPosX="87" EndPosY="222" Quantity="4" PositionX="66" PositionY="229"/> <!-- "Bloody Death Rider" -->
+		<Config Class="550" Range="5" Element="0" Direction="0" BeginPosX="30" BeginPosY="227" EndPosX="51" EndPosY="220" Quantity="4" PositionX="30" PositionY="227"/> <!-- "Bloody Death Rider" -->
+		<Config Class="550" Range="5" Element="0" Direction="0" BeginPosX="17" BeginPosY="190" EndPosX="31" EndPosY="180" Quantity="4" PositionX="17" PositionY="190"/> <!-- "Bloody Death Rider" -->
+	</SPOT>
+	<MONSTER>
+		<Config Class="306" Range="5" Element="0" Direction="0" Quantity="1" PositionX="227" PositionY="14"/> <!-- "Death Rider" -->
+		<Config Class="306" Range="5" Element="0" Direction="0" Quantity="1" PositionX="214" PositionY="30"/> <!-- "Death Rider" -->
+		<Config Class="308" Range="5" Element="0" Direction="0" Quantity="1" PositionX="114" PositionY="17"/> <!-- "Death Tree" -->
+		<Config Class="308" Range="5" Element="0" Direction="0" Quantity="1" PositionX="126" PositionY="29"/> <!-- "Death Tree" -->
+		<Config Class="308" Range="5" Element="0" Direction="0" Quantity="1" PositionX="126" PositionY="15"/> <!-- "Death Tree" -->
+		<Config Class="308" Range="5" Element="0" Direction="0" Quantity="1" PositionX="134" PositionY="15"/> <!-- "Death Tree" -->
+		<Config Class="308" Range="5" Element="0" Direction="0" Quantity="1" PositionX="147" PositionY="24"/> <!-- "Death Tree" -->
+		<Config Class="308" Range="5" Element="0" Direction="0" Quantity="1" PositionX="128" PositionY="28"/> <!-- "Death Tree" -->
+		<Config Class="308" Range="5" Element="0" Direction="0" Quantity="1" PositionX="126" PositionY="27"/> <!-- "Death Tree" -->
+		<Config Class="308" Range="5" Element="0" Direction="0" Quantity="1" PositionX="146" PositionY="21"/> <!-- "Death Tree" -->
+		<Config Class="308" Range="5" Element="0" Direction="0" Quantity="1" PositionX="159" PositionY="19"/> <!-- "Death Tree" -->
+		<Config Class="308" Range="5" Element="0" Direction="0" Quantity="1" PositionX="160" PositionY="23"/> <!-- "Death Tree" -->
+		<Config Class="308" Range="5" Element="0" Direction="0" Quantity="1" PositionX="174" PositionY="22"/> <!-- "Death Tree" -->
+		<Config Class="308" Range="5" Element="0" Direction="0" Quantity="1" PositionX="206" PositionY="11"/> <!-- "Death Tree" -->
+		<Config Class="308" Range="5" Element="0" Direction="0" Quantity="1" PositionX="195" PositionY="21"/> <!-- "Death Tree" -->
+		<Config Class="306" Range="5" Element="0" Direction="0" Quantity="1" PositionX="149" PositionY="14"/> <!-- "Death Rider" -->
+		<Config Class="306" Range="5" Element="0" Direction="0" Quantity="1" PositionX="159" PositionY="12"/> <!-- "Death Rider" -->
+		<Config Class="306" Range="5" Element="0" Direction="0" Quantity="1" PositionX="168" PositionY="22"/> <!-- "Death Rider" -->
+		<Config Class="306" Range="5" Element="0" Direction="0" Quantity="1" PositionX="170" PositionY="9"/> <!-- "Death Rider" -->
+		<Config Class="306" Range="5" Element="0" Direction="0" Quantity="1" PositionX="181" PositionY="12"/> <!-- "Death Rider" -->
+		<Config Class="306" Range="5" Element="0" Direction="0" Quantity="1" PositionX="182" PositionY="22"/> <!-- "Death Rider" -->
+		<Config Class="306" Range="5" Element="0" Direction="0" Quantity="1" PositionX="192" PositionY="13"/> <!-- "Death Rider" -->
+		<Config Class="306" Range="5" Element="0" Direction="0" Quantity="1" PositionX="188" PositionY="33"/> <!-- "Death Rider" -->
+		<Config Class="306" Range="5" Element="0" Direction="0" Quantity="1" PositionX="192" PositionY="27"/> <!-- "Death Rider" -->
+		<Config Class="306" Range="5" Element="0" Direction="0" Quantity="1" PositionX="200" PositionY="31"/> <!-- "Death Rider" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="165" PositionY="79"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="171" PositionY="62"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="156" PositionY="49"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="174" PositionY="43"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="188" PositionY="55"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="193" PositionY="43"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="203" PositionY="47"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="181" PositionY="99"/> <!-- "Forest Orc" -->
+		<Config Class="308" Range="5" Element="0" Direction="0" Quantity="1" PositionX="192" PositionY="97"/> <!-- "Death Tree" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="238" PositionY="39"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="228" PositionY="37"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="227" PositionY="50"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="232" PositionY="69"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="228" PositionY="66"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="232" PositionY="64"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="235" PositionY="94"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="221" PositionY="138"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="216" PositionY="90"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="210" PositionY="80"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="195" PositionY="72"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="213" PositionY="63"/> <!-- "Forest Orc" -->
+		<Config Class="306" Range="5" Element="0" Direction="0" Quantity="1" PositionX="233" PositionY="149"/> <!-- "Death Rider" -->
+		<Config Class="306" Range="5" Element="0" Direction="0" Quantity="1" PositionX="234" PositionY="98"/> <!-- "Death Rider" -->
+		<Config Class="306" Range="5" Element="0" Direction="0" Quantity="1" PositionX="212" PositionY="112"/> <!-- "Death Rider" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="237" PositionY="228"/> <!-- "Bloody Golem" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="222" PositionY="237"/> <!-- "Bloody Golem" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="205" PositionY="198"/> <!-- "Bloody Golem" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="194" PositionY="148"/> <!-- "Bloody Golem" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="190" PositionY="142"/> <!-- "Bloody Golem" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="185" PositionY="147"/> <!-- "Bloody Golem" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="163" PositionY="165"/> <!-- "Bloody Golem" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="197" PositionY="171"/> <!-- "Bloody Golem" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="79" PositionY="230"/> <!-- "Bloody Golem" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="40" PositionY="228"/> <!-- "Bloody Golem" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="22" PositionY="192"/> <!-- "Bloody Golem" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="20" PositionY="178"/> <!-- "Bloody Golem" -->
+		<Config Class="552" Range="5" Element="0" Direction="0" Quantity="1" PositionX="36" PositionY="219"/> <!-- "Bloody Witch Queen" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="157" PositionY="230"/> <!-- "Bloody Golem" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="157" PositionY="226"/> <!-- "Bloody Golem" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="128" PositionY="229"/> <!-- "Bloody Golem" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="132" PositionY="223"/> <!-- "Bloody Golem" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="151" PositionY="194"/> <!-- "Bloody Golem" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="131" PositionY="184"/> <!-- "Bloody Golem" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="129" PositionY="195"/> <!-- "Bloody Golem" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="97" PositionY="203"/> <!-- "Bloody Golem" -->
+		<Config Class="551" Range="5" Element="0" Direction="0" Quantity="1" PositionX="30" PositionY="204"/> <!-- "Bloody Golem" -->
+		<Config Class="550" Range="5" Element="0" Direction="0" Quantity="1" PositionX="171" PositionY="123"/> <!-- "Bloody Death Rider" -->
+		<Config Class="550" Range="5" Element="0" Direction="0" Quantity="1" PositionX="148" PositionY="114"/> <!-- "Bloody Death Rider" -->
+		<Config Class="550" Range="5" Element="0" Direction="0" Quantity="1" PositionX="135" PositionY="144"/> <!-- "Bloody Death Rider" -->
+		<Config Class="550" Range="5" Element="0" Direction="0" Quantity="1" PositionX="97" PositionY="166"/> <!-- "Bloody Death Rider" -->
+		<Config Class="550" Range="5" Element="0" Direction="0" Quantity="1" PositionX="86" PositionY="154"/> <!-- "Bloody Death Rider" -->
+		<Config Class="550" Range="5" Element="0" Direction="0" Quantity="1" PositionX="103" PositionY="149"/> <!-- "Bloody Death Rider" -->
+		<Config Class="550" Range="5" Element="0" Direction="0" Quantity="1" PositionX="118" PositionY="157"/> <!-- "Bloody Death Rider" -->
+		<Config Class="552" Range="5" Element="0" Direction="0" Quantity="1" PositionX="27" PositionY="56"/> <!-- "Bloody Witch Queen" -->
+		<Config Class="552" Range="5" Element="0" Direction="0" Quantity="1" PositionX="30" PositionY="43"/> <!-- "Bloody Witch Queen" -->
+		<Config Class="552" Range="5" Element="0" Direction="0" Quantity="1" PositionX="51" PositionY="48"/> <!-- "Bloody Witch Queen" -->
+		<Config Class="552" Range="5" Element="0" Direction="0" Quantity="1" PositionX="52" PositionY="60"/> <!-- "Bloody Witch Queen" -->
+		<Config Class="552" Range="5" Element="0" Direction="0" Quantity="1" PositionX="38" PositionY="62"/> <!-- "Bloody Witch Queen" -->
+		<Config Class="552" Range="5" Element="0" Direction="0" Quantity="1" PositionX="51" PositionY="122"/> <!-- "Bloody Witch Queen" -->
+		<Config Class="552" Range="5" Element="0" Direction="0" Quantity="1" PositionX="26" PositionY="116"/> <!-- "Bloody Witch Queen" -->
+		<Config Class="552" Range="5" Element="0" Direction="0" Quantity="1" PositionX="138" PositionY="73"/> <!-- "Bloody Witch Queen" -->
+		<Config Class="552" Range="5" Element="0" Direction="0" Quantity="1" PositionX="140" PositionY="93"/> <!-- "Bloody Witch Queen" -->
+		<Config Class="552" Range="5" Element="0" Direction="0" Quantity="1" PositionX="115" PositionY="99"/> <!-- "Bloody Witch Queen" -->
+		<Config Class="552" Range="5" Element="0" Direction="0" Quantity="1" PositionX="120" PositionY="68"/> <!-- "Bloody Witch Queen" -->
+		<Config Class="552" Range="5" Element="0" Direction="0" Quantity="1" PositionX="105" PositionY="48"/> <!-- "Bloody Witch Queen" -->
+		<Config Class="552" Range="5" Element="0" Direction="0" Quantity="1" PositionX="90" PositionY="61"/> <!-- "Bloody Witch Queen" -->
+		<Config Class="552" Range="5" Element="0" Direction="0" Quantity="1" PositionX="91" PositionY="93"/> <!-- "Bloody Witch Queen" -->
+		<Config Class="552" Range="5" Element="0" Direction="0" Quantity="1" PositionX="89" PositionY="117"/> <!-- "Bloody Witch Queen" -->
+		<Config Class="552" Range="5" Element="0" Direction="0" Quantity="1" PositionX="52" PositionY="159"/> <!-- "Bloody Witch Queen" -->
+		<Config Class="309" Range="5" Element="0" Direction="0" Quantity="1" PositionX="101" PositionY="157"/> <!-- "Hell Maine" -->
+		<Config Class="305" Range="5" Element="0" Direction="0" Quantity="1" PositionX="170" PositionY="157"/> <!-- "Blue Golem" -->
+		<Config Class="305" Range="5" Element="0" Direction="0" Quantity="1" PositionX="179" PositionY="171"/> <!-- "Blue Golem" -->
+		<Config Class="305" Range="5" Element="0" Direction="0" Quantity="1" PositionX="166" PositionY="122"/> <!-- "Blue Golem" -->
+		<Config Class="305" Range="5" Element="0" Direction="0" Quantity="1" PositionX="154" PositionY="110"/> <!-- "Blue Golem" -->
+		<Config Class="305" Range="5" Element="0" Direction="0" Quantity="1" PositionX="133" PositionY="129"/> <!-- "Blue Golem" -->
+		<Config Class="305" Range="5" Element="0" Direction="0" Quantity="1" PositionX="116" PositionY="152"/> <!-- "Blue Golem" -->
+		<Config Class="305" Range="5" Element="0" Direction="0" Quantity="1" PositionX="103" PositionY="171"/> <!-- "Blue Golem" -->
+		<Config Class="305" Range="5" Element="0" Direction="0" Quantity="1" PositionX="95" PositionY="140"/> <!-- "Blue Golem" -->
+		<Config Class="308" Range="5" Element="0" Direction="0" Quantity="1" PositionX="141" PositionY="23"/> <!-- "Death Tree" -->
+		<Config Class="308" Range="5" Element="0" Direction="0" Quantity="1" PositionX="141" PositionY="21"/> <!-- "Death Tree" -->
+		<Config Class="308" Range="5" Element="0" Direction="0" Quantity="1" PositionX="144" PositionY="20"/> <!-- "Death Tree" -->
+		<Config Class="308" Range="5" Element="0" Direction="0" Quantity="1" PositionX="144" PositionY="24"/> <!-- "Death Tree" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="165" PositionY="17"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="167" PositionY="17"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="166" PositionY="16"/> <!-- "Forest Orc" -->
+		<Config Class="307" Range="5" Element="0" Direction="0" Quantity="1" PositionX="167" PositionY="16"/> <!-- "Forest Orc" -->
+		<Config Class="306" Range="5" Element="0" Direction="0" Quantity="1" PositionX="214" PositionY="61"/> <!-- "Death Rider" -->
+		<Config Class="306" Range="5" Element="0" Direction="0" Quantity="1" PositionX="216" PositionY="62"/> <!-- "Death Rider" -->
+		<Config Class="306" Range="5" Element="0" Direction="0" Quantity="1" PositionX="216" PositionY="61"/> <!-- "Death Rider" -->
+		<Config Class="305" Range="5" Element="0" Direction="0" Quantity="1" PositionX="231" PositionY="110"/> <!-- "Blue Golem" -->
+		<Config Class="305" Range="5" Element="0" Direction="0" Quantity="1" PositionX="232" PositionY="112"/> <!-- "Blue Golem" -->
+		<Config Class="305" Range="5" Element="0" Direction="0" Quantity="1" PositionX="221" PositionY="117"/> <!-- "Blue Golem" -->
+		<Config Class="305" Range="5" Element="0" Direction="0" Quantity="1" PositionX="233" PositionY="125"/> <!-- "Blue Golem" -->
+		<Config Class="305" Range="5" Element="0" Direction="0" Quantity="1" PositionX="238" PositionY="136"/> <!-- "Blue Golem" -->
+		<Config Class="305" Range="5" Element="0" Direction="0" Quantity="1" PositionX="211" PositionY="137"/> <!-- "Blue Golem" -->
+		<Config Class="305" Range="5" Element="0" Direction="0" Quantity="1" PositionX="223" PositionY="147"/> <!-- "Blue Golem" -->
+		<Config Class="305" Range="5" Element="0" Direction="0" Quantity="1" PositionX="220" PositionY="161"/> <!-- "Blue Golem" -->
+		<Config Class="305" Range="5" Element="0" Direction="0" Quantity="1" PositionX="232" PositionY="147"/> <!-- "Blue Golem" -->
+		<Config Class="305" Range="5" Element="0" Direction="0" Quantity="1" PositionX="227" PositionY="134"/> <!-- "Blue Golem" -->
+		<Config Class="305" Range="5" Element="0" Direction="0" Quantity="1" PositionX="229" PositionY="131"/> <!-- "Blue Golem" -->
+		<Config Class="305" Range="5" Element="0" Direction="0" Quantity="1" PositionX="229" PositionY="135"/> <!-- "Blue Golem" -->
+	</MONSTER>
+	<EVENT/>
+</MonsterSetBase>

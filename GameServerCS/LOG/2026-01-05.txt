@@ -1,0 +1,1645 @@
+08:31:39 [OK] Connected to DataServer successfully
+08:31:39 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:0][MissionInx0:2]
+08:31:39 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:1][MissionInx0:0]
+08:31:39 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:1][MissionInx1:4]
+08:31:39 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:2][MissionInx0:3]
+08:31:39 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:3][MissionInx0:2]
+08:31:39 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:3][MissionInx1:4]
+08:31:39 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:4][MissionInx0:0]
+08:31:39 [DGMonsterSoulConverterWeeklyMissionInfoRecv][Expire Mission Info] 2026-01-08 AM09:30
+08:31:39 [DGImperialGuardianRenewalWeeklyInfoRecv][UpdateType:3] MainAttribute:2
+08:31:39 [BattlePass][BattlePassCurrectID][uType:0] [BattlePassID:1][StartDate:2026-01-01 AM12:00][EndDate:2026-01-30 PM11:59]
+08:31:40 [ServerInfo] CashShop loaded successfully
+08:31:40 [ServerInfo] ChaosMix loaded successfully
+08:31:40 [ExpPenalty] ExperiencieModule loaded
+08:31:40 [ServerInfo] Character loaded successfully
+08:31:40 [ServerInfo] Command loaded successfully
+08:31:40 [AntiDDoS] Status: 1
+08:31:40 [Language] Load English.xml language definition
+08:31:40 SYSTEM SCRIPTS WELCOME - OK - By RafaelxD
+08:31:40 [WerewolfWarp] Loaded successfully.
+08:31:40 [ServerInfo] Common loaded successfully
+08:31:40 [ Crywolf ] State (0) -> NONE
+08:31:40 [ Crywolf ] SetState - StateInfo : Occupation/0, State/0
+08:31:40 [ServerInfo] Event loaded successfully
+08:31:40 [ItemBagManager] warning, it exists in the EventItemBag folder but not in the EventItemBagManager.txt [Itembag index:434]
+08:31:40 [ItemBagManager] warning, it exists in the EventItemBag folder but not in the EventItemBagManager.txt [Itembag index:435]
+08:31:40 [ItemBagManager] warning, it exists in the EventItemBag folder but not in the EventItemBagManager.txt [Itembag index:436]
+08:31:40 [ItemBagManager] warning, it exists in the EventItemBag folder but not in the EventItemBagManager.txt [Itembag index:437]
+08:31:40 [ItemBagManager] warning, it exists in the EventItemBag folder but not in the EventItemBagManager.txt [Itembag index:438]
+08:31:41 [ServerInfo] EventItemBag loaded successfully
+08:31:41 [ServerInfo] Hack loaded successfully
+08:31:47 [ServerInfo] Item loaded successfully
+08:31:50 [ServerInfo] Monster loaded successfully
+08:31:51 [ServerInfo] Custom loaded successfully
+08:31:51 [ServerInfo] Move loaded successfully
+08:31:51 [ServerInfo] Quest loaded successfully
+08:31:52 [ServerInfo] Shop loaded successfully
+08:31:53 [ServerInfo] Skill loaded successfully
+08:31:53 [ServerInfo] Util loaded successfully
+08:31:53 [Blood Castle] (1) Sync Start Time. [88] min remain
+08:31:53 [Blood Castle] (1) SetState EMPTY
+08:31:53 [Blood Castle] (2) Sync Start Time. [88] min remain
+08:31:53 [Blood Castle] (2) SetState EMPTY
+08:31:53 [Blood Castle] (3) Sync Start Time. [88] min remain
+08:31:53 [Blood Castle] (3) SetState EMPTY
+08:31:53 [Blood Castle] (4) Sync Start Time. [88] min remain
+08:31:53 [Blood Castle] (4) SetState EMPTY
+08:31:53 [Blood Castle] (5) Sync Start Time. [88] min remain
+08:31:53 [Blood Castle] (5) SetState EMPTY
+08:31:53 [Blood Castle] (6) Sync Start Time. [88] min remain
+08:31:53 [Blood Castle] (6) SetState EMPTY
+08:31:53 [Blood Castle] (7) Sync Start Time. [88] min remain
+08:31:53 [Blood Castle] (7) SetState EMPTY
+08:31:53 [Blood Castle] (8) Sync Start Time. [88] min remain
+08:31:53 [Blood Castle] (8) SetState EMPTY
+08:31:53 [Castle Deep] Sync Start Time. [208] min remain
+08:31:53 [Castle Deep] SetState EMPTY
+08:31:53 [Chaos Castle] (1) Sync Start Time. [28] min remain
+08:31:53 [Chaos Castle] (1) SetState EMPTY
+08:31:53 [Chaos Castle] (2) Sync Start Time. [28] min remain
+08:31:53 [Chaos Castle] (2) SetState EMPTY
+08:31:53 [Chaos Castle] (3) Sync Start Time. [28] min remain
+08:31:53 [Chaos Castle] (3) SetState EMPTY
+08:31:53 [Chaos Castle] (4) Sync Start Time. [28] min remain
+08:31:53 [Chaos Castle] (4) SetState EMPTY
+08:31:53 [Chaos Castle] (5) Sync Start Time. [28] min remain
+08:31:53 [Chaos Castle] (5) SetState EMPTY
+08:31:53 [Chaos Castle] (6) Sync Start Time. [28] min remain
+08:31:53 [Chaos Castle] (6) SetState EMPTY
+08:31:53 [Chaos Castle] (7) Sync Start Time. [28] min remain
+08:31:53 [Chaos Castle] (7) SetState EMPTY
+08:31:53 [Chaos Castle Survival] Sync Start Time. [28] min remain
+08:31:53 [Chaos Castle Survival][GDChaosCastleSurvivalRenewallRanking] [BattleType:0]
+08:31:53 [Chaos Castle Survival][GDChaosCastleSurvivalRankingInfoReq] RankingType is Invalid 
+08:31:53 [Chaos Castle Survival] SetState EMPTY
+08:31:53 [Devil Square] (1) Sync Start Time. [238] min remain
+08:31:53 [Devil Square] (1) SetState EMPTY
+08:31:53 [Devil Square] (2) Sync Start Time. [238] min remain
+08:31:53 [Devil Square] (2) SetState EMPTY
+08:31:53 [Devil Square] (3) Sync Start Time. [238] min remain
+08:31:53 [Devil Square] (3) SetState EMPTY
+08:31:53 [Devil Square] (4) Sync Start Time. [238] min remain
+08:31:53 [Devil Square] (4) SetState EMPTY
+08:31:53 [Devil Square] (5) Sync Start Time. [238] min remain
+08:31:53 [Devil Square] (5) SetState EMPTY
+08:31:53 [Devil Square] (6) Sync Start Time. [238] min remain
+08:31:53 [Devil Square] (6) SetState EMPTY
+08:31:53 [Devil Square] (7) Sync Start Time. [238] min remain
+08:31:53 [Devil Square] (7) SetState EMPTY
+08:31:53 [ ITR ] [IllusionTemple_EventInit] Illusion Temple Renewal match event initialization
+08:31:53 [ITR] TempleNumber Reset :[0]
+08:31:53 [ ITR ] (0) Sync Open Time. [929]min remain
+08:31:53 [ITR] TempleNumber Reset :[1]
+08:31:53 [ ITR ] (1) Sync Open Time. [929]min remain
+08:31:53 [ITR] TempleNumber Reset :[2]
+08:31:53 [ ITR ] (2) Sync Open Time. [929]min remain
+08:31:53 [ITR] TempleNumber Reset :[3]
+08:31:53 [ ITR ] (3) Sync Open Time. [929]min remain
+08:31:53 [ITR] TempleNumber Reset :[4]
+08:31:53 [ ITR ] (4) Sync Open Time. [929]min remain
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:658, Map:45, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:659, Map:45, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:660, Map:45, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:661, Map:45, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:662, Map:45, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:663, Map:45, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:664, Map:45, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:665, Map:45, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:666, Map:45, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:667, Map:45, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:668, Map:45, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:658, Map:46, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:659, Map:46, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:660, Map:46, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:661, Map:46, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:662, Map:46, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:663, Map:46, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:664, Map:46, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:665, Map:46, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:666, Map:46, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:667, Map:46, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:668, Map:46, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:658, Map:47, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:659, Map:47, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:660, Map:47, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:661, Map:47, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:662, Map:47, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:663, Map:47, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:664, Map:47, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:665, Map:47, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:666, Map:47, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:667, Map:47, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:668, Map:47, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:658, Map:48, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:659, Map:48, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:660, Map:48, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:661, Map:48, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:662, Map:48, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:663, Map:48, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:664, Map:48, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:665, Map:48, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:666, Map:48, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:667, Map:48, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:668, Map:48, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:658, Map:49, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:659, Map:49, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:660, Map:49, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:661, Map:49, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:662, Map:49, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:663, Map:49, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:664, Map:49, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:665, Map:49, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:666, Map:49, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:667, Map:49, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+08:31:53 [ ITR ][AddITRNpcInfo] NpcID:668, Map:49, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+08:31:53 [ ITL ] [IllusionTempleLeague_EventInit] event reset
+08:31:53 [ ITL ][schedule][13 hours][33 minutes] type:[1]
+08:31:53 [ ITL ][schedule][13 hours][0 minutes] type:[1]
+08:31:53 [ ITL ][schedule][14 hours][0 minutes] type:[1]
+08:31:53 [ ITL ][schedule][15 hours][0 minutes] type:[1]
+08:31:53 [ ITL ][schedule][16 hours][0 minutes] type:[1]
+08:31:53 [ ITL ][schedule][17 hours][0 minutes] type:[1]
+08:31:53 [ ITL ][schedule][18 hours][0 minutes] type:[1]
+08:31:53 [ ITL ][schedule][19 hours][0 minutes] type:[1]
+08:31:53 [ ITL ][schedule][20 hours][0 minutes] type:[1]
+08:31:53 [ ITL ][schedule][21 hours][0 minutes] type:[1]
+08:31:53 [ ITL ][schedule][22 hours][0 minutes] type:[1]
+08:31:53 [ITL] TempleNumber Reset :[0]
+08:31:53 [ ITL ] TYPE:1 , (0) ITL Sync Open Time. [302]min remain, m_nRemainTimeMSec:[-1]
+08:31:53 [ITL] TempleNumber Reset :[1]
+08:31:53 [ ITL ] TYPE:1 , (1) ITL Sync Open Time. [302]min remain, m_nRemainTimeMSec:[-1]
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:658, Map:98, Dis:0, X:169, Y:84, Dir:2 ,byMapTagNpcIdentNo:0
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:659, Map:98, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:660, Map:98, Dis:0, X:151, Y:118, Dir:0 ,byMapTagNpcIdentNo:2
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:661, Map:98, Dis:0, X:151, Y:87, Dir:0 ,byMapTagNpcIdentNo:3
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:662, Map:98, Dis:0, X:166, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:663, Map:98, Dis:0, X:173, Y:66, Dir:0 ,byMapTagNpcIdentNo:5
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:664, Map:98, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:665, Map:98, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:666, Map:98, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:667, Map:98, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:668, Map:98, Dis:0, X:207, Y:47, Dir:0 ,byMapTagNpcIdentNo:10
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:658, Map:99, Dis:0, X:169, Y:84, Dir:2 ,byMapTagNpcIdentNo:0
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:659, Map:99, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:660, Map:99, Dis:0, X:151, Y:118, Dir:0 ,byMapTagNpcIdentNo:2
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:661, Map:99, Dis:0, X:151, Y:87, Dir:0 ,byMapTagNpcIdentNo:3
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:662, Map:99, Dis:0, X:166, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:663, Map:99, Dis:0, X:173, Y:66, Dir:0 ,byMapTagNpcIdentNo:5
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:664, Map:99, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:665, Map:99, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:666, Map:99, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:667, Map:99, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+08:31:53 [ ITL ][AddITLNpcInfo] NpcID:668, Map:99, Dis:0, X:207, Y:47, Dir:0 ,byMapTagNpcIdentNo:10
+08:31:53 [AcheronGuardian] Sync Start Time. [208] min remain
+08:31:53 [ RAKLION ] State(0) -> END
+08:31:53 [ RAKLION ] [ BossEggDelete ] : BossEgg(0 ea)
+08:31:53 [ RAKLION ] [ DeleteSummonMonster ] Delete All SummonMonster
+08:31:53 [ RAKLION ][ BossEggRegen ][Error] : BossEgg(0/15 ea) unsyncronised eggs auto fix for summon
+08:31:53 [ RAKLION ] [ BossEggRegen ] : BossEgg(15 ea)
+08:31:53 [Bot Hide][0] (BotHideDW) Sync Start Time. [208] min remain
+08:31:53 [Bot Hide][0] (BotHideDW) SetState EMPTY
+08:31:53 [Bot Hide][1] (BotHideBK) Sync Start Time. [268] min remain
+08:31:53 [Bot Hide][1] (BotHideBK) SetState EMPTY
+08:31:53 [Bot Hide][2] (BotHideFE) Sync Start Time. [328] min remain
+08:31:53 [Bot Hide][2] (BotHideFE) SetState EMPTY
+08:31:53 [Bot Hide][3] (BotHideMG) Sync Start Time. [388] min remain
+08:31:53 [Bot Hide][3] (BotHideMG) SetState EMPTY
+08:31:53 [Bot Hide][4] (BotHideDL) Sync Start Time. [448] min remain
+08:31:53 [Bot Hide][4] (BotHideDL) SetState EMPTY
+08:31:53 [Bot Hide][5] (BotHideSU) Sync Start Time. [508] min remain
+08:31:53 [Bot Hide][5] (BotHideSU) SetState EMPTY
+08:31:53 [Bot Hide][6] (BotHideRF) Sync Start Time. [568] min remain
+08:31:53 [Bot Hide][6] (BotHideRF) SetState EMPTY
+08:31:53 [Bot Hide][7] (BotHideGL) Sync Start Time. [628] min remain
+08:31:53 [Bot Hide][7] (BotHideGL) SetState EMPTY
+08:31:53 [Bot Hide][8] (BotHideRW) Sync Start Time. [688] min remain
+08:31:53 [Bot Hide][8] (BotHideRW) SetState EMPTY
+08:31:53 [Bot Hide][9] (BotHideSL) Sync Start Time. [748] min remain
+08:31:53 [Bot Hide][9] (BotHideSL) SetState EMPTY
+08:31:53 [Bot Hide][10] (BotHideGC) Sync Start Time. [808] min remain
+08:31:53 [Bot Hide][10] (BotHideGC) SetState EMPTY
+08:31:53 [Bot Hide][11] (BotHideKM) Sync Start Time. [868] min remain
+08:31:53 [Bot Hide][11] (BotHideKM) SetState EMPTY
+08:31:53 [Bot Hide][12] (BotHideLM) Sync Start Time. [928] min remain
+08:31:53 [Bot Hide][12] (BotHideLM) SetState EMPTY
+08:31:53 [Bot Hide][13] (BotHideIK) Sync Start Time. [988] min remain
+08:31:53 [Bot Hide][13] (BotHideIK) SetState EMPTY
+08:31:53 [DSF][DSFEventInit] Event initialization
+08:31:53 [ArcaBattle] ArcaBattle Proc State [0]
+08:31:53 [Doppelganger] State NONE [ROOM_INDEX]:0
+08:31:53 [Doppelganger] State NONE [ROOM_INDEX]:1
+08:31:53 [Doppelganger] State NONE [ROOM_INDEX]:2
+08:31:53 [Doppelganger] State NONE [ROOM_INDEX]:3
+08:31:53 [Doppelganger] State NONE [ROOM_INDEX]:4
+08:31:53 [Doppelganger] State NONE [ROOM_INDEX]:5
+08:31:53 [Doppelganger] State NONE [ROOM_INDEX]:6
+08:31:53 [DSN][DSNEventInit] Event initialization
+08:31:53 [Boss Battle Event] Sync Start Time. [933] min remain
+08:31:53 [Boss Battle Event] SetState EMPTY
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:90 - Type:2 - MonsterClass:294 - Map:31 - Dis:30 - X:14 - Y:44 - Dir :2 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:15 - Type:2 - MonsterClass:412 - Map:34 - Dis:3 - X:211 - Y:46 - Dir :4 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:17 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:62 - Y:37 - Dir :5 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:18 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:68 - Y:22 - Dir :7 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:19 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:70 - Y:36 - Dir :3 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:20 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:73 - Y:18 - Dir :3 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:21 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:76 - Y:32 - Dir :4 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:22 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:78 - Y:52 - Dir :4 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:23 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:80 - Y:44 - Dir :5 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:24 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:86 - Y:11 - Dir :0 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:29 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:148 - Y:60 - Dir :1 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:41 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:197 - Y:63 - Dir :2 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:46 - Type:2 - MonsterClass:311 - Map:34 - Dis:30 - X:23 - Y:98 - Dir :2 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:54 - Type:2 - MonsterClass:311 - Map:34 - Dis:30 - X:102 - Y:74 - Dir :1 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:62 - Type:2 - MonsterClass:311 - Map:34 - Dis:30 - X:155 - Y:75 - Dir :2 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:66 - Type:2 - MonsterClass:311 - Map:34 - Dis:30 - X:170 - Y:99 - Dir :3 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:68 - Type:2 - MonsterClass:311 - Map:34 - Dis:30 - X:177 - Y:79 - Dir :0 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:76 - Type:2 - MonsterClass:312 - Map:34 - Dis:30 - X:22 - Y:85 - Dir :1 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:80 - Type:2 - MonsterClass:312 - Map:34 - Dis:30 - X:69 - Y:113 - Dir :2 - TX:0 - TY:0 - Element:0
+08:31:53 [AcheronGuardian] Acheron Event Play [1]
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:87 - Type:2 - MonsterClass:312 - Map:34 - Dis:30 - X:121 - Y:118 - Dir :2 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:93 - Type:2 - MonsterClass:312 - Map:34 - Dis:30 - X:154 - Y:81 - Dir :5 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:95 - Type:2 - MonsterClass:312 - Map:34 - Dis:30 - X:175 - Y:90 - Dir :7 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:97 - Type:2 - MonsterClass:312 - Map:34 - Dis:30 - X:199 - Y:87 - Dir :4 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:106 - Type:2 - MonsterClass:313 - Map:34 - Dis:30 - X:74 - Y:111 - Dir :7 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:112 - Type:2 - MonsterClass:313 - Map:34 - Dis:30 - X:125 - Y:133 - Dir :1 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:113 - Type:2 - MonsterClass:313 - Map:34 - Dis:30 - X:123 - Y:146 - Dir :2 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:119 - Type:2 - MonsterClass:313 - Map:34 - Dis:30 - X:206 - Y:132 - Dir :7 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:127 - Type:2 - MonsterClass:314 - Map:34 - Dis:30 - X:16 - Y:153 - Dir :1 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:128 - Type:2 - MonsterClass:314 - Map:34 - Dis:30 - X:30 - Y:154 - Dir :7 - TX:0 - TY:0 - Element:0
+08:31:53 [ArcaBattle] ArcaBattle Proc State [1]
+08:31:53 [AcheronGuardian] Acheron Event Play [1]
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:137 - Type:2 - MonsterClass:315 - Map:34 - Dis:30 - X:33 - Y:170 - Dir :1 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:138 - Type:2 - MonsterClass:315 - Map:34 - Dis:30 - X:50 - Y:194 - Dir :2 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:145 - Type:2 - MonsterClass:315 - Map:34 - Dis:30 - X:92 - Y:218 - Dir :7 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:152 - Type:2 - MonsterClass:315 - Map:34 - Dis:30 - X:143 - Y:211 - Dir :4 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:154 - Type:2 - MonsterClass:315 - Map:34 - Dis:30 - X:160 - Y:206 - Dir :2 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:156 - Type:2 - MonsterClass:315 - Map:34 - Dis:30 - X:178 - Y:195 - Dir :2 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:158 - Type:2 - MonsterClass:315 - Map:34 - Dis:30 - X:222 - Y:192 - Dir :4 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:159 - Type:2 - MonsterClass:316 - Map:34 - Dis:30 - X:48 - Y:185 - Dir :0 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:160 - Type:2 - MonsterClass:316 - Map:34 - Dis:30 - X:85 - Y:201 - Dir :3 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:161 - Type:2 - MonsterClass:316 - Map:34 - Dis:30 - X:107 - Y:196 - Dir :6 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:165 - Type:2 - MonsterClass:316 - Map:34 - Dis:30 - X:170 - Y:186 - Dir :7 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:166 - Type:2 - MonsterClass:316 - Map:34 - Dis:30 - X:214 - Y:190 - Dir :2 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:167 - Type:2 - MonsterClass:316 - Map:34 - Dis:30 - X:227 - Y:177 - Dir :6 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:168 - Type:2 - MonsterClass:317 - Map:34 - Dis:30 - X:11 - Y:163 - Dir :2 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:169 - Type:2 - MonsterClass:317 - Map:34 - Dis:30 - X:22 - Y:163 - Dir :0 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:175 - Type:2 - MonsterClass:317 - Map:34 - Dis:30 - X:118 - Y:172 - Dir :7 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:177 - Type:2 - MonsterClass:317 - Map:34 - Dis:30 - X:143 - Y:171 - Dir :4 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:178 - Type:2 - MonsterClass:317 - Map:34 - Dis:30 - X:146 - Y:165 - Dir :5 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:182 - Type:2 - MonsterClass:316 - Map:34 - Dis:30 - X:54 - Y:218 - Dir :6 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:185 - Type:2 - MonsterClass:316 - Map:34 - Dis:30 - X:103 - Y:218 - Dir :7 - TX:0 - TY:0 - Element:0
+08:31:53 [gObjSetPosMonster][GetPosition] Location Error number:188 - Type:2 - MonsterClass:317 - Map:34 - Dis:30 - X:115 - Y:221 - Dir :2 - TX:0 - TY:0 - Element:0
+08:31:54 Updating League match guild rankings.
+08:31:54 [CastleSiege] CCastleSiege::DataRequest() - REQUEST DATA FIRST
+08:31:54 m_iAB_REMAIN_MSEC 133
+08:31:54 [ArcaBattle] Sync Start Time. [133] min remain (START HOUR:10, MIN:45)
+08:31:54 [Chaos Castle Survival] SetState BLANK
+08:31:55 ITL Guild Ranking Information Received 0
+08:31:55 [ Crywolf ][ ApplyDBInfo] OccupationState : 0
+08:31:55 [CastleSiege] CCastleSiege::LoadData() - Siege Schedule Start Date (2025-12-31)
+08:31:55 [CastleSiege] CCastleSiege::LoadData() - Siege Schedule Date (7-0-0)
+08:31:55 [CastleSiege] CCastleSiege::LoadData() - Siege Schedule End Date (2026-1-7(0:0:0))
+08:31:55 [CastleSiege] CCastleSiege::Init() - START
+08:31:55 SET SetState_READYSIEGE()
+08:31:55 [ArcaBattle] ArcaBattle Proc State [1]
+08:31:55 [ArcaBattle] ArcaBattle Proc State [2]
+08:31:55 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:2) 
+08:31:55 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:3) 
+08:31:55 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:4) 
+08:31:55 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:2) 
+08:31:55 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:3) 
+08:31:55 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:4) 
+08:31:55 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:2) 
+08:31:55 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:3) 
+08:31:55 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:4) 
+08:31:55 [ CRYWOLF ] SYNC Occupation: 0, State: 0
+08:31:57 [FreeChannelSwitch] [Add Server] [ServerCode:20][cur:0/max:100]
+15:51:22 [OK] Connected to DataServer successfully
+15:51:22 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:0][MissionInx0:2]
+15:51:22 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:1][MissionInx0:0]
+15:51:22 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:1][MissionInx1:4]
+15:51:22 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:2][MissionInx0:3]
+15:51:22 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:3][MissionInx0:2]
+15:51:22 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:3][MissionInx1:4]
+15:51:22 [DGMonsterSoulConverterWeeklyMissionInfoRecv] MissionInfo [Level:4][MissionInx0:0]
+15:51:22 [DGMonsterSoulConverterWeeklyMissionInfoRecv][Expire Mission Info] 2026-01-08 AM09:30
+15:51:22 [DGImperialGuardianRenewalWeeklyInfoRecv][UpdateType:3] MainAttribute:2
+15:51:22 [BattlePass][BattlePassCurrectID][uType:0] [BattlePassID:1][StartDate:2026-01-01 AM12:00][EndDate:2026-01-30 PM11:59]
+15:51:22 [ServerInfo] CashShop loaded successfully
+15:51:22 [ServerInfo] ChaosMix loaded successfully
+15:51:22 [ExpPenalty] ExperiencieModule loaded
+15:51:22 [ServerInfo] Character loaded successfully
+15:51:22 [ServerInfo] Command loaded successfully
+15:51:22 [AntiDDoS] Status: 1
+15:51:22 [Language] Load English.xml language definition
+15:51:22 SYSTEM SCRIPTS WELCOME - OK - By RafaelxD
+15:51:22 [WerewolfWarp] Loaded successfully.
+15:51:22 [ServerInfo] Common loaded successfully
+15:51:22 [ Crywolf ] State (0) -> NONE
+15:51:22 [ Crywolf ] SetState - StateInfo : Occupation/0, State/0
+15:51:23 [ServerInfo] Event loaded successfully
+15:51:24 [ItemBagManager] warning, it exists in the EventItemBag folder but not in the EventItemBagManager.txt [Itembag index:434]
+15:51:24 [ItemBagManager] warning, it exists in the EventItemBag folder but not in the EventItemBagManager.txt [Itembag index:435]
+15:51:24 [ItemBagManager] warning, it exists in the EventItemBag folder but not in the EventItemBagManager.txt [Itembag index:436]
+15:51:24 [ItemBagManager] warning, it exists in the EventItemBag folder but not in the EventItemBagManager.txt [Itembag index:437]
+15:51:24 [ItemBagManager] warning, it exists in the EventItemBag folder but not in the EventItemBagManager.txt [Itembag index:438]
+15:51:24 [ServerInfo] EventItemBag loaded successfully
+15:51:24 [ServerInfo] Hack loaded successfully
+15:51:29 [ServerInfo] Item loaded successfully
+15:51:32 [ServerInfo] Monster loaded successfully
+15:51:32 [ServerInfo] Custom loaded successfully
+15:51:33 [ServerInfo] Move loaded successfully
+15:51:33 [ServerInfo] Quest loaded successfully
+15:51:33 [ServerInfo] Shop loaded successfully
+15:51:34 [ServerInfo] Skill loaded successfully
+15:51:35 [ServerInfo] Util loaded successfully
+15:51:35 [Blood Castle] (1) Sync Start Time. [8] min remain
+15:51:35 [Blood Castle] (1) SetState EMPTY
+15:51:35 [Blood Castle] (2) Sync Start Time. [8] min remain
+15:51:35 [Blood Castle] (2) SetState EMPTY
+15:51:35 [Blood Castle] (3) Sync Start Time. [8] min remain
+15:51:35 [Blood Castle] (3) SetState EMPTY
+15:51:35 [Blood Castle] (4) Sync Start Time. [8] min remain
+15:51:35 [Blood Castle] (4) SetState EMPTY
+15:51:35 [Blood Castle] (5) Sync Start Time. [8] min remain
+15:51:35 [Blood Castle] (5) SetState EMPTY
+15:51:35 [Blood Castle] (6) Sync Start Time. [8] min remain
+15:51:35 [Blood Castle] (6) SetState EMPTY
+15:51:35 [Blood Castle] (7) Sync Start Time. [8] min remain
+15:51:35 [Blood Castle] (7) SetState EMPTY
+15:51:35 [Blood Castle] (8) Sync Start Time. [8] min remain
+15:51:35 [Blood Castle] (8) SetState EMPTY
+15:51:35 [Castle Deep] Sync Start Time. [248] min remain
+15:51:35 [Castle Deep] SetState EMPTY
+15:51:35 [Chaos Castle] (1) Sync Start Time. [58] min remain
+15:51:35 [Chaos Castle] (1) SetState EMPTY
+15:51:35 [Chaos Castle] (2) Sync Start Time. [58] min remain
+15:51:35 [Chaos Castle] (2) SetState EMPTY
+15:51:35 [Chaos Castle] (3) Sync Start Time. [58] min remain
+15:51:35 [Chaos Castle] (3) SetState EMPTY
+15:51:35 [Chaos Castle] (4) Sync Start Time. [58] min remain
+15:51:35 [Chaos Castle] (4) SetState EMPTY
+15:51:35 [Chaos Castle] (5) Sync Start Time. [58] min remain
+15:51:35 [Chaos Castle] (5) SetState EMPTY
+15:51:35 [Chaos Castle] (6) Sync Start Time. [58] min remain
+15:51:35 [Chaos Castle] (6) SetState EMPTY
+15:51:35 [Chaos Castle] (7) Sync Start Time. [58] min remain
+15:51:35 [Chaos Castle] (7) SetState EMPTY
+15:51:35 [Chaos Castle Survival] Sync Start Time. [68] min remain
+15:51:35 [Chaos Castle Survival][GDChaosCastleSurvivalRenewallRanking] [BattleType:0]
+15:51:35 [Chaos Castle Survival][GDChaosCastleSurvivalRankingInfoReq] RankingType is Invalid 
+15:51:35 [Chaos Castle Survival] SetState EMPTY
+15:51:35 [Devil Square] (1) Sync Start Time. [38] min remain
+15:51:35 [Devil Square] (1) SetState EMPTY
+15:51:35 [Devil Square] (2) Sync Start Time. [38] min remain
+15:51:35 [Devil Square] (2) SetState EMPTY
+15:51:35 [Devil Square] (3) Sync Start Time. [38] min remain
+15:51:35 [Devil Square] (3) SetState EMPTY
+15:51:35 [Devil Square] (4) Sync Start Time. [38] min remain
+15:51:35 [Devil Square] (4) SetState EMPTY
+15:51:35 [Devil Square] (5) Sync Start Time. [38] min remain
+15:51:35 [Devil Square] (5) SetState EMPTY
+15:51:35 [Devil Square] (6) Sync Start Time. [38] min remain
+15:51:35 [Devil Square] (6) SetState EMPTY
+15:51:35 [Devil Square] (7) Sync Start Time. [38] min remain
+15:51:35 [Devil Square] (7) SetState EMPTY
+15:51:35 [ ITR ] [IllusionTemple_EventInit] Illusion Temple Renewal match event initialization
+15:51:35 [ITR] TempleNumber Reset :[0]
+15:51:35 [ ITR ] (0) Sync Open Time. [489]min remain
+15:51:35 [ITR] TempleNumber Reset :[1]
+15:51:35 [ ITR ] (1) Sync Open Time. [489]min remain
+15:51:35 [ITR] TempleNumber Reset :[2]
+15:51:35 [ ITR ] (2) Sync Open Time. [489]min remain
+15:51:35 [ITR] TempleNumber Reset :[3]
+15:51:35 [ ITR ] (3) Sync Open Time. [489]min remain
+15:51:35 [ITR] TempleNumber Reset :[4]
+15:51:35 [ ITR ] (4) Sync Open Time. [489]min remain
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:658, Map:45, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:659, Map:45, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:660, Map:45, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:661, Map:45, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:662, Map:45, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:663, Map:45, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:664, Map:45, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:665, Map:45, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:666, Map:45, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:667, Map:45, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:668, Map:45, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:658, Map:46, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:659, Map:46, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:660, Map:46, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:661, Map:46, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:662, Map:46, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:663, Map:46, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:664, Map:46, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:665, Map:46, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:666, Map:46, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:667, Map:46, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:668, Map:46, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:658, Map:47, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:659, Map:47, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:660, Map:47, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:661, Map:47, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:662, Map:47, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:663, Map:47, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:664, Map:47, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:665, Map:47, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:666, Map:47, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:667, Map:47, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:668, Map:47, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:658, Map:48, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:659, Map:48, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:660, Map:48, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:661, Map:48, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:662, Map:48, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:663, Map:48, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:664, Map:48, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:665, Map:48, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:666, Map:48, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:667, Map:48, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:668, Map:48, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:658, Map:49, Dis:0, X:169, Y:85, Dir:2 ,byMapTagNpcIdentNo:0
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:659, Map:49, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:660, Map:49, Dis:0, X:151, Y:119, Dir:0 ,byMapTagNpcIdentNo:2
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:661, Map:49, Dis:0, X:150, Y:88, Dir:0 ,byMapTagNpcIdentNo:3
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:662, Map:49, Dis:0, X:165, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:663, Map:49, Dis:0, X:173, Y:67, Dir:0 ,byMapTagNpcIdentNo:5
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:664, Map:49, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:665, Map:49, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:666, Map:49, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:667, Map:49, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+15:51:35 [ ITR ][AddITRNpcInfo] NpcID:668, Map:49, Dis:0, X:206, Y:48, Dir:0 ,byMapTagNpcIdentNo:10
+15:51:35 [ ITL ] [IllusionTempleLeague_EventInit] event reset
+15:51:35 [ ITL ][schedule][13 hours][33 minutes] type:[1]
+15:51:35 [ ITL ][schedule][13 hours][0 minutes] type:[1]
+15:51:35 [ ITL ][schedule][14 hours][0 minutes] type:[1]
+15:51:35 [ ITL ][schedule][15 hours][0 minutes] type:[1]
+15:51:35 [ ITL ][schedule][16 hours][0 minutes] type:[1]
+15:51:35 [ ITL ][schedule][17 hours][0 minutes] type:[1]
+15:51:35 [ ITL ][schedule][18 hours][0 minutes] type:[1]
+15:51:35 [ ITL ][schedule][19 hours][0 minutes] type:[1]
+15:51:35 [ ITL ][schedule][20 hours][0 minutes] type:[1]
+15:51:35 [ ITL ][schedule][21 hours][0 minutes] type:[1]
+15:51:35 [ ITL ][schedule][22 hours][0 minutes] type:[1]
+15:51:35 [ITL] TempleNumber Reset :[0]
+15:51:35 [ ITL ] TYPE:1 , (0) ITL Sync Open Time. [9]min remain, m_nRemainTimeMSec:[-1]
+15:51:35 [ITL] TempleNumber Reset :[1]
+15:51:35 [ ITL ] TYPE:1 , (1) ITL Sync Open Time. [9]min remain, m_nRemainTimeMSec:[-1]
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:658, Map:98, Dis:0, X:169, Y:84, Dir:2 ,byMapTagNpcIdentNo:0
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:659, Map:98, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:660, Map:98, Dis:0, X:151, Y:118, Dir:0 ,byMapTagNpcIdentNo:2
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:661, Map:98, Dis:0, X:151, Y:87, Dir:0 ,byMapTagNpcIdentNo:3
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:662, Map:98, Dis:0, X:166, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:663, Map:98, Dis:0, X:173, Y:66, Dir:0 ,byMapTagNpcIdentNo:5
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:664, Map:98, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:665, Map:98, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:666, Map:98, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:667, Map:98, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:668, Map:98, Dis:0, X:207, Y:47, Dir:0 ,byMapTagNpcIdentNo:10
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:658, Map:99, Dis:0, X:169, Y:84, Dir:2 ,byMapTagNpcIdentNo:0
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:659, Map:99, Dis:0, X:136, Y:101, Dir:0 ,byMapTagNpcIdentNo:1
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:660, Map:99, Dis:0, X:151, Y:118, Dir:0 ,byMapTagNpcIdentNo:2
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:661, Map:99, Dis:0, X:151, Y:87, Dir:0 ,byMapTagNpcIdentNo:3
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:662, Map:99, Dis:0, X:166, Y:102, Dir:0 ,byMapTagNpcIdentNo:4
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:663, Map:99, Dis:0, X:173, Y:66, Dir:0 ,byMapTagNpcIdentNo:5
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:664, Map:99, Dis:0, X:187, Y:81, Dir:0 ,byMapTagNpcIdentNo:6
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:665, Map:99, Dis:0, X:187, Y:51, Dir:0 ,byMapTagNpcIdentNo:7
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:666, Map:99, Dis:0, X:203, Y:67, Dir:0 ,byMapTagNpcIdentNo:8
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:667, Map:99, Dis:0, X:133, Y:121, Dir:0 ,byMapTagNpcIdentNo:9
+15:51:35 [ ITL ][AddITLNpcInfo] NpcID:668, Map:99, Dis:0, X:207, Y:47, Dir:0 ,byMapTagNpcIdentNo:10
+15:51:35 [AcheronGuardian] Sync Start Time. [434] min remain
+15:51:35 [ RAKLION ] State(0) -> END
+15:51:35 [ RAKLION ] [ BossEggDelete ] : BossEgg(0 ea)
+15:51:35 [ RAKLION ] [ DeleteSummonMonster ] Delete All SummonMonster
+15:51:35 [ RAKLION ][ BossEggRegen ][Error] : BossEgg(0/15 ea) unsyncronised eggs auto fix for summon
+15:51:35 [ RAKLION ] [ BossEggRegen ] : BossEgg(15 ea)
+15:51:35 [Bot Hide][0] (BotHideDW) Sync Start Time. [1208] min remain
+15:51:35 [Bot Hide][0] (BotHideDW) SetState EMPTY
+15:51:35 [Bot Hide][1] (BotHideBK) Sync Start Time. [1268] min remain
+15:51:35 [Bot Hide][1] (BotHideBK) SetState EMPTY
+15:51:35 [Bot Hide][2] (BotHideFE) Sync Start Time. [1328] min remain
+15:51:35 [Bot Hide][2] (BotHideFE) SetState EMPTY
+15:51:35 [Bot Hide][3] (BotHideMG) Sync Start Time. [1388] min remain
+15:51:35 [Bot Hide][3] (BotHideMG) SetState EMPTY
+15:51:35 [Bot Hide][4] (BotHideDL) Sync Start Time. [8] min remain
+15:51:35 [Bot Hide][4] (BotHideDL) SetState EMPTY
+15:51:35 [Bot Hide][5] (BotHideSU) Sync Start Time. [68] min remain
+15:51:35 [Bot Hide][5] (BotHideSU) SetState EMPTY
+15:51:35 [Bot Hide][6] (BotHideRF) Sync Start Time. [128] min remain
+15:51:35 [Bot Hide][6] (BotHideRF) SetState EMPTY
+15:51:35 [Bot Hide][7] (BotHideGL) Sync Start Time. [188] min remain
+15:51:35 [Bot Hide][7] (BotHideGL) SetState EMPTY
+15:51:35 [Bot Hide][8] (BotHideRW) Sync Start Time. [248] min remain
+15:51:35 [Bot Hide][8] (BotHideRW) SetState EMPTY
+15:51:35 [Bot Hide][9] (BotHideSL) Sync Start Time. [308] min remain
+15:51:35 [Bot Hide][9] (BotHideSL) SetState EMPTY
+15:51:35 [Bot Hide][10] (BotHideGC) Sync Start Time. [368] min remain
+15:51:35 [Bot Hide][10] (BotHideGC) SetState EMPTY
+15:51:35 [Bot Hide][11] (BotHideKM) Sync Start Time. [428] min remain
+15:51:35 [Bot Hide][11] (BotHideKM) SetState EMPTY
+15:51:35 [Bot Hide][12] (BotHideLM) Sync Start Time. [488] min remain
+15:51:35 [Bot Hide][12] (BotHideLM) SetState EMPTY
+15:51:35 [Bot Hide][13] (BotHideIK) Sync Start Time. [548] min remain
+15:51:35 [Bot Hide][13] (BotHideIK) SetState EMPTY
+15:51:35 [DSF][DSFEventInit] Event initialization
+15:51:35 [Doppelganger] State NONE [ROOM_INDEX]:0
+15:51:35 [Doppelganger] State NONE [ROOM_INDEX]:1
+15:51:35 [Doppelganger] State NONE [ROOM_INDEX]:2
+15:51:35 [Doppelganger] State NONE [ROOM_INDEX]:3
+15:51:35 [Doppelganger] State NONE [ROOM_INDEX]:4
+15:51:35 [Doppelganger] State NONE [ROOM_INDEX]:5
+15:51:35 [Doppelganger] State NONE [ROOM_INDEX]:6
+15:51:35 [DSN][DSNEventInit] Event initialization
+15:51:35 [Boss Battle Event] Sync Start Time. [493] min remain
+15:51:35 [Boss Battle Event] SetState EMPTY
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:90 - Type:2 - MonsterClass:294 - Map:31 - Dis:30 - X:17 - Y:46 - Dir :7 - TX:0 - TY:0 - Element:0
+15:51:35 [ArcaBattle] ArcaBattle Proc State [0]
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:15 - Type:2 - MonsterClass:412 - Map:34 - Dis:3 - X:211 - Y:44 - Dir :2 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:17 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:62 - Y:39 - Dir :3 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:18 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:67 - Y:21 - Dir :7 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:19 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:71 - Y:34 - Dir :7 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:20 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:74 - Y:19 - Dir :1 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:21 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:77 - Y:30 - Dir :1 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:23 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:82 - Y:40 - Dir :2 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:24 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:83 - Y:13 - Dir :6 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:29 - Type:2 - MonsterClass:310 - Map:34 - Dis:30 - X:150 - Y:60 - Dir :5 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:46 - Type:2 - MonsterClass:311 - Map:34 - Dis:30 - X:22 - Y:100 - Dir :3 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:54 - Type:2 - MonsterClass:311 - Map:34 - Dis:30 - X:103 - Y:70 - Dir :1 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:55 - Type:2 - MonsterClass:311 - Map:34 - Dis:30 - X:110 - Y:81 - Dir :2 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:61 - Type:2 - MonsterClass:311 - Map:34 - Dis:30 - X:153 - Y:67 - Dir :5 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:68 - Type:2 - MonsterClass:311 - Map:34 - Dis:30 - X:178 - Y:81 - Dir :4 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:76 - Type:2 - MonsterClass:312 - Map:34 - Dis:30 - X:18 - Y:91 - Dir :4 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:78 - Type:2 - MonsterClass:312 - Map:34 - Dis:30 - X:32 - Y:89 - Dir :5 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:80 - Type:2 - MonsterClass:312 - Map:34 - Dis:30 - X:67 - Y:116 - Dir :0 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:82 - Type:2 - MonsterClass:312 - Map:34 - Dis:30 - X:79 - Y:115 - Dir :5 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:85 - Type:2 - MonsterClass:312 - Map:34 - Dis:30 - X:100 - Y:85 - Dir :2 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:106 - Type:2 - MonsterClass:313 - Map:34 - Dis:30 - X:68 - Y:111 - Dir :7 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:109 - Type:2 - MonsterClass:313 - Map:34 - Dis:30 - X:80 - Y:130 - Dir :7 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:112 - Type:2 - MonsterClass:313 - Map:34 - Dis:30 - X:124 - Y:131 - Dir :2 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:117 - Type:2 - MonsterClass:313 - Map:34 - Dis:30 - X:162 - Y:142 - Dir :5 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:119 - Type:2 - MonsterClass:313 - Map:34 - Dis:30 - X:201 - Y:133 - Dir :4 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:120 - Type:2 - MonsterClass:313 - Map:34 - Dis:30 - X:203 - Y:133 - Dir :1 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:127 - Type:2 - MonsterClass:314 - Map:34 - Dis:30 - X:16 - Y:156 - Dir :1 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:128 - Type:2 - MonsterClass:314 - Map:34 - Dis:30 - X:29 - Y:156 - Dir :1 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:137 - Type:2 - MonsterClass:315 - Map:34 - Dis:30 - X:27 - Y:169 - Dir :7 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:146 - Type:2 - MonsterClass:315 - Map:34 - Dis:30 - X:97 - Y:185 - Dir :7 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:158 - Type:2 - MonsterClass:315 - Map:34 - Dis:30 - X:219 - Y:190 - Dir :6 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:160 - Type:2 - MonsterClass:316 - Map:34 - Dis:30 - X:81 - Y:201 - Dir :2 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:165 - Type:2 - MonsterClass:316 - Map:34 - Dis:30 - X:173 - Y:184 - Dir :6 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:167 - Type:2 - MonsterClass:316 - Map:34 - Dis:30 - X:227 - Y:178 - Dir :6 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:168 - Type:2 - MonsterClass:317 - Map:34 - Dis:30 - X:12 - Y:163 - Dir :0 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:169 - Type:2 - MonsterClass:317 - Map:34 - Dis:30 - X:23 - Y:163 - Dir :1 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:170 - Type:2 - MonsterClass:317 - Map:34 - Dis:30 - X:41 - Y:168 - Dir :1 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:177 - Type:2 - MonsterClass:317 - Map:34 - Dis:30 - X:147 - Y:173 - Dir :6 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:178 - Type:2 - MonsterClass:317 - Map:34 - Dis:30 - X:144 - Y:163 - Dir :5 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:181 - Type:2 - MonsterClass:317 - Map:34 - Dis:30 - X:232 - Y:166 - Dir :6 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:182 - Type:2 - MonsterClass:316 - Map:34 - Dis:30 - X:55 - Y:220 - Dir :2 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:185 - Type:2 - MonsterClass:316 - Map:34 - Dis:30 - X:99 - Y:214 - Dir :6 - TX:0 - TY:0 - Element:0
+15:51:35 [gObjSetPosMonster][GetPosition] Location Error number:188 - Type:2 - MonsterClass:317 - Map:34 - Dis:30 - X:116 - Y:224 - Dir :2 - TX:0 - TY:0 - Element:0
+15:51:35 [AcheronGuardian] Acheron Event Play [1]
+15:51:35 [ArcaBattle] ArcaBattle Proc State [1]
+15:51:35 [AcheronGuardian] Acheron Event Play [1]
+15:51:36 Updating League match guild rankings.
+15:51:36 [CastleSiege] CCastleSiege::DataRequest() - REQUEST DATA FIRST
+15:51:36 [Chaos Castle Survival] SetState BLANK
+15:51:36 ITL Guild Ranking Information Received 0
+15:51:36 [ Crywolf ][ ApplyDBInfo] OccupationState : 0
+15:51:36 [CastleSiege] CCastleSiege::LoadData() - Siege Schedule Start Date (2025-12-31)
+15:51:36 [CastleSiege] CCastleSiege::LoadData() - Siege Schedule Date (7-0-0)
+15:51:36 [CastleSiege] CCastleSiege::LoadData() - Siege Schedule End Date (2026-1-7(0:0:0))
+15:51:36 [CastleSiege] CCastleSiege::Init() - START
+15:51:36 SET SetState_READYSIEGE()
+15:51:36 [ArcaBattle] ArcaBattle Proc State [1]
+15:51:36 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:2) 
+15:51:36 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:3) 
+15:51:36 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:4) 
+15:51:36 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:2) 
+15:51:36 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:3) 
+15:51:36 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:4) 
+15:51:36 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:2) 
+15:51:36 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:3) 
+15:51:36 [DSF][Devil's Square Final] Bringing 0 advance parties (DSFType:4) 
+15:51:37 [ CRYWOLF ] SYNC Occupation: 0, State: 0
+15:51:38 [FreeChannelSwitch] [Add Server] [ServerCode:20][cur:0/max:100]
+15:55:00 [ITL] (0) TYPE:1  5 minutes left to enter.
+15:55:00 [ ITL ] Map:(0)TYPE:[1] Proc_ITLState_None m_bEntrance TRUE ,m_nRemainTimeMin:[5],m_nRemainTimeMSec:[299797]
+15:55:00 [ ITL ] Map:(1)TYPE:[1] Proc_ITLState_None m_bEntrance TRUE ,m_nRemainTimeMin:[5],m_nRemainTimeMSec:[299797]
+15:56:00 [ITL] (0) TYPE:1  4 minutes left to enter.
+15:56:36 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+15:56:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+15:56:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+15:56:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+15:56:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+15:56:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+15:56:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+15:56:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+15:56:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+15:56:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+15:56:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+15:56:36 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+15:56:36 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+15:57:00 [ITL] (0) TYPE:1  3 minutes left to enter.
+15:58:00 [ITL] (0) TYPE:1  2 minutes left to enter.
+15:59:00 [ITL] (0) TYPE:1  1 minutes left to enter.
+15:59:56 [ itl ] Map:0 Proc_ITLState_None II m_bEntrance = FALSE
+15:59:56 [ itl ] Map:1 Proc_ITLState_None II m_bEntrance = FALSE
+16:00:00 [Blood Castle] (1) SetState STAND
+16:00:00 [Blood Castle] (2) SetState STAND
+16:00:00 [Blood Castle] (3) SetState STAND
+16:00:00 [Blood Castle] (4) SetState STAND
+16:00:00 [Blood Castle] (5) SetState STAND
+16:00:00 [Blood Castle] (6) SetState STAND
+16:00:00 [Blood Castle] (7) SetState STAND
+16:00:00 [Blood Castle] (8) SetState STAND
+16:00:00 [Bot Hide][4] (BotHideDL) SetState STAND
+16:00:01 [Blood Castle] (1) Not enough users
+16:00:01 [Blood Castle] (1) Sync Start Time. [119] min remain
+16:00:01 [Blood Castle] (1) SetState EMPTY
+16:00:01 [Blood Castle] (2) Not enough users
+16:00:01 [Blood Castle] (2) Sync Start Time. [119] min remain
+16:00:01 [Blood Castle] (2) SetState EMPTY
+16:00:01 [Blood Castle] (3) Not enough users
+16:00:01 [Blood Castle] (3) Sync Start Time. [119] min remain
+16:00:01 [Blood Castle] (3) SetState EMPTY
+16:00:01 [Blood Castle] (4) Not enough users
+16:00:01 [Blood Castle] (4) Sync Start Time. [119] min remain
+16:00:01 [Blood Castle] (4) SetState EMPTY
+16:00:01 [Blood Castle] (5) Not enough users
+16:00:01 [Blood Castle] (5) Sync Start Time. [119] min remain
+16:00:01 [Blood Castle] (5) SetState EMPTY
+16:00:01 [Blood Castle] (6) Not enough users
+16:00:01 [Blood Castle] (6) Sync Start Time. [119] min remain
+16:00:01 [Blood Castle] (6) SetState EMPTY
+16:00:01 [Blood Castle] (7) Not enough users
+16:00:01 [Blood Castle] (7) Sync Start Time. [119] min remain
+16:00:01 [Blood Castle] (7) SetState EMPTY
+16:00:01 [Blood Castle] (8) Not enough users
+16:00:01 [Blood Castle] (8) Sync Start Time. [119] min remain
+16:00:01 [Blood Castle] (8) SetState EMPTY
+16:00:01 [ ITL ] (map:0), Proc_ITLState_None m_bEntrance = FALSE 
+16:00:01 [ ITL ] MAP : 0[CanStartITLBattle] FALSE nAlliedCount:0,nIllusionCount:0 
+16:00:01 [ ITL ] (0) Failed to Start ITL (UserCount: 0) (m_nRemainTimeMin:0)(m_nRemainTimeMSec:-687),AlliedCnt:[0],IllusionCnt:[0]
+16:00:01 [ ITL ][WarResult] Allied Team : 10 , IllusionTeam :0
+16:00:01 [ ITL ] (0) Remove All Object
+16:00:01 [ ITL ] Map:0 match ended.
+16:00:01 [ ITL ] (map:1), Proc_ITLState_None m_bEntrance = FALSE 
+16:00:01 [ ITL ] MAP : 1[CanStartITLBattle] FALSE nAlliedCount:0,nIllusionCount:0 
+16:00:01 [ ITL ] (1) Failed to Start ITL (UserCount: 0) (m_nRemainTimeMin:0)(m_nRemainTimeMSec:-687),AlliedCnt:[0],IllusionCnt:[0]
+16:00:01 [ ITL ][WarResult] Allied Team : 10 , IllusionTeam :0
+16:00:01 [ ITL ] (1) Remove All Object
+16:00:01 [ ITL ] Map:1 match ended.
+16:00:01 [Bot Hide] [BotHideDL] [Map:6] [X:70] [Y:98]
+16:00:01 [Bot Hide][4] (BotHideDL) SetState START
+16:01:02 [ITL] TempleNumber Reset :[0]
+16:01:02 [ ITL ] TYPE:1 , (0) ITL Sync Open Time. [59]min remain, m_nRemainTimeMSec:[-1]
+16:01:02 [ ITL ] MAP :0 match NONE.
+16:01:02 [ ITL ] TYPE :1, TempleNumber (0) end round 1, RemainTimeMSec:-1
+16:01:02 [ITL] TempleNumber Reset :[1]
+16:01:02 [ ITL ] TYPE:1 , (1) ITL Sync Open Time. [59]min remain, m_nRemainTimeMSec:[-1]
+16:01:02 [ ITL ] MAP :1 match NONE.
+16:01:02 [ ITL ] TYPE :1, TempleNumber (1) end round 1, RemainTimeMSec:-1
+16:01:36 Updating League match guild rankings.
+16:01:36 ITL Guild Ranking Information Received 0
+16:01:36 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+16:01:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:01:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:01:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:01:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:01:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:01:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:01:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:01:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:01:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:01:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:01:36 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+16:01:36 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+16:06:36 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+16:06:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:06:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:06:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:06:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:06:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:06:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:06:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:06:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:06:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:06:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:06:36 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+16:06:36 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+16:11:36 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+16:11:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:11:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:11:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:11:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:11:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:11:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:11:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:11:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:11:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:11:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:11:36 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+16:11:36 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+16:16:36 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+16:16:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:16:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:16:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:16:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:16:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:16:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:16:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:16:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:16:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:16:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:16:36 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+16:16:36 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+16:21:36 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+16:21:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:21:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:21:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:21:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:21:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:21:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:21:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:21:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:21:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:21:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:21:36 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+16:21:36 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+16:26:36 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+16:26:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:26:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:26:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:26:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:26:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:26:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:26:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:26:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:26:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:26:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:26:36 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+16:26:36 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+16:27:00 [Doppelganger] State READY [ROOM_INDEX]:0
+16:27:00 [Doppelganger] State READY [ROOM_INDEX]:1
+16:27:00 [Doppelganger] State READY [ROOM_INDEX]:2
+16:27:00 [Doppelganger] State READY [ROOM_INDEX]:3
+16:27:00 [Doppelganger] State READY [ROOM_INDEX]:4
+16:27:00 [Doppelganger] State READY [ROOM_INDEX]:5
+16:27:00 [Doppelganger] State READY [ROOM_INDEX]:6
+16:29:30 [Doppelganger] State END [ROOM_INDEX]:0
+16:29:30 [Doppelganger] State END [ROOM_INDEX]:1
+16:29:30 [Doppelganger] State END [ROOM_INDEX]:2
+16:29:30 [Doppelganger] State END [ROOM_INDEX]:3
+16:29:30 [Doppelganger] State END [ROOM_INDEX]:4
+16:29:30 [Doppelganger] State END [ROOM_INDEX]:5
+16:29:30 [Doppelganger] State END [ROOM_INDEX]:6
+16:29:35 [Doppelganger] State NONE [ROOM_INDEX]:0
+16:29:35 [Doppelganger] State NONE [ROOM_INDEX]:1
+16:29:35 [Doppelganger] State NONE [ROOM_INDEX]:2
+16:29:35 [Doppelganger] State NONE [ROOM_INDEX]:3
+16:29:35 [Doppelganger] State NONE [ROOM_INDEX]:4
+16:29:35 [Doppelganger] State NONE [ROOM_INDEX]:5
+16:29:35 [Doppelganger] State NONE [ROOM_INDEX]:6
+16:30:00 [Devil Square] (1) SetState STAND
+16:30:00 [Devil Square] (2) SetState STAND
+16:30:00 [Devil Square] (3) SetState STAND
+16:30:00 [Devil Square] (4) SetState STAND
+16:30:00 [Devil Square] (5) SetState STAND
+16:30:00 [Devil Square] (6) SetState STAND
+16:30:00 [Devil Square] (7) SetState STAND
+16:30:01 [Devil Square] (1) Not enough users
+16:30:01 [Devil Square] (1) Sync Start Time. [239] min remain
+16:30:01 [Devil Square] (1) SetState EMPTY
+16:30:01 [Devil Square] (2) Not enough users
+16:30:01 [Devil Square] (2) Sync Start Time. [239] min remain
+16:30:01 [Devil Square] (2) SetState EMPTY
+16:30:01 [Devil Square] (3) Not enough users
+16:30:01 [Devil Square] (3) Sync Start Time. [239] min remain
+16:30:01 [Devil Square] (3) SetState EMPTY
+16:30:01 [Devil Square] (4) Not enough users
+16:30:01 [Devil Square] (4) Sync Start Time. [239] min remain
+16:30:01 [Devil Square] (4) SetState EMPTY
+16:30:01 [Devil Square] (5) Not enough users
+16:30:01 [Devil Square] (5) Sync Start Time. [239] min remain
+16:30:01 [Devil Square] (5) SetState EMPTY
+16:30:01 [Devil Square] (6) Not enough users
+16:30:01 [Devil Square] (6) Sync Start Time. [239] min remain
+16:30:01 [Devil Square] (6) SetState EMPTY
+16:30:01 [Devil Square] (7) Not enough users
+16:30:01 [Devil Square] (7) Sync Start Time. [239] min remain
+16:30:01 [Devil Square] (7) SetState EMPTY
+16:30:01 [Bot Hide][4] (BotHideDL) SetState CLEAN
+16:31:01 [Bot Hide][4] (BotHideDL) Sync Start Time. [1408] min remain
+16:31:01 [Bot Hide][4] (BotHideDL) SetState EMPTY
+16:31:36 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+16:31:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:31:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:31:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:31:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:31:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:31:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:31:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:31:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:31:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:31:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:31:36 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+16:31:36 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+16:36:36 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+16:36:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:36:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:36:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:36:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:36:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:36:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:36:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:36:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:36:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:36:36 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:36:36 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+16:36:36 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+16:41:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+16:41:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:41:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:41:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:41:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:41:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:41:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:41:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:41:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:41:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:41:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:41:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+16:41:37 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+16:46:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+16:46:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:46:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:46:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:46:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:46:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:46:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:46:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:46:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:46:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:46:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:46:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+16:46:37 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+16:50:00 [Chaos Castle] (1) SetState STAND
+16:50:00 [Chaos Castle] (2) SetState STAND
+16:50:00 [Chaos Castle] (3) SetState STAND
+16:50:00 [Chaos Castle] (4) SetState STAND
+16:50:00 [Chaos Castle] (5) SetState STAND
+16:50:00 [Chaos Castle] (6) SetState STAND
+16:50:00 [Chaos Castle] (7) SetState STAND
+16:50:01 [Chaos Castle] (1) Not enough users
+16:50:01 [Chaos Castle] (1) Sync Start Time. [22] min remain
+16:50:01 [Chaos Castle] (1) SetState EMPTY
+16:50:01 [Chaos Castle] (2) Not enough users
+16:50:01 [Chaos Castle] (2) Sync Start Time. [22] min remain
+16:50:01 [Chaos Castle] (2) SetState EMPTY
+16:50:01 [Chaos Castle] (3) Not enough users
+16:50:01 [Chaos Castle] (3) Sync Start Time. [22] min remain
+16:50:01 [Chaos Castle] (3) SetState EMPTY
+16:50:01 [Chaos Castle] (4) Not enough users
+16:50:01 [Chaos Castle] (4) Sync Start Time. [22] min remain
+16:50:01 [Chaos Castle] (4) SetState EMPTY
+16:50:01 [Chaos Castle] (5) Not enough users
+16:50:01 [Chaos Castle] (5) Sync Start Time. [22] min remain
+16:50:01 [Chaos Castle] (5) SetState EMPTY
+16:50:01 [Chaos Castle] (6) Not enough users
+16:50:01 [Chaos Castle] (6) Sync Start Time. [22] min remain
+16:50:01 [Chaos Castle] (6) SetState EMPTY
+16:50:01 [Chaos Castle] (7) Not enough users
+16:50:01 [Chaos Castle] (7) Sync Start Time. [22] min remain
+16:50:01 [Chaos Castle] (7) SetState EMPTY
+16:50:04 [ ITL ] TYPE:1 , (0) ITL Sync Open Time. [10]min remain, m_nRemainTimeMSec:[-1]
+16:50:04 [ ITL ] TYPE:1 , (1) ITL Sync Open Time. [10]min remain, m_nRemainTimeMSec:[-1]
+16:51:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+16:51:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:51:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:51:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:51:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:51:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:51:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:51:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:51:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:51:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:51:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:51:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+16:51:37 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+16:55:01 [ITL] (0) TYPE:1  5 minutes left to enter.
+16:55:01 [ ITL ] Map:(0)TYPE:[1] Proc_ITLState_None m_bEntrance TRUE ,m_nRemainTimeMin:[5],m_nRemainTimeMSec:[300203]
+16:55:01 [ ITL ] Map:(1)TYPE:[1] Proc_ITLState_None m_bEntrance TRUE ,m_nRemainTimeMin:[5],m_nRemainTimeMSec:[300203]
+16:56:01 [ITL] (0) TYPE:1  4 minutes left to enter.
+16:56:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+16:56:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:56:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:56:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:56:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+16:56:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:56:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:56:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:56:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:56:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:56:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+16:56:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+16:56:37 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+16:57:01 [ITL] (0) TYPE:1  3 minutes left to enter.
+16:58:01 [ITL] (0) TYPE:1  2 minutes left to enter.
+16:59:01 [ITL] (0) TYPE:1  1 minutes left to enter.
+16:59:56 [ itl ] Map:0 Proc_ITLState_None II m_bEntrance = FALSE
+16:59:56 [ itl ] Map:1 Proc_ITLState_None II m_bEntrance = FALSE
+17:00:00 [Bot Hide][5] (BotHideSU) SetState STAND
+17:00:01 [Bot Hide] [BotHideSU] [Map:37] [X:80] [Y:156]
+17:00:01 [Bot Hide][5] (BotHideSU) SetState START
+17:00:01 [ ITL ] (map:0), Proc_ITLState_None m_bEntrance = FALSE 
+17:00:01 [ ITL ] MAP : 0[CanStartITLBattle] FALSE nAlliedCount:0,nIllusionCount:0 
+17:00:01 [ ITL ] (0) Failed to Start ITL (UserCount: 0) (m_nRemainTimeMin:0)(m_nRemainTimeMSec:-219),AlliedCnt:[0],IllusionCnt:[0]
+17:00:01 [ ITL ][WarResult] Allied Team : 10 , IllusionTeam :0
+17:00:01 [ ITL ] (0) Remove All Object
+17:00:01 [ ITL ] Map:0 match ended.
+17:00:01 [ ITL ] (map:1), Proc_ITLState_None m_bEntrance = FALSE 
+17:00:01 [ ITL ] MAP : 1[CanStartITLBattle] FALSE nAlliedCount:0,nIllusionCount:0 
+17:00:01 [ ITL ] (1) Failed to Start ITL (UserCount: 0) (m_nRemainTimeMin:0)(m_nRemainTimeMSec:-219),AlliedCnt:[0],IllusionCnt:[0]
+17:00:01 [ ITL ][WarResult] Allied Team : 10 , IllusionTeam :0
+17:00:01 [ ITL ] (1) Remove All Object
+17:00:01 [ ITL ] Map:1 match ended.
+17:01:02 [ITL] TempleNumber Reset :[0]
+17:01:02 [ ITL ] TYPE:1 , (0) ITL Sync Open Time. [59]min remain, m_nRemainTimeMSec:[-1]
+17:01:02 [ ITL ] MAP :0 match NONE.
+17:01:02 [ ITL ] TYPE :1, TempleNumber (0) end round 1, RemainTimeMSec:-1
+17:01:02 [ITL] TempleNumber Reset :[1]
+17:01:02 [ ITL ] TYPE:1 , (1) ITL Sync Open Time. [59]min remain, m_nRemainTimeMSec:[-1]
+17:01:02 [ ITL ] MAP :1 match NONE.
+17:01:02 [ ITL ] TYPE :1, TempleNumber (1) end round 1, RemainTimeMSec:-1
+17:01:36 Updating League match guild rankings.
+17:01:36 ITL Guild Ranking Information Received 0
+17:01:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+17:01:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:01:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:01:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:01:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:01:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:01:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:01:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:01:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:01:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:01:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:01:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+17:01:37 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+17:06:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+17:06:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:06:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:06:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:06:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:06:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:06:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:06:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:06:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:06:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:06:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:06:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+17:06:37 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+17:11:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+17:11:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:11:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:11:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:11:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:11:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:11:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:11:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:11:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:11:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:11:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:11:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+17:11:37 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+17:13:00 [Chaos Castle] (1) SetState STAND
+17:13:00 [Chaos Castle] (2) SetState STAND
+17:13:00 [Chaos Castle] (3) SetState STAND
+17:13:00 [Chaos Castle] (4) SetState STAND
+17:13:00 [Chaos Castle] (5) SetState STAND
+17:13:00 [Chaos Castle] (6) SetState STAND
+17:13:00 [Chaos Castle] (7) SetState STAND
+17:13:01 [Chaos Castle] (1) Not enough users
+17:13:01 [Chaos Castle] (1) Sync Start Time. [106] min remain
+17:13:01 [Chaos Castle] (1) SetState EMPTY
+17:13:01 [Chaos Castle] (2) Not enough users
+17:13:01 [Chaos Castle] (2) Sync Start Time. [106] min remain
+17:13:01 [Chaos Castle] (2) SetState EMPTY
+17:13:01 [Chaos Castle] (3) Not enough users
+17:13:01 [Chaos Castle] (3) Sync Start Time. [106] min remain
+17:13:01 [Chaos Castle] (3) SetState EMPTY
+17:13:01 [Chaos Castle] (4) Not enough users
+17:13:01 [Chaos Castle] (4) Sync Start Time. [106] min remain
+17:13:01 [Chaos Castle] (4) SetState EMPTY
+17:13:01 [Chaos Castle] (5) Not enough users
+17:13:01 [Chaos Castle] (5) Sync Start Time. [106] min remain
+17:13:01 [Chaos Castle] (5) SetState EMPTY
+17:13:01 [Chaos Castle] (6) Not enough users
+17:13:01 [Chaos Castle] (6) Sync Start Time. [106] min remain
+17:13:01 [Chaos Castle] (6) SetState EMPTY
+17:13:01 [Chaos Castle] (7) Not enough users
+17:13:01 [Chaos Castle] (7) Sync Start Time. [106] min remain
+17:13:01 [Chaos Castle] (7) SetState EMPTY
+17:15:00 [DSN][Proc_DSNState_None] After 10 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 0
+17:15:00 [DSN][Proc_DSNState_None] After 10 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 1
+17:15:00 [DSN][Proc_DSNState_None] After 10 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 2
+17:15:00 [DSN][Proc_DSNState_None] After 10 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 3
+17:16:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+17:16:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:16:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:16:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:16:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:16:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:16:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:16:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:16:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:16:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:16:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:16:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+17:16:37 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+17:20:05 [DSN][Proc_DSNState_None] After 5 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 0
+17:20:05 [DSN][Proc_DSNState_None] After 5 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 1
+17:20:05 [DSN][Proc_DSNState_None] After 5 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 2
+17:20:05 [DSN][Proc_DSNState_None] After 5 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 3
+17:20:05 [DSN][Proc_DSNState_None] Admission is possible. RoomIndex ==> 0
+17:20:05 [DSN][Proc_DSNState_None] Admission is possible. RoomIndex ==> 1
+17:20:05 [DSN][Proc_DSNState_None] Admission is possible. RoomIndex ==> 2
+17:20:05 [DSN][Proc_DSNState_None] Admission is possible. RoomIndex ==> 3
+17:21:06 [DSN][Proc_DSNState_None] After 4 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 0
+17:21:06 [DSN][Proc_DSNState_None] After 4 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 1
+17:21:06 [DSN][Proc_DSNState_None] After 4 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 2
+17:21:06 [DSN][Proc_DSNState_None] After 4 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 3
+17:21:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+17:21:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:21:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:21:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:21:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:21:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:21:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:21:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:21:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:21:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:21:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:21:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+17:21:37 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+17:22:07 [DSN][Proc_DSNState_None] After 3 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 0
+17:22:07 [DSN][Proc_DSNState_None] After 3 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 1
+17:22:07 [DSN][Proc_DSNState_None] After 3 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 2
+17:22:07 [DSN][Proc_DSNState_None] After 3 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 3
+17:23:08 [DSN][Proc_DSNState_None] After 2 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 0
+17:23:08 [DSN][Proc_DSNState_None] After 2 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 1
+17:23:08 [DSN][Proc_DSNState_None] After 2 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 2
+17:23:08 [DSN][Proc_DSNState_None] After 2 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 3
+17:24:09 [DSN][Proc_DSNState_None] After 1 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 0
+17:24:09 [DSN][Proc_DSNState_None] After 1 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 1
+17:24:09 [DSN][Proc_DSNState_None] After 1 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 2
+17:24:09 [DSN][Proc_DSNState_None] After 1 minutes, the [Devil Square Normal Battle] door closes. RoomIndex ==> 3
+17:25:04 [DSN][Proc_DSNState_None] The door is closed. RoomIndex ==> 0
+17:25:04 [DSN][Proc_DSNState_None] The door is closed. RoomIndex ==> 1
+17:25:04 [DSN][Proc_DSNState_None] The door is closed. RoomIndex ==> 2
+17:25:04 [DSN][Proc_DSNState_None] The door is closed. RoomIndex ==> 3
+17:25:10 [DSN][Proc_DSNState_None] Failed to Start DSN (UserCount: 0) (m_nRemainTimeMin:0)(m_nRemainTimeMSec:0)(RoomIndex:0)
+17:25:10 [DSN][ClearMonster] Clear Monster RoomIndex ==> 0
+17:25:10 [DSN][Set_DSNState_End] Termination processing. RoomIndex ==> 0
+17:25:10 [DSN][Proc_DSNState_None] Failed to Start DSN (UserCount: 0) (m_nRemainTimeMin:0)(m_nRemainTimeMSec:0)(RoomIndex:1)
+17:25:10 [DSN][ClearMonster] Clear Monster RoomIndex ==> 1
+17:25:10 [DSN][Set_DSNState_End] Termination processing. RoomIndex ==> 1
+17:25:10 [DSN][Proc_DSNState_None] Failed to Start DSN (UserCount: 0) (m_nRemainTimeMin:0)(m_nRemainTimeMSec:0)(RoomIndex:2)
+17:25:10 [DSN][ClearMonster] Clear Monster RoomIndex ==> 2
+17:25:10 [DSN][Set_DSNState_End] Termination processing. RoomIndex ==> 2
+17:25:10 [DSN][Proc_DSNState_None] Failed to Start DSN (UserCount: 0) (m_nRemainTimeMin:0)(m_nRemainTimeMSec:0)(RoomIndex:3)
+17:25:10 [DSN][ClearMonster] Clear Monster RoomIndex ==> 3
+17:25:10 [DSN][Set_DSNState_End] Termination processing. RoomIndex ==> 3
+17:25:19 [DSN][DSN_ProcessInit] reset RoomIndex ==> 0
+17:25:19 [DSN][Set_DSNState_None] NONE process. RoomIndex ==> 0
+17:25:19 [DSN][Proc_DSNState_End] Ending round : 0 RoomIndex ==> 0
+17:25:19 [DSN][DSN_ProcessInit] reset RoomIndex ==> 1
+17:25:19 [DSN][Set_DSNState_None] NONE process. RoomIndex ==> 1
+17:25:19 [DSN][Proc_DSNState_End] Ending round : 0 RoomIndex ==> 1
+17:25:19 [DSN][DSN_ProcessInit] reset RoomIndex ==> 2
+17:25:19 [DSN][Set_DSNState_None] NONE process. RoomIndex ==> 2
+17:25:19 [DSN][Proc_DSNState_End] Ending round : 0 RoomIndex ==> 2
+17:25:19 [DSN][DSN_ProcessInit] reset RoomIndex ==> 3
+17:25:19 [DSN][Set_DSNState_None] NONE process. RoomIndex ==> 3
+17:25:19 [DSN][Proc_DSNState_End] Ending round : 0 RoomIndex ==> 3
+17:26:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+17:26:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:26:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:26:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:26:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:26:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:26:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:26:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:26:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:26:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:26:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:26:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+17:26:37 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+17:30:01 [Bot Hide][5] (BotHideSU) SetState CLEAN
+17:31:01 [Bot Hide][5] (BotHideSU) Sync Start Time. [1408] min remain
+17:31:01 [Bot Hide][5] (BotHideSU) SetState EMPTY
+17:31:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+17:31:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:31:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:31:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:31:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:31:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:31:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:31:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:31:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:31:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:31:37 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:31:37 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+17:31:37 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+17:36:38 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+17:36:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:36:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:36:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:36:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:36:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:36:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:36:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:36:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:36:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:36:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:36:38 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+17:36:38 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+17:38:44 [ObjectManager][7050] AddClient (10.20.30.102)
+17:38:45 Send ObeliskInfo iGroupNumber 2 iAttr 3 iMapIndex 92 iPosX 188 iPosY 101
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX 175 m_iAuraPosY 102
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX 192 m_iAuraPosY 110
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX 200 m_iAuraPosY 96
+17:38:45 Send ObeliskInfo iGroupNumber 3 iAttr 5 iMapIndex 96 iPosX 162 iPosY 54
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX 154 m_iAuraPosY 60
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX 162 m_iAuraPosY 45
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX 165 m_iAuraPosY 67
+17:38:45 Send ObeliskInfo iGroupNumber 0 iAttr 1 iMapIndex -1 iPosX -1 iPosY -1
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:38:45 Send ObeliskInfo iGroupNumber 0 iAttr 4 iMapIndex -1 iPosX -1 iPosY -1
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:38:45 [ArcaBattle] Send Play Data
+17:38:45 [ObjectManager][7050] AddAccountInfo (teste1)
+17:38:45 Send ObeliskInfo iGroupNumber 2 iAttr 3 iMapIndex 92 iPosX 188 iPosY 101
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX 175 m_iAuraPosY 102
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX 192 m_iAuraPosY 110
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX 200 m_iAuraPosY 96
+17:38:45 Send ObeliskInfo iGroupNumber 3 iAttr 5 iMapIndex 96 iPosX 162 iPosY 54
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX 154 m_iAuraPosY 60
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX 162 m_iAuraPosY 45
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX 165 m_iAuraPosY 67
+17:38:45 Send ObeliskInfo iGroupNumber 0 iAttr 1 iMapIndex -1 iPosX -1 iPosY -1
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:38:45 Send ObeliskInfo iGroupNumber 0 iAttr 4 iMapIndex -1 iPosX -1 iPosY -1
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:38:45 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:38:45 [ArcaBattle] Send Play Data
+17:38:45 [ArcaBattle] Enter ArcaBattle [teste1] [BMTeste] UserCnt [1]
+17:38:45 [Gremory Case][GDGremoryCaseReqItemListSend][Account:teste1][Name:BMTeste][AccountIndex:6][CharacterIndex:8] Request to load Gremory Case item list
+17:38:45 [BlockChat][GDReqBlockChatList] Send Request Block List
+17:38:45 [ObjectManager][7050] AddCharacterInfo (BMTeste)
+17:38:45 [PMATCHING_R][CreateParty PNum:0 LeaderName:BMTeste
+17:38:45 PartyMember(1) :[teste1][BMTeste], 
+17:38:45 [ ITL ][ DG_ITL_UserCount ] Name :BMTeste ,Cnt:0
+17:38:45 [Gremory Case][DGGremoryCaseReqItemListRecv][Account:teste1][Name:BMTeste] Received item list [Character:0]-[Server:0]-[MuMobil:0]-[Private:0]
+17:38:53 [INSTANCE][COUNT][CInstanceCounter::CheckAvailableInstanceCounter](#1) gUserCnt(1), gMonCnt(583), Reserved User(0), Reserved Mon(0), Req User(5), Req Mon(10)
+17:38:53 [INSTANCE] Register instance object by BMTeste(7050), ContentsType:2, (RU 5 / RM 10)
+17:38:53 [INSTANCE] [COUNT][CInstanceCounter::IncInstanceCounter](#1) gUserCnt(1), gMonCnt(583), Reserved User(0), Reserved Mon(583), Req User(5), Req Mon(10)
+17:38:53 [INSTANCE] [COUNT][CInstanceCounter::IncInstanceCounter](#2) gUserCnt(1), gMonCnt(583), Reserved User(5), Reserved Mon(593), Req User(5), Req Mon(10)
+17:38:53 [INSTANCE][DEBUG] Delete all instance monster.(cur mon cnt:0)
+17:38:53 [INSTANCE][INFO] Delete all instance map item, dropped.
+17:38:53 [INSTANCE][DEBUG] Add instance monster.(106)
+17:38:53 [QuestInstanceManager][Quest:][CQuestInstanceManager::CGQuestIntanceManagerReqMoveQuestInstanceZoneRecv][631][INFO] Move to Quest Area (540) [teste1][BMTeste][6000][PartyCount:1]
+17:38:53 [QuestInstanceManager][Quest:][CQuestInstanceManager::CGQuestIntanceManagerReqMoveQuestInstanceZoneRecv][646][INFO] instance user mapnum [teste1][BMTeste] (6000 + 0) = 6000
+17:39:01 [INSTANCE][DEBUG] Delete all instance monster.(cur mon cnt:1)
+17:39:01 [INSTANCE][DEBUG] Delete monster.(106)
+17:39:01 [INSTANCE][INFO] Delete all instance map item, dropped.
+17:39:01 [INSTANCE][DEBUG] Add instance monster.(234)
+17:39:04 [INSTANCE][DEBUG] Delete all instance monster.(cur mon cnt:1)
+17:39:04 [INSTANCE][DEBUG] Delete monster.(234)
+17:39:04 [INSTANCE][INFO] Delete all instance map item, dropped.
+17:39:04 [INSTANCE][DEBUG] Add instance monster.(236)
+17:39:09 [INSTANCE][DEBUG] Delete all instance monster.(cur mon cnt:1)
+17:39:09 [INSTANCE][DEBUG] Delete monster.(236)
+17:39:09 [INSTANCE][INFO] Delete all instance map item, dropped.
+17:39:09 [INSTANCE][DEBUG] Add instance monster.(237)
+17:39:09 [INSTANCE][DEBUG] Add instance monster.(238)
+17:39:09 [INSTANCE][DEBUG] Add instance monster.(239)
+17:39:09 [INSTANCE][DEBUG] Add instance monster.(240)
+17:39:09 [INSTANCE][DEBUG] Add instance monster.(242)
+17:39:09 [INSTANCE][DEBUG] Add instance monster.(243)
+17:40:02 [PMATCHING_R][DestroyParty] PNum:0
+17:40:02 [ObjectManager][7050] DelCharacterInfo (BMTeste)
+17:40:02 [ObjectManager][7050] DelAccountInfo (teste1)
+17:40:02 [ObjectManager][7050] DelClient (10.20.30.102) [fName:CSocketManager::ServerWorkerThread,line:1197]
+17:40:15 [ObjectManager][7050] AddClient (10.20.30.102)
+17:40:15 Send ObeliskInfo iGroupNumber 2 iAttr 3 iMapIndex 92 iPosX 188 iPosY 101
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX 175 m_iAuraPosY 102
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX 192 m_iAuraPosY 110
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX 200 m_iAuraPosY 96
+17:40:15 Send ObeliskInfo iGroupNumber 3 iAttr 5 iMapIndex 96 iPosX 162 iPosY 54
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX 154 m_iAuraPosY 60
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX 162 m_iAuraPosY 45
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX 165 m_iAuraPosY 67
+17:40:15 Send ObeliskInfo iGroupNumber 0 iAttr 1 iMapIndex -1 iPosX -1 iPosY -1
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:40:15 Send ObeliskInfo iGroupNumber 0 iAttr 4 iMapIndex -1 iPosX -1 iPosY -1
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:40:15 [ArcaBattle] Send Play Data
+17:40:15 [ObjectManager][7050] AddAccountInfo (teste1)
+17:40:15 Send ObeliskInfo iGroupNumber 2 iAttr 3 iMapIndex 92 iPosX 188 iPosY 101
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX 175 m_iAuraPosY 102
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX 192 m_iAuraPosY 110
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX 200 m_iAuraPosY 96
+17:40:15 Send ObeliskInfo iGroupNumber 3 iAttr 5 iMapIndex 96 iPosX 162 iPosY 54
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX 154 m_iAuraPosY 60
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX 162 m_iAuraPosY 45
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX 165 m_iAuraPosY 67
+17:40:15 Send ObeliskInfo iGroupNumber 0 iAttr 1 iMapIndex -1 iPosX -1 iPosY -1
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:40:15 Send ObeliskInfo iGroupNumber 0 iAttr 4 iMapIndex -1 iPosX -1 iPosY -1
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:40:15 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:40:15 [ArcaBattle] Send Play Data
+17:40:15 [ArcaBattle] Entered ArcaBattle [teste1] [BMTeste] UserCnt [1]
+17:40:15 [Gremory Case][GDGremoryCaseReqItemListSend][Account:teste1][Name:BMTeste][AccountIndex:6][CharacterIndex:8] Request to load Gremory Case item list
+17:40:15 [BlockChat][GDReqBlockChatList] Send Request Block List
+17:40:15 [ObjectManager][7050] AddCharacterInfo (BMTeste)
+17:40:15 [PMATCHING_R][CreateParty PNum:0 LeaderName:BMTeste
+17:40:15 PartyMember(1) :[teste1][BMTeste], 
+17:40:15 [ ITL ][ DG_ITL_UserCount ] Name :BMTeste ,Cnt:0
+17:40:15 [Gremory Case][DGGremoryCaseReqItemListRecv][Account:teste1][Name:BMTeste] Received item list [Character:0]-[Server:0]-[MuMobil:0]-[Private:0]
+17:40:19 [INSTACE][WARN] Already regist user.[teste1][BMTeste]
+17:40:19 [INSTANCE][DEBUG] Delete all instance monster.(cur mon cnt:6)
+17:40:19 [INSTANCE][DEBUG] Delete monster.(237)
+17:40:19 [INSTANCE][DEBUG] Delete monster.(238)
+17:40:19 [INSTANCE][DEBUG] Delete monster.(239)
+17:40:19 [INSTANCE][DEBUG] Delete monster.(240)
+17:40:19 [INSTANCE][DEBUG] Delete monster.(242)
+17:40:19 [INSTANCE][DEBUG] Delete monster.(243)
+17:40:19 [INSTANCE][INFO] Delete all instance map item, dropped.
+17:40:19 [INSTANCE][DEBUG] Add instance monster.(248)
+17:40:19 [QuestInstanceManager][Quest:][CQuestInstanceManager::CGQuestIntanceManagerReqMoveQuestInstanceZoneRecv][631][INFO] Move to Quest Area (540) [teste1][BMTeste][6000][PartyCount:1]
+17:40:19 [QuestInstanceManager][Quest:][CQuestInstanceManager::CGQuestIntanceManagerReqMoveQuestInstanceZoneRecv][646][INFO] instance user mapnum [teste1][BMTeste] (6000 + 0) = 6000
+17:40:22 [INSTANCE][DEBUG] Delete all instance monster.(cur mon cnt:1)
+17:40:22 [INSTANCE][DEBUG] Delete monster.(248)
+17:40:22 [INSTANCE][INFO] Delete all instance map item, dropped.
+17:40:22 [INSTANCE][DEBUG] Add instance monster.(265)
+17:40:22 [INSTANCE][DEBUG] Add instance monster.(273)
+17:40:22 [INSTANCE][DEBUG] Add instance monster.(274)
+17:40:22 [INSTANCE][DEBUG] Add instance monster.(280)
+17:40:22 [INSTANCE][DEBUG] Add instance monster.(287)
+17:40:22 [INSTANCE][DEBUG] Add instance monster.(295)
+17:41:38 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+17:41:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:41:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:41:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:41:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:41:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:41:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:41:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:41:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:41:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:41:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:41:38 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+17:41:38 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+17:42:05 [PacketUnk][Cor][Head:F6][SubHead:1C]
+17:42:07 [PacketUnk][Cor][Head:F6][SubHead:1C]
+17:42:57 [PMATCHING_R][DestroyParty] PNum:0
+17:42:57 [ObjectManager][7050] DelCharacterInfo (BMTeste)
+17:42:57 [ObjectManager][7050] DelAccountInfo (teste1)
+17:42:57 [ObjectManager][7050] DelClient (10.20.30.102) [fName:CSocketManager::ServerWorkerThread,line:1197]
+17:43:14 [ObjectManager][7050] AddClient (10.20.30.102)
+17:43:14 Send ObeliskInfo iGroupNumber 2 iAttr 3 iMapIndex 92 iPosX 188 iPosY 101
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX 175 m_iAuraPosY 102
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX 192 m_iAuraPosY 110
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX 200 m_iAuraPosY 96
+17:43:14 Send ObeliskInfo iGroupNumber 3 iAttr 5 iMapIndex 96 iPosX 162 iPosY 54
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX 154 m_iAuraPosY 60
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX 162 m_iAuraPosY 45
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX 165 m_iAuraPosY 67
+17:43:14 Send ObeliskInfo iGroupNumber 0 iAttr 1 iMapIndex -1 iPosX -1 iPosY -1
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:14 Send ObeliskInfo iGroupNumber 0 iAttr 4 iMapIndex -1 iPosX -1 iPosY -1
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:14 [ArcaBattle] Send Play Data
+17:43:14 [ObjectManager][7050] AddAccountInfo (teste1)
+17:43:14 Send ObeliskInfo iGroupNumber 2 iAttr 3 iMapIndex 92 iPosX 188 iPosY 101
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX 175 m_iAuraPosY 102
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX 192 m_iAuraPosY 110
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX 200 m_iAuraPosY 96
+17:43:14 Send ObeliskInfo iGroupNumber 3 iAttr 5 iMapIndex 96 iPosX 162 iPosY 54
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX 154 m_iAuraPosY 60
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX 162 m_iAuraPosY 45
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX 165 m_iAuraPosY 67
+17:43:14 Send ObeliskInfo iGroupNumber 0 iAttr 1 iMapIndex -1 iPosX -1 iPosY -1
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:14 Send ObeliskInfo iGroupNumber 0 iAttr 4 iMapIndex -1 iPosX -1 iPosY -1
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:14 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:14 [ArcaBattle] Send Play Data
+17:43:14 [ArcaBattle] Entered ArcaBattle [teste1] [BMTeste] UserCnt [1]
+17:43:14 [Gremory Case][GDGremoryCaseReqItemListSend][Account:teste1][Name:BMTeste][AccountIndex:6][CharacterIndex:8] Request to load Gremory Case item list
+17:43:14 [BlockChat][GDReqBlockChatList] Send Request Block List
+17:43:14 [ObjectManager][7050] AddCharacterInfo (BMTeste)
+17:43:14 [PMATCHING_R][CreateParty PNum:0 LeaderName:BMTeste
+17:43:14 PartyMember(1) :[teste1][BMTeste], 
+17:43:14 [ ITL ][ DG_ITL_UserCount ] Name :BMTeste ,Cnt:0
+17:43:14 [Gremory Case][DGGremoryCaseReqItemListRecv][Account:teste1][Name:BMTeste] Received item list [Character:0]-[Server:0]-[MuMobil:0]-[Private:0]
+17:43:18 [INSTACE][WARN] Already regist user.[teste1][BMTeste]
+17:43:18 [INSTANCE][DEBUG] Delete all instance monster.(cur mon cnt:6)
+17:43:18 [INSTANCE][DEBUG] Delete monster.(265)
+17:43:18 [INSTANCE][DEBUG] Delete monster.(273)
+17:43:18 [INSTANCE][DEBUG] Delete monster.(274)
+17:43:18 [INSTANCE][DEBUG] Delete monster.(280)
+17:43:18 [INSTANCE][DEBUG] Delete monster.(287)
+17:43:18 [INSTANCE][DEBUG] Delete monster.(295)
+17:43:18 [INSTANCE][INFO] Delete all instance map item, dropped.
+17:43:18 [INSTANCE][DEBUG] Add instance monster.(297)
+17:43:18 [QuestInstanceManager][Quest:][CQuestInstanceManager::CGQuestIntanceManagerReqMoveQuestInstanceZoneRecv][631][INFO] Move to Quest Area (540) [teste1][BMTeste][6000][PartyCount:1]
+17:43:18 [QuestInstanceManager][Quest:][CQuestInstanceManager::CGQuestIntanceManagerReqMoveQuestInstanceZoneRecv][646][INFO] instance user mapnum [teste1][BMTeste] (6000 + 0) = 6000
+17:43:24 [INSTANCE][DEBUG] Delete all instance monster.(cur mon cnt:1)
+17:43:24 [INSTANCE][DEBUG] Delete monster.(297)
+17:43:24 [INSTANCE][INFO] Delete all instance map item, dropped.
+17:43:24 [INSTANCE][DEBUG] Add instance monster.(299)
+17:43:24 [INSTANCE][DEBUG] Add instance monster.(301)
+17:43:24 [INSTANCE][DEBUG] Add instance monster.(304)
+17:43:24 [INSTANCE][DEBUG] Add instance monster.(325)
+17:43:24 [INSTANCE][DEBUG] Add instance monster.(328)
+17:43:24 [INSTANCE][DEBUG] Add instance monster.(331)
+17:43:31 [PMATCHING_R][DestroyParty] PNum:0
+17:43:31 [ObjectManager][7050] DelCharacterInfo (BMTeste)
+17:43:31 [ObjectManager][7050] DelAccountInfo (teste1)
+17:43:31 [ObjectManager][7050] DelClient (10.20.30.102) [fName:CSocketManager::ServerWorkerThread,line:1197]
+17:43:43 [ObjectManager][7050] AddClient (10.20.30.102)
+17:43:43 Send ObeliskInfo iGroupNumber 2 iAttr 3 iMapIndex 92 iPosX 188 iPosY 101
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX 175 m_iAuraPosY 102
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX 192 m_iAuraPosY 110
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX 200 m_iAuraPosY 96
+17:43:43 Send ObeliskInfo iGroupNumber 3 iAttr 5 iMapIndex 96 iPosX 162 iPosY 54
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX 154 m_iAuraPosY 60
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX 162 m_iAuraPosY 45
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX 165 m_iAuraPosY 67
+17:43:43 Send ObeliskInfo iGroupNumber 0 iAttr 1 iMapIndex -1 iPosX -1 iPosY -1
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:43 Send ObeliskInfo iGroupNumber 0 iAttr 4 iMapIndex -1 iPosX -1 iPosY -1
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:43 [ArcaBattle] Send Play Data
+17:43:43 [ObjectManager][7050] AddAccountInfo (teste1)
+17:43:43 Send ObeliskInfo iGroupNumber 2 iAttr 3 iMapIndex 92 iPosX 188 iPosY 101
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX 175 m_iAuraPosY 102
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX 192 m_iAuraPosY 110
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX 200 m_iAuraPosY 96
+17:43:43 Send ObeliskInfo iGroupNumber 3 iAttr 5 iMapIndex 96 iPosX 162 iPosY 54
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX 154 m_iAuraPosY 60
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX 162 m_iAuraPosY 45
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX 165 m_iAuraPosY 67
+17:43:43 Send ObeliskInfo iGroupNumber 0 iAttr 1 iMapIndex -1 iPosX -1 iPosY -1
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:43 Send ObeliskInfo iGroupNumber 0 iAttr 4 iMapIndex -1 iPosX -1 iPosY -1
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:43 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:43:43 [ArcaBattle] Send Play Data
+17:43:43 [ArcaBattle] Entered ArcaBattle [teste1] [BMTeste] UserCnt [1]
+17:43:43 [Gremory Case][GDGremoryCaseReqItemListSend][Account:teste1][Name:BMTeste][AccountIndex:6][CharacterIndex:8] Request to load Gremory Case item list
+17:43:43 [BlockChat][GDReqBlockChatList] Send Request Block List
+17:43:43 [ObjectManager][7050] AddCharacterInfo (BMTeste)
+17:43:43 [PMATCHING_R][CreateParty PNum:0 LeaderName:BMTeste
+17:43:43 PartyMember(1) :[teste1][BMTeste], 
+17:43:44 [ ITL ][ DG_ITL_UserCount ] Name :BMTeste ,Cnt:0
+17:43:44 [Gremory Case][DGGremoryCaseReqItemListRecv][Account:teste1][Name:BMTeste] Received item list [Character:0]-[Server:0]-[MuMobil:0]-[Private:0]
+17:43:48 [INSTACE][WARN] Already regist user.[teste1][BMTeste]
+17:43:48 [INSTANCE][DEBUG] Delete all instance monster.(cur mon cnt:6)
+17:43:48 [INSTANCE][DEBUG] Delete monster.(299)
+17:43:48 [INSTANCE][DEBUG] Delete monster.(301)
+17:43:48 [INSTANCE][DEBUG] Delete monster.(304)
+17:43:48 [INSTANCE][DEBUG] Delete monster.(325)
+17:43:48 [INSTANCE][DEBUG] Delete monster.(328)
+17:43:48 [INSTANCE][DEBUG] Delete monster.(331)
+17:43:48 [INSTANCE][INFO] Delete all instance map item, dropped.
+17:43:48 [INSTANCE][DEBUG] Add instance monster.(336)
+17:43:48 [QuestInstanceManager][Quest:][CQuestInstanceManager::CGQuestIntanceManagerReqMoveQuestInstanceZoneRecv][631][INFO] Move to Quest Area (540) [teste1][BMTeste][6000][PartyCount:1]
+17:43:48 [QuestInstanceManager][Quest:][CQuestInstanceManager::CGQuestIntanceManagerReqMoveQuestInstanceZoneRecv][646][INFO] instance user mapnum [teste1][BMTeste] (6000 + 0) = 6000
+17:43:52 [INSTANCE][DEBUG] Delete all instance monster.(cur mon cnt:1)
+17:43:52 [INSTANCE][DEBUG] Delete monster.(336)
+17:43:52 [INSTANCE][INFO] Delete all instance map item, dropped.
+17:43:52 [INSTANCE][DEBUG] Add instance monster.(338)
+17:43:52 [INSTANCE][DEBUG] Add instance monster.(339)
+17:43:52 [INSTANCE][DEBUG] Add instance monster.(346)
+17:43:52 [INSTANCE][DEBUG] Add instance monster.(347)
+17:43:52 [INSTANCE][DEBUG] Add instance monster.(356)
+17:43:52 [INSTANCE][DEBUG] Add instance monster.(365)
+17:44:00 [PMATCHING_R][DestroyParty] PNum:0
+17:44:00 [ObjectManager][7050] DelCharacterInfo (BMTeste)
+17:44:00 [ObjectManager][7050] DelAccountInfo (teste1)
+17:44:00 [ObjectManager][7050] DelClient (10.20.30.102) [fName:CSocketManager::ServerWorkerThread,line:1197]
+17:44:09 [ObjectManager][7051] AddClient (10.20.30.102)
+17:44:09 Send ObeliskInfo iGroupNumber 2 iAttr 3 iMapIndex 92 iPosX 188 iPosY 101
+17:44:09 Send ObeliskInfo iGroupNumber m_iAuraPosX 175 m_iAuraPosY 102
+17:44:09 Send ObeliskInfo iGroupNumber m_iAuraPosX 192 m_iAuraPosY 110
+17:44:09 Send ObeliskInfo iGroupNumber m_iAuraPosX 200 m_iAuraPosY 96
+17:44:09 Send ObeliskInfo iGroupNumber 3 iAttr 5 iMapIndex 96 iPosX 162 iPosY 54
+17:44:09 Send ObeliskInfo iGroupNumber m_iAuraPosX 154 m_iAuraPosY 60
+17:44:09 Send ObeliskInfo iGroupNumber m_iAuraPosX 162 m_iAuraPosY 45
+17:44:09 Send ObeliskInfo iGroupNumber m_iAuraPosX 165 m_iAuraPosY 67
+17:44:09 Send ObeliskInfo iGroupNumber 0 iAttr 1 iMapIndex -1 iPosX -1 iPosY -1
+17:44:09 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:09 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:09 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:09 Send ObeliskInfo iGroupNumber 0 iAttr 4 iMapIndex -1 iPosX -1 iPosY -1
+17:44:09 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:09 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:09 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:09 [ArcaBattle] Send Play Data
+17:44:09 [ObjectManager][7051] AddAccountInfo (teste1)
+17:44:10 Send ObeliskInfo iGroupNumber 2 iAttr 3 iMapIndex 92 iPosX 188 iPosY 101
+17:44:10 Send ObeliskInfo iGroupNumber m_iAuraPosX 175 m_iAuraPosY 102
+17:44:10 Send ObeliskInfo iGroupNumber m_iAuraPosX 192 m_iAuraPosY 110
+17:44:10 Send ObeliskInfo iGroupNumber m_iAuraPosX 200 m_iAuraPosY 96
+17:44:10 Send ObeliskInfo iGroupNumber 3 iAttr 5 iMapIndex 96 iPosX 162 iPosY 54
+17:44:10 Send ObeliskInfo iGroupNumber m_iAuraPosX 154 m_iAuraPosY 60
+17:44:10 Send ObeliskInfo iGroupNumber m_iAuraPosX 162 m_iAuraPosY 45
+17:44:10 Send ObeliskInfo iGroupNumber m_iAuraPosX 165 m_iAuraPosY 67
+17:44:10 Send ObeliskInfo iGroupNumber 0 iAttr 1 iMapIndex -1 iPosX -1 iPosY -1
+17:44:10 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:10 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:10 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:10 Send ObeliskInfo iGroupNumber 0 iAttr 4 iMapIndex -1 iPosX -1 iPosY -1
+17:44:10 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:10 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:10 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:10 [ArcaBattle] Send Play Data
+17:44:10 [ArcaBattle] Entered ArcaBattle [teste1] [BMTeste] UserCnt [1]
+17:44:10 [Gremory Case][GDGremoryCaseReqItemListSend][Account:teste1][Name:BMTeste][AccountIndex:6][CharacterIndex:8] Request to load Gremory Case item list
+17:44:10 [BlockChat][GDReqBlockChatList] Send Request Block List
+17:44:10 [ObjectManager][7051] AddCharacterInfo (BMTeste)
+17:44:10 [PMATCHING_R][CreateParty PNum:0 LeaderName:BMTeste
+17:44:10 PartyMember(1) :[teste1][BMTeste], 
+17:44:10 [ ITL ][ DG_ITL_UserCount ] Name :BMTeste ,Cnt:0
+17:44:10 [Gremory Case][DGGremoryCaseReqItemListRecv][Account:teste1][Name:BMTeste] Received item list [Character:0]-[Server:0]-[MuMobil:0]-[Private:0]
+17:44:13 [INSTACE][WARN] Already regist user.[teste1][BMTeste]
+17:44:13 [INSTANCE][DEBUG] Delete all instance monster.(cur mon cnt:6)
+17:44:13 [INSTANCE][DEBUG] Delete monster.(338)
+17:44:13 [INSTANCE][DEBUG] Delete monster.(339)
+17:44:13 [INSTANCE][DEBUG] Delete monster.(346)
+17:44:13 [INSTANCE][DEBUG] Delete monster.(347)
+17:44:13 [INSTANCE][DEBUG] Delete monster.(356)
+17:44:13 [INSTANCE][DEBUG] Delete monster.(365)
+17:44:13 [INSTANCE][INFO] Delete all instance map item, dropped.
+17:44:13 [INSTANCE][DEBUG] Add instance monster.(377)
+17:44:13 [QuestInstanceManager][Quest:][CQuestInstanceManager::CGQuestIntanceManagerReqMoveQuestInstanceZoneRecv][631][INFO] Move to Quest Area (540) [teste1][BMTeste][6000][PartyCount:1]
+17:44:13 [QuestInstanceManager][Quest:][CQuestInstanceManager::CGQuestIntanceManagerReqMoveQuestInstanceZoneRecv][646][INFO] instance user mapnum [teste1][BMTeste] (6000 + 0) = 6000
+17:44:17 [INSTANCE][DEBUG] Delete all instance monster.(cur mon cnt:1)
+17:44:17 [INSTANCE][DEBUG] Delete monster.(377)
+17:44:17 [INSTANCE][INFO] Delete all instance map item, dropped.
+17:44:17 [INSTANCE][DEBUG] Add instance monster.(379)
+17:44:17 [INSTANCE][DEBUG] Add instance monster.(384)
+17:44:17 [INSTANCE][DEBUG] Add instance monster.(386)
+17:44:17 [INSTANCE][DEBUG] Add instance monster.(387)
+17:44:17 [INSTANCE][DEBUG] Add instance monster.(388)
+17:44:17 [INSTANCE][DEBUG] Add instance monster.(389)
+17:44:20 [PacketUnk][Cor][Head:F6][SubHead:1C]
+17:44:25 [INSTANCE][DEBUG] Delete all instance monster.(cur mon cnt:6)
+17:44:25 [INSTANCE][DEBUG] Delete monster.(379)
+17:44:25 [INSTANCE][DEBUG] Delete monster.(384)
+17:44:25 [INSTANCE][DEBUG] Delete monster.(386)
+17:44:25 [INSTANCE][DEBUG] Delete monster.(387)
+17:44:25 [INSTANCE][DEBUG] Delete monster.(388)
+17:44:25 [INSTANCE][DEBUG] Delete monster.(389)
+17:44:25 [INSTANCE][INFO] Delete all instance map item, dropped.
+17:44:25 [INSTANCE][DEBUG] Delete all instance monster.(cur mon cnt:0)
+17:44:25 [INSTANCE][INFO] Delete all instance map item, dropped.
+17:44:25 [INSTANCE] [COUNT][CInstanceCounter::DecInstanceCounter](#1) gUserCnt(1), gMonCnt(583), Reserved User(5), Reserved Mon(593), Req User(5), Req Mon(10)
+17:44:25 [INSTANCE] [COUNT][CInstanceCounter::DecInstanceCounter](#2) gUserCnt(1), gMonCnt(583), Reserved User(0), Reserved Mon(583), Req User(5), Req Mon(10)
+17:44:25 [INSTANCE] [INFO] delete in reg-list [teste1][BMTeste](2)(0)=[BMTeste]. (reg map size: 1)
+17:44:25 [PMATCHING_R][DestroyParty] PNum:0
+17:44:25 [INSTANCE][INFO] GDCharacterInfoSaveSend, pMsg.Map <- 121
+17:44:25 [ObjectManager][7051] DelCharacterInfo (BMTeste)
+17:44:25 [ObjectManager][7051] DelAccountInfo (teste1)
+17:44:25 [ObjectManager][7051] DelClient (10.20.30.102) [fName:CSocketManager::ServerWorkerThread,line:1197]
+17:44:38 [ObjectManager][7050] AddClient (10.20.30.102)
+17:44:39 Send ObeliskInfo iGroupNumber 2 iAttr 3 iMapIndex 92 iPosX 188 iPosY 101
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX 175 m_iAuraPosY 102
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX 192 m_iAuraPosY 110
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX 200 m_iAuraPosY 96
+17:44:39 Send ObeliskInfo iGroupNumber 3 iAttr 5 iMapIndex 96 iPosX 162 iPosY 54
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX 154 m_iAuraPosY 60
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX 162 m_iAuraPosY 45
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX 165 m_iAuraPosY 67
+17:44:39 Send ObeliskInfo iGroupNumber 0 iAttr 1 iMapIndex -1 iPosX -1 iPosY -1
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:39 Send ObeliskInfo iGroupNumber 0 iAttr 4 iMapIndex -1 iPosX -1 iPosY -1
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:39 [ArcaBattle] Send Play Data
+17:44:39 [ObjectManager][7050] AddAccountInfo (teste1)
+17:44:39 Send ObeliskInfo iGroupNumber 2 iAttr 3 iMapIndex 92 iPosX 188 iPosY 101
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX 175 m_iAuraPosY 102
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX 192 m_iAuraPosY 110
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX 200 m_iAuraPosY 96
+17:44:39 Send ObeliskInfo iGroupNumber 3 iAttr 5 iMapIndex 96 iPosX 162 iPosY 54
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX 154 m_iAuraPosY 60
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX 162 m_iAuraPosY 45
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX 165 m_iAuraPosY 67
+17:44:39 Send ObeliskInfo iGroupNumber 0 iAttr 1 iMapIndex -1 iPosX -1 iPosY -1
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:39 Send ObeliskInfo iGroupNumber 0 iAttr 4 iMapIndex -1 iPosX -1 iPosY -1
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:39 Send ObeliskInfo iGroupNumber m_iAuraPosX -1 m_iAuraPosY -1
+17:44:39 [ArcaBattle] Send Play Data
+17:44:39 [ArcaBattle] Entered ArcaBattle [teste1] [BMTeste] UserCnt [1]
+17:44:39 [Gremory Case][GDGremoryCaseReqItemListSend][Account:teste1][Name:BMTeste][AccountIndex:6][CharacterIndex:8] Request to load Gremory Case item list
+17:44:39 [BlockChat][GDReqBlockChatList] Send Request Block List
+17:44:39 [ObjectManager][7050] AddCharacterInfo (BMTeste)
+17:44:39 [PMATCHING_R][CreateParty PNum:0 LeaderName:BMTeste
+17:44:39 PartyMember(1) :[teste1][BMTeste], 
+17:44:39 [ ITL ][ DG_ITL_UserCount ] Name :BMTeste ,Cnt:0
+17:44:39 [Gremory Case][DGGremoryCaseReqItemListRecv][Account:teste1][Name:BMTeste] Received item list [Character:0]-[Server:0]-[MuMobil:0]-[Private:0]
+17:44:43 [INSTANCE][COUNT][CInstanceCounter::CheckAvailableInstanceCounter](#1) gUserCnt(1), gMonCnt(583), Reserved User(0), Reserved Mon(583), Req User(5), Req Mon(10)
+17:44:43 [INSTANCE] Register instance object by BMTeste(7050), ContentsType:2, (RU 5 / RM 10)
+17:44:43 [INSTANCE] [COUNT][CInstanceCounter::IncInstanceCounter](#1) gUserCnt(1), gMonCnt(583), Reserved User(0), Reserved Mon(583), Req User(5), Req Mon(10)
+17:44:43 [INSTANCE] [COUNT][CInstanceCounter::IncInstanceCounter](#2) gUserCnt(1), gMonCnt(583), Reserved User(5), Reserved Mon(593), Req User(5), Req Mon(10)
+17:44:43 [INSTANCE][DEBUG] Delete all instance monster.(cur mon cnt:0)
+17:44:43 [INSTANCE][INFO] Delete all instance map item, dropped.
+17:44:43 [INSTANCE][DEBUG] Add instance monster.(396)
+17:44:43 [QuestInstanceManager][Quest:][CQuestInstanceManager::CGQuestIntanceManagerReqMoveQuestInstanceZoneRecv][631][INFO] Move to Quest Area (540) [teste1][BMTeste][6000][PartyCount:1]
+17:44:43 [QuestInstanceManager][Quest:][CQuestInstanceManager::CGQuestIntanceManagerReqMoveQuestInstanceZoneRecv][646][INFO] instance user mapnum [teste1][BMTeste] (6000 + 0) = 6000
+17:44:44 [PacketUnk][Cor][Head:F6][SubHead:1C]
+17:44:47 [PacketUnk][Cor][Head:F6][SubHead:1C]
+17:44:53 [INSTANCE][DEBUG] Delete all instance monster.(cur mon cnt:1)
+17:44:53 [INSTANCE][DEBUG] Delete monster.(396)
+17:44:53 [INSTANCE][INFO] Delete all instance map item, dropped.
+17:44:53 [INSTANCE][DEBUG] Add instance monster.(397)
+17:44:53 [INSTANCE][DEBUG] Add instance monster.(400)
+17:44:53 [INSTANCE][DEBUG] Add instance monster.(401)
+17:44:53 [INSTANCE][DEBUG] Add instance monster.(404)
+17:44:56 [INSTANCE][DEBUG] Delete all instance monster.(cur mon cnt:4)
+17:44:56 [INSTANCE][DEBUG] Delete monster.(397)
+17:44:56 [INSTANCE][DEBUG] Delete monster.(400)
+17:44:56 [INSTANCE][DEBUG] Delete monster.(401)
+17:44:56 [INSTANCE][DEBUG] Delete monster.(404)
+17:44:56 [INSTANCE][INFO] Delete all instance map item, dropped.
+17:44:56 [INSTANCE][DEBUG] Add instance monster.(407)
+17:44:58 [Gremory Case][GDGremoryCaseReqAddItem][Account:teste1][Name:BMTeste] Request to Add item to Storage [Storage Type:2]-[Reward Source:19]-[ItemID:6811]-[ExpireDays:7][RecvDate:2026-01-05 PM05:44][ExpireDate:2026-01-12 PM05:44]
+17:44:58 [Gremory Case][DGGremoryCaseReqAddItemRecv][Account:teste1][Name:BMTeste] Success to Add Item to Storage [Storage:2]-[Source:19]-[ItemGUID:0]-[AuthCode:451364851][RecvDate:2026-01-05 PM05:44][ExpireDate:2026-01-12 PM05:44]
+17:45:04 [INSTANCE][DEBUG] Delete all instance monster.(cur mon cnt:1)
+17:45:04 [INSTANCE][DEBUG] Delete monster.(407)
+17:45:04 [INSTANCE][INFO] Delete all instance map item, dropped.
+17:45:04 [INSTANCE][DEBUG] Delete all instance monster.(cur mon cnt:0)
+17:45:04 [INSTANCE][INFO] Delete all instance map item, dropped.
+17:45:04 [INSTANCE] [COUNT][CInstanceCounter::DecInstanceCounter](#1) gUserCnt(1), gMonCnt(583), Reserved User(5), Reserved Mon(593), Req User(5), Req Mon(10)
+17:45:04 [INSTANCE] [COUNT][CInstanceCounter::DecInstanceCounter](#2) gUserCnt(1), gMonCnt(583), Reserved User(0), Reserved Mon(583), Req User(5), Req Mon(10)
+17:45:04 [INSTANCE] [INFO] delete in reg-list [teste1][BMTeste](2)(0)=[BMTeste]. (reg map size: 1)
+17:45:04 [PMATCHING_R][DestroyParty] PNum:0
+17:45:04 [INSTANCE][INFO] GDCharacterInfoSaveSend, pMsg.Map <- 121
+17:45:04 [ObjectManager][7050] DelCharacterInfo (BMTeste)
+17:45:04 [ObjectManager][7050] DelAccountInfo (teste1)
+17:45:04 [ObjectManager][7050] DelClient (10.20.30.102) [fName:CSocketManager::ServerWorkerThread,line:1197]
+17:46:38 [CastleSiege] CCastleSiege::StoreDbNpc() - << START >>
+17:46:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:1(573), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:46:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:2(574), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:46:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:3(575), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:46:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:283, IDX:4(576), MAXHP:400000, HP:400000, DF:0, RG:0)
+17:46:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:1(577), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:46:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:2(578), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:46:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:3(579), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:46:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:4(580), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:46:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:5(581), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:46:38 [CastleSiege] CCastleSiege::StoreDbNpc() NPC INFO (CLS:277, IDX:6(582), MAXHP:500000, HP:500000, DF:0, RG:0)
+17:46:38 [CastleSiege] CCastleSiege::StoreDbNpc() - << END >>
+17:46:38 [CastleSiege] [0x89] GS_DGAnsCastleNpcUpdate() - Npc Data Update Result : 'SUCCEED'
+17:50:05 [ ITL ] TYPE:1 , (0) ITL Sync Open Time. [10]min remain, m_nRemainTimeMSec:[-1]
+17:50:05 [ ITL ] TYPE:1 , (1) ITL Sync Open Time. [10]min remain, m_nRemainTimeMSec:[-1]

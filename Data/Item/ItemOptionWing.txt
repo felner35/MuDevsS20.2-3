@@ -1,0 +1,148 @@
+//==============================================================================================================================================//
+//	MuDevs.com
+//	Version: S20.1-2
+//	Update: Oct/15/2024
+//	Editor: OMEGA
+//==============================================================================================================================================//
+//Index   DefenseA   IncDamageA   IncDamageB   DecDamageA   DecDamageB   RequireLevelA   Comment
+//==============================================================================================================================================//
+//Mini Wings
+6274      2          20           2            20           2            0               //Small Cloak of Lord          (mini - DL)
+6275      2          12           2            12           2            0               //Small Wings of Curse         (mini - SU)
+6276      2          12           2            12           2            0               //Small Wings of Elf           (mini - FE)
+6277      2          12           2            12           2            0               //Small Wings of Heaven        (mini - DW MG RW GC LM AL)
+6278      2          12           2            12           2            0               //Small Wings of Satan         (mini - DK MG SL)
+6279      2          20           2            20           2            0               //Small Warrior's Cloak        (mini - RF)
+6298      2          12           2            12           2            0               //Small Pure White Cloak       (mini - KM)
+6422      2          20           2            20           2            0               //Small Cloak of Limit         (mini - GL)
+6316      2          12           2            12           2            0               //Small Steel Cloak			(mini - IK)
+//==============================================================================================================================================//
+//Lv.1 Wings
+6144      3          12           2            12           2            4               //Wings of Elf					(Lv.1 - FE)
+6145      3          12           2            12           2            4               //Wings of Heaven				(Lv.1 - DW MG RF RW GC LM AL)
+6146      3          12           2            12           2            4               //Wings of Satan				(Lv.1 - DK MG SL)
+6185      3          12           2            12           2            4               //Wings of Curse				(Lv.1 - SU)
+6299      3          12           2            12           2            4               //Pure White Cloak				(Lv.1 - KM)
+6317      3          12           2            12           2            4               //Steel Cloak					(Lv.1 - IK)
+//==============================================================================================================================================//
+//Lv.2 Wings
+6147      2          32           1            25           2            5               //Wings of Spirits 			(Lv.2 - FE)            
+6148      2          32           1            25           2            5               //Wings of Soul				(Lv.2 - SM RW GC LM AL)
+6149      2          32           1            25           2            5               //Wings of Dragon				(Lv.2 - BK SL)
+6150      2          32           1            25           2            5               //Wings of Darkness            (Lv.2 - MG)
+6686      2          20           2            25           1            5               //Cloak of Lord				(Lv.2 - DL)
+6186      2          32           1            25           2            5               //Wings of Despair				(Lv.2 - SU)
+6193      2          20           2            10           2            5               //Cloak of Fighter				(Lv.2 - RF)
+6413      2          20           2            10           2            4               //Cloak of Limit				(Lv.2 - GL)
+6300      2          32           1            25           2            5               //Cloack of Innocence			(Lv.2 - KM)
+6318      2          32           1            25           2            5               //Pitch Black Cloak			(Lv.2 - IK)
+//Lv.2 Wings [Bound]
+6566      2          32           1            25           2            5               //[Bound]Wings of Soul         (Lv.2 Bound - SM RW GC LM AL)
+6567      2          32           1            25           2            5               //[Bound]Wings of Dragon       (Lv.2 Bound - DK SL)
+6568      2          32           1            25           2            5               //[Bound]Wings of Spirits      (Lv.2 Bound - FE)
+6569      2          32           1            25           2            5               //[Bound]Wings of Darkness     (Lv.2 Bound - MG)
+6570      2          20           2            25           1            5               //[Bound]Cloak of Lord         (Lv.2 Bound - DL)
+6571      2          32           1            25           2            5               //[Bound]Wings of Despair      (Lv.2 Bound - SU)
+6572      2          20           2            10           2            5               //[Bound]Cloak of Fighter      (Lv.2 Bound - RF)
+6573      2          20           2            10           2            5               //[Bound]Cloak of Limit        (Lv.2 Bound - GL)
+6301      2          32           1            25           2            5               //[Bound]Cloack of Innocence   (Lv.2 Bound - KM)
+6319      2          32           1            25           2            5               //[Bound]Pitch Black Cloak	    (Lv.2 Bound - IK)
+//==============================================================================================================================================//
+//Lv. 2.5 Wings 
+6406      3          21           1            30           2            4               //Cloak of Death				(Lv. 2.5 - DL RF GL IK)
+6407      3          33           1            30           2            4               //Wings of Chaos				(Lv. 2.5 - BK MG SL)
+6408      3          35           1            29           2            4               //Wings of Magic				(Lv. 2.5 - SM MG SU RW KM LM AL)
+6409      3          35           1            29           2            4               //Wings of Life				(Lv. 2.5 - FE)
+//Lv. 2.5 Wings [Bound]                                                                                                       
+6423      3          35           1            29           2            4               //[Bound]Cloak of Death 		(Lv. 2.5 Bound - DL RF GL IK)
+6424      3          35           1            29           2            4               //[Bound]Wings of Chaos 		(Lv. 2.5 Bound - BK MG SL)
+6425      3          35           1            29           2            4               //[Bound]Wings of Magic 		(Lv. 2.5 Bound - SM MG SU RW KM LM AL)
+6426      3          35           1            29           2            4               //[Bound]Wings of Life  		(Lv. 2.5 Bound - FE)
+//==============================================================================================================================================//
+//Lv.3 Wings
+6180      4          39           2            39           2            0               //Wings of Storm               (Lv.3 - BK)
+6181      4          39           2            39           2            0               //Wings of Eternal             (Lv.3 - SM)
+6182      4          39           2            39           2            0               //Wings of Illusion            (Lv.3 - FE)
+6183      4          39           2            39           2            0               //Wings of Ruin                (Lv.3 - MG)
+6184      4          39           2            39           2            0               //Cloak of Emperor             (Lv.3 - DL)
+6187      4          39           2            39           2            0               //Wings of Dimension           (Lv.3 - SU)
+6194      4          39           2            39           2            0               //Cloak of Overrule            (Lv.3 - RF)
+6302      4          39           2            39           2            0               //Cloak of Splendor			(Lv.3 - KM)
+6171      4          39           2            39           2            0               //Wings of Manaburst			(Lv.3 - LM)
+6320      4          39           2            39           2            0               //Cloak of Sacrifice			(Lv.3 - IK)	
+6414      4          39           2            39           2            0               //Cloak of Transcendence		(Lv.3 - GL)
+6611      4          39           2            39           2            0               //Wings of Disillusion			(Lv.3 - RW)
+6616      4          39           2            39           2            0               //Wings of Silence				(Lv.3 - SL)
+6633      4          39           2            39           2            0               //Wings of Accuracy			(Lv.3 - GC)
+6338      4          39           2            39           2            0               //Wings of Tiger Eye			(Lv.3 - AL)
+//Lv.3 Wings [Bound]
+6574      4          39           2            39           2            0               //[Bound]Wings of Eternal		(Lv.3 Bound - SM)
+6575      4          39           2            39           2            0               //[Bound]Wings of Storm        (Lv.3 Bound - BK)
+6576      4          39           2            39           2            0               //[Bound]Wings of Illusion     (Lv.3 Bound - FE)
+6577      4          39           2            39           2            0               //[Bound]Wings of Ruin         (Lv.3 Bound - MG)
+6578      4          39           2            39           2            0               //[Bound]Cloak of Emperor      (Lv.3 Bound - DL)
+6579      4          39           2            39           2            0               //[Bound]Wings of Dimension    (Lv.3 Bound - SU)
+6580      4          39           2            39           2            0               //[Bound]Cloak of Overrule     (Lv.3 Bound - RF)
+6612      4          39           2            39           2            0               //[Bound]Wings of Disillusion	(Lv.3 Bound - RW)
+6581      4          39           2            39           2            0               //[Bound]Cloak of Transcendence(Lv.3 Bound - GL)
+6617      4          39           2            39           2            0               //[Bound]Wings of Silence		(Lv.3 Bound - SL)
+6172      4          39           2            39           2            0               //[Bound]Wings of Manaburst    (Lv.3 Bound - LM)
+6303      4          39           2            39           2            0               //[Bound]Cloak of Splendor	    (Lv.3 Bound - KM)
+6321      4          39           2            39           2            0               //[Bound]Cloak of Sacrifice	(Lv.3 Bound - IK)
+6640      4          39           2            39           2            0               //[Bound]Wings of Accuracy		(Lv.3 Bound - GC)
+6339      4          39           2            39           2            0               //[Bound]Wings of Tiger Eye	(Lv.3 Bound - AL)
+//==============================================================================================================================================//
+//Lv.4 Wings
+6558      0          55           1            43           2            0               //Wings of Elysium             (Lv.4 - SM)
+6559      0          55           1            43           2            0               //Wings of Flame God           (Lv.4 - BK)
+6560      0          55           1            43           2            0               //Wings of Celestial Body      (Lv.4 - FE)
+6561      0          55           1            43           2            0               //Wings of Annihilation        (Lv.4 - MG)
+6562      0          55           1            43           2            0               //Cloak of Dominator           (Lv.4 - DL)
+6563      0          55           1            43           2            0               //Wings of Other World         (Lv.4 - SU)
+6564      0          55           1            43           2            0               //Cloak of Judgment            (Lv.4 - RF)
+6565      0          55           1            43           2            0               //Cloak of Isolation           (Lv.4 - GL)
+6613      0          55           1            43           2            0               //Wings of Destiny 			(Lv.4 - RW)
+6618      0          55           1            43           2            0               //Wings of Conviction 			(Lv.4 - SL)
+6634      0          55           1            43           2            0               //Wings of Bloodshed 			(Lv.4 - GC)
+6296      0          55           1            43           2            0               //Wings of Spiritualworld		(Lv.4 - LM)
+6304      0          55           1            43           2            0               //Cloak of Radiance 			(Lv.4 - KM)
+6322      0          55           1            43           2            0               //Cloak of Hatred				(Lv.4 - IK)
+6340      0          55           1            43           2            0               //Wings of Purity				(Lv.4 - AL)
+//==============================================================================================================================================//
+//Lv.5 Wings
+6324      0          55           1            43           2            0               //Wings of Virtue 				(Lv.5 - SM)
+6325      0          55           1            43           2            0               //Wings of Destruction 		(Lv.5 - BK) 
+6326      0          55           1            43           2            0               //Wings of Fantasy 			(Lv.5 - FE)
+6327      0          55           1            43           2            0               //Wings of Punishment 			(Lv.5 - MG)
+6328      0          55           1            43           2            0               //Cloak Spirit 				(Lv.5 - DL)
+6329      0          55           1            43           2            0               //Wings of Barrier 			(Lv.5 - SU)
+6330      0          55           1            43           2            0               //Cloak of Oath 				(Lv.5 - RF)
+6331      0          55           1            43           2            0               //Cloak of Discipline 			(Lv.5 - GL)
+6332      0          55           1            43           2            0               //Wings of Inevitability 		(Lv.5 - RW)
+6333      0          55           1            43           2            0               //Wings of Jaan 				(Lv.5 - SL)
+6334      0          55           1            43           2            0               //Wings of Crimson 			(Lv.5 - GC)
+6335      0          55           1            43           2            0               //Cloak of Deterioration 		(Lv.5 - KM)
+6336      0          55           1            43           2            0               //Wings of Eternity 			(Lv.5 - LM)
+6337      0          55           1            43           2            0               //Cloak of Resolution 			(Lv.5 - IK)
+6342      0          55           1            43           2            0               //Wings of Insight 			(Lv.5 - AL)
+//==============================================================================================================================================//
+//Event and GM Wings
+6410      3          71           0            71           0            0               //Wings of Conqueror 			(all Class)
+6411      3          60           1            60           1            0               //Wings of Angel and Devil 	(all Class)
+6412      4          39           2            39           2            0               //Wings of Conqueror 			(all Class)
+6624      0          65           0            65           0            0               //Wing of Power (GameMaster)	(all Class)
+//==============================================================================================================================================//
+//Custom Wings
+10640      4          39           2            39           2            0               //Premium Wing [M1]
+10641      4          39           2            39           2            0               //Premium Wing [M2]
+10642      4          39           2            39           2            0               //Premium Wing [M3]
+10643      4          39           2            39           2            0               //Premium Wing [M4]
+10644      4          39           2            39           2            0               //Premium Wing [M5]
+10645      4          39           2            39           2            0               //Premium Wing [M6]
+10646      4          39           2            39           2            0               //Premium Wing [M7]
+10647      4          39           2            39           2            0               //Premium Wing [M8]
+10648      2          12           2            12           2            0               //Small Wing of Gladiator
+end
+
+
+

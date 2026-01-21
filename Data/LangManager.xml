@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    =     MUDevs Emulator Season 20.2-3 FREE                       =
+    =     www.mudevs.com                                           =
+    =                                                              =
+    =     Released: January 1, 2026                                =
+    =     Free for the MU Online community                         =
+    ================================================================
+-->
+<LanguageManager>
+	<Lang ID="0" FileName="English.xml" Enable="1"/>
+	<Lang ID="1" FileName="Spanish.xml" Enable="0"/>
+	<Lang ID="2" FileName="Portuguese.xml" Enable="0"/>
+	<Lang ID="3" FileName="Korean.xml" Enable="0"/>
+	<Lang ID="4" FileName="Chinese.xml" Enable="0"/>
+	<Lang ID="5" FileName="Vietnamese.xml" Enable="0"/>
+	<Lang ID="6" FileName="Russian.xml" Enable="0"/>
+</LanguageManager>
